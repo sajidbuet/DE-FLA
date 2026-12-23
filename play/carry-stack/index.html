@@ -1,0 +1,1155 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : Carry Stack · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.cs-board{container-type:inline-size;--lab:3.6rem;--off:2.4rem;--val:7.5rem;--ch:3.25rem}.cs-grid{--cw:max(2.75rem,min(calc((100cqi - var(--lab) - var(--off) - var(--val)) / var(--n,4)),calc(var(--ch) * 2.4)))}.cs [hidden]{display:none !important}.cs-board .goal.long{font-size:var(--s2)}.cs-board .goal b{font-family:var(--mono);letter-spacing:-.02em}.cs-prog{display:flex;align-items:center;gap:.6rem;margin:.25rem 0 0;max-width:none}.cs-pips{display:inline-flex;gap:4px}.cs-pips i{width:.7rem;height:.7rem;border:2px solid var(--ice-line)}.cs-pips i.v{background:var(--lit);border-color:var(--lit)}.cs-pips i.now{border-color:var(--ice);box-shadow:inset 0 0 0 2px var(--navy),inset 0 0 0 5px var(--ice)}.level .tag{margin-left:.5rem}.cs-grid{--tpl:var(--lab) var(--off) repeat(var(--n),var(--cw)) var(--val);display:grid;grid-template-columns:var(--tpl);justify-content:center;row-gap:.25rem;align-items:center;margin-top:.75rem;font-variant-numeric:tabular-nums}.cs-track,.cs-row,.cs-ws{grid-column:3 / -2;display:grid;grid-template-columns:repeat(var(--n),var(--cw))}.lab,.val{min-width:0;overflow:hidden}.cs-off-l,.cs-off-r{text-align:center;font:600 var(--s-1)/1 var(--font);color:var(--on-dark-muted)}.cs-off-r{color:var(--ice)}.cs-grid.cs-plain .cs-off-l,.cs-grid.cs-plain .cs-off-c,.cs-grid.cs-plain .cs-off-r,.cs-grid.cs-plain .lead.lost{visibility:hidden}.cs-slot{position:relative;min-width:2.75rem;min-height:2.75rem;height:max(2.75rem,calc(var(--ch) * .8));margin:0;padding:0;border:0;border-bottom:2px dotted var(--on-dark-line);background:transparent;color:var(--lit-ink);cursor:pointer;font:800 calc(var(--ch) * .32)/1 var(--mono)}.cs-slot .cs-pc{position:absolute;left:18%;right:18%;top:8%;bottom:30%;display:flex;align-items:center;justify-content:center}.cs-slot.p1 .cs-pc{background:var(--lit);box-shadow:0 .2rem 0 var(--night)}.cs-slot.p1 .cs-pc::after{content:"";position:absolute;left:30%;right:30%;bottom:12%;height:8%;background:var(--lit-ink)}.cs-slot.p0 .cs-pc{border:2px dashed var(--ice);background:var(--night);color:var(--ivory)}.cs-slot .cs-pw{position:absolute;left:0;right:0;bottom:4%;font:700 .72rem/1 var(--mono);color:var(--ice)}.cs-slot.pk{border-bottom:4px solid var(--ice)}.cs-slot:hover{border-bottom-color:var(--ivory)}.cs-slot:focus-visible{outline:3px solid var(--ivory);outline-offset:-3px}.cs-pval{padding-left:.75rem;font:800 var(--s2)/1 var(--mono);color:var(--ivory)}.cs-c,.cs-off-c{justify-self:center;display:flex;align-items:center;justify-content:center;width:1.9rem;height:1.3rem;padding-left:.35rem;font:800 var(--s-1)/1 var(--mono)}.cs-c.on{background:var(--ice);color:var(--night);clip-path:polygon(32% 0,100% 0,100% 100%,32% 100%,0 50%)}.cs-off-c.on{width:1.75rem;height:1.75rem;padding:0;border:2px dashed var(--ice);border-radius:50%;color:var(--ivory)}.cs-cell{position:relative;margin:0 .2rem;height:var(--ch);display:flex;align-items:center;justify-content:center;border:3px solid var(--unlit-line);background-color:var(--night);background-image:radial-gradient(rgba(115,223,238,.28) 1px,transparent 1.5px);background-size:calc(var(--ch) / 6) calc(var(--ch) / 6);background-position:center;color:var(--ivory);font:800 calc(var(--ch) * .44)/1 var(--mono)}.cs-cell.on{background:var(--lit);border-color:var(--lit);color:var(--lit-ink);box-shadow:0 .3125rem 0 var(--night)}.cs-cell.on::after{content:"";position:absolute;left:35%;right:35%;bottom:13%;height:7%;background:var(--lit-ink)}.cs-cell.land{outline:2px dashed var(--ice);outline-offset:3px}.cs-w{text-align:center;font:700 var(--s-1)/1.3 var(--mono);color:var(--ice)}.cs-w.sign{justify-self:center;padding:0 .2rem;border:1px solid var(--ice)}.cs-read{display:flex;flex-direction:column;padding-left:.75rem;border-left:4px solid var(--goal);margin-left:.5rem}.cs-read .n{color:var(--gold);font-size:clamp(var(--s2),5.4vh,var(--s5));font-weight:800;line-height:1}.cs-read .k{color:var(--on-dark-muted);font-size:var(--s-1);white-space:nowrap}.cs-read-ph{display:none;margin:.4rem 0 0;font-weight:650}.cs-sum{grid-column:1 / -1;margin-top:.45rem;padding:.3rem 0 .2rem;border-top:1px solid var(--on-dark-line)}.cs-sum .r{display:grid;grid-template-columns:var(--tpl);justify-content:center;align-items:center;font:700 clamp(.95rem,2.2vh,var(--s2))/1.08 var(--mono)}.cs-sum .r > .lab{grid-column:1}.cs-sum .r > .lead{grid-column:2}.cs-sum .r > .val{grid-column:-2 / -1}.cs-sum .sbits{grid-column:3 / -2;display:grid;grid-template-columns:repeat(var(--n),var(--cw))}.cs-sum .d{text-align:center}.cs-sum .h{font:500 var(--s-1)/1.2 var(--font);color:var(--on-dark-muted)}.cs-sum .v{padding-left:1.25rem;font-family:var(--font);color:var(--ivory)}.cs-sum .cr{font-size:var(--s-1);color:var(--ice)}.cs-sum .pc .lead{color:var(--ice)}.cs-sum .res .sbits{border-top:3px solid var(--ivory)}.cs-sum .res .lead{border-top:3px solid transparent}.cs-sum .lead.lost{justify-self:center;width:1.4em;height:1.4em;line-height:1.1;border:2px dashed var(--ice);border-radius:50%;color:var(--ivory);font-size:.85em}.cs-hinting .cs-sum-note{display:none}.cs-sum-note{margin:.15rem 0 0;color:var(--on-dark-muted);font-size:var(--s-1);text-align:center}.cs-foot{display:flex;flex-wrap:wrap;align-items:flex-start;gap:.5rem 1rem;margin-top:.6rem}.cs-foot .cs-msg{flex:1 1 20rem;min-width:0}.cs-foot .tools{flex:none;margin:0}.cs-msg .status{margin-top:0}.status.cs-hint{border-left:4px dashed var(--hint)}.status.cs-hint::before{content:"?" / ""}.cs-msgwhy{padding:0 1rem 0 2.4rem;background:var(--night)}.cs-msgwhy .why-l{margin:0}.cs-msgwhy a{color:var(--ice)}.cs-paced{display:flex;flex-wrap:wrap;gap:.5rem 1rem;margin-top:.6rem}.cs-pg{display:flex;flex-wrap:wrap;gap:0}.cs-pg > .btn + .btn{border-left-width:0}.cs-pg > .btn[aria-pressed="true"]{background:var(--ivory);color:var(--navy)}.cs-dropbtn{margin-left:.5rem;border-left-width:2px !important}.cs-side .level-box .picker{display:block}.cs-side .level-box .pick-l{margin:0 0 .3rem}@media (min-width:40.01rem){.cs-side .stepper{flex-wrap:wrap}.cs-side .stepper > .pick-row.levels{order:-1;flex:1 1 100%;display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr))}.cs-side .stepper > .pick-row.levels > li > .pick{border-left-width:2px;margin:0 -2px -2px 0}.cs-side .stepper > .btn{flex:1 1 0}}.cs-side .cs-all{margin:0 0 1rem;border:2px solid var(--navy);background:var(--paper);box-shadow:var(--raise) var(--navy)}.cs-all summary{display:flex;align-items:center;min-height:2.75rem;padding:0 .75rem;font-weight:700;cursor:pointer}.cs-goals{margin:0;padding:0 .5rem .5rem;list-style:none;display:grid;gap:.25rem}.cs-goals li{display:grid;grid-template-columns:1.4rem minmax(0,1fr);padding:.15rem .5rem;border-left:4px solid var(--rule)}.cs-goals .gi{font-weight:800}.cs-goals li.v{color:var(--muted);border-left-color:var(--gold)}.cs-goals li.v .gi{color:var(--accent)}.cs-goals li.now{font-weight:650;border-left-color:var(--accent)}.cs-goals li.later{color:var(--muted);border-left-style:dashed}.cs-tier{margin:.4rem 0 0}.cs-tier a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}@media (prefers-reduced-motion:no-preference){@keyframes cs-pop{from{transform:translateX(.6rem);opacity:0}to{transform:none;opacity:1}}@keyframes cs-turn{from{transform:scaleY(.55)}to{transform:none}}@keyframes cs-in{from{transform:translateY(-55%);opacity:0}to{transform:none;opacity:1}}.cs-c.an.on,.cs-off-c.an.on{animation:cs-pop .22s ease-out both;animation-delay:calc(var(--i) * 70ms)}.cs-cell.ch{animation:cs-turn .22s ease-out both;animation-delay:calc(var(--i) * 70ms + 40ms)}.cs-board:not(.cs-sweeping) .cs-slot.new .cs-pc{animation:cs-in .2s ease-out both;animation-delay:calc(var(--n,4) * 70ms + 60ms)}}@media (forced-colors:active){.cs-cell{border-color:ButtonText}.cs-cell.on{border:6px double Highlight}.cs-cell.on::after,.cs-slot.p1 .cs-pc::after{background:CanvasText}.cs-cell.land{outline:2px dashed CanvasText}.cs-slot.p1 .cs-pc{background:ButtonText}.cs-slot.p0 .cs-pc{border-color:ButtonText}.cs-c.on{background:CanvasText;color:Canvas}.cs-off-c.on,.cs-sum .lead.lost{border-color:CanvasText}.cs-pg > .btn[aria-pressed="true"]{border:4px double Highlight}}@media (max-width:30rem){.cs-board{--lab:0px;--val:0px;--off:.8rem;--ch:2.75rem;margin-inline:calc(-1 * var(--pad) + .3rem);padding-inline:.4rem}.cs-grid{--cw:max(2.75rem,min(calc((100cqi - var(--off)) / var(--n,4)),4.5rem))}.cs-side{display:contents}.cs-side .level-box{order:-2}.cs-side .cs-pieces{order:-1;grid-template-columns:repeat(4,minmax(0,1fr))}.lab,.val{visibility:hidden;padding:0 !important;margin:0 !important;border:0 !important;width:0}.cs-read-ph{display:block}.cs-cell{margin:0 .12rem;border-width:2px}.cs-off-l,.cs-off-r{font-size:.65rem}.cs-c{width:1.6rem}.cs-sum .r{font-size:var(--s0)}.cs-paced{gap:.5rem}}@media (min-width:64rem) and (orientation:landscape){.layout.cs{grid-template-columns:minmax(0,4fr) minmax(19.5rem,1.2fr)}.cs-board{padding-block:clamp(.7rem,1.8vh,1.4rem);--ch:clamp(2.75rem,calc(13.5vh - 2.8rem),7.5rem)}.cs-board:has(.cs-n4):not(.cs-signed):not(.cs-sweeping){--ch:clamp(2.75rem,calc(16vh - 3.6rem),8rem)}.cs-board.cs-signed{--ch:clamp(2.75rem,calc(12vh - 2.4rem),6.5rem)}.cs-board.cs-sweeping.cs-signed{--ch:clamp(2.75rem,6vh,5.5rem)}.cs-board .goal{font-size:clamp(var(--s2),4.2vh,var(--s4))}.cs-board .goal.long{font-size:clamp(var(--s1),3.2vh,var(--s3))}.cs-grid{margin-top:clamp(.3rem,1.2vh,1rem)}.cs-paced,.cs-foot{margin-top:clamp(.35rem,1vh,.8rem)}.cs-pval{font-size:clamp(var(--s1),3.4vh,var(--s3))}.cs-side .howto{font-size:var(--s-1);line-height:1.4}.cs-side .howto h2{font-size:var(--s0)}.cs-side .howto-l{gap:.15rem}.cs-signed .cs-read .n{font-size:clamp(var(--s2),4.4vh,var(--s4))}.cs-sweeping .cs-grid{margin-top:.2rem}.cs-sweeping .cs-sum{margin-top:.25rem;padding-top:.15rem}.cs-msg{display:flex;align-items:stretch}.cs-msg .status{flex:1 1 auto;min-width:0}.cs-msgwhy{flex:0 0 12.5rem;display:flex;align-items:center;padding:.2rem .8rem;border-left:1px solid var(--on-dark-line);line-height:1.25}}.cs-goalrow{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1.25rem}.cs-goalrow .goal{flex:1 1 18rem;min-width:0}.cs-mini{display:grid;gap:2px;padding:.2rem .45rem;border:1px solid var(--on-dark-line);background:var(--night)}.cs-mini .mr{display:flex;align-items:center}.cs-mini .mr::before{content:"";width:.7rem;font:700 .62rem/1 var(--mono);color:var(--ice)}.cs-mini .mr.piece::before{content:"+"}.cs-mini .mr.after::before{content:"="}.cs-mini .mb{width:.55rem;height:.55rem;border:2px solid var(--unlit-line)}.cs-mini .mb.on{background:var(--lit);border-color:var(--lit)}.cs-mini .mg{width:.4rem;height:.55rem}.cs-mini .mo{width:.55rem;height:.55rem;margin-right:.2rem;border:1px dashed var(--on-dark-line)}.cs-mini .mg.hop,.cs-mini .mo.hop{background:var(--ice);clip-path:polygon(0 50%,100% 0,100% 100%)}.cs-mini .mo.hop{border:0}.cs-exq{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1)}.cs-side .cs-ex{margin:0 0 1rem;border:2px solid var(--navy);background:var(--paper);box-shadow:var(--raise) var(--navy)}.cs-ex summary{display:flex;align-items:center;min-height:2.75rem;padding:0 .75rem;font-weight:700;cursor:pointer}.cs-ex-b{padding:0 .75rem .6rem}.cs-ex-g{display:grid;gap:0;font:700 var(--s-1)/1.25 var(--mono)}.cs-ex-g .r{display:grid;grid-template-columns:4.2rem 1.1em repeat(var(--n),1.25em);align-items:center}.cs-ex-g .h{font:500 var(--s-1)/1.2 var(--font);color:var(--muted)}.cs-ex-g .d{text-align:center}.cs-ex-g .cr .d{font-size:.8em;color:var(--teal)}.cs-ex-g .d.hop{color:var(--night);background:var(--ice);clip-path:polygon(30% 0,100% 0,100% 100%,30% 100%,0 50%)}.cs-ex-g .res{border-top:2px solid var(--ink)}.cs-ex-t{margin:.4rem 0 0;font-size:var(--s-1);line-height:1.35}.cs-ex-n{margin:.2rem 0 0;font-size:var(--s-1);color:var(--muted)}.cs-ex[open] ~ .cs-all:not([open]) ~ .howto{display:none}.cs-grid .cs-c.on{justify-self:end;margin-right:-.95rem;position:relative;z-index:1}.cs-grid .cs-off-c.on{justify-self:end;margin-right:-.95rem;position:relative;z-index:1}.cs-c.on{background:var(--ice-line)}.cs-c.on.run{background:var(--ice)}.cs-grid.cs-plain .cs-off-c.on{visibility:visible;width:1.9rem;height:1.3rem;padding-left:.35rem;border:0;border-radius:0;background:var(--ice);color:var(--night);clip-path:polygon(32% 0,100% 0,100% 100%,32% 100%,0 50%)}.cs-cell.diff::before{content:"";position:absolute;top:3px;right:3px;width:.6rem;height:.6rem;background:var(--ice);clip-path:polygon(0 0,100% 0,100% 100%)}.cs-cell.on.diff::before{background:var(--night)}@media (forced-colors:active){.cs-mini .mb.on,.cs-mini .hop,.cs-ex-g .d.hop,.cs-cell.diff::before{background:CanvasText}}@media (max-width:30rem){.cs-goalrow .goal{flex-basis:100%}}.cs-pieces{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.4rem;margin:0 0 1rem}.cs-pl{grid-column:1 / -1;color:var(--muted);font-size:var(--s-1);font-weight:650}.cs-pbtn{background:var(--paper)}.cs-pbtn{display:inline-flex;align-items:center;gap:3px}.cs-pbtn i{width:.7rem;height:.7rem;border:2px solid currentColor}.cs-pbtn i.on{background:var(--lit);border-color:var(--lit)}.cs-pbtn span{margin-left:.4rem;font-family:var(--mono)}.cs-pbtn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.cs-slot.hintcol{outline:3px dashed var(--gold);outline-offset:-4px}.tag.cs-chal{display:inline-flex;align-items:center;gap:.3rem}.tag.cs-chal::before{content:"";width:.6rem;height:.55rem;background:currentColor;clip-path:polygon(50% 0,100% 100%,0 100%)}.level .tag.cs-chal{margin-left:.5rem;color:var(--gold);border-color:var(--gold)}.pick.chal::after{content:"";position:absolute;top:3px;right:3px;width:.45rem;height:.4rem;background:currentColor;clip-path:polygon(50% 0,100% 100%,0 100%)}.cs-chal-note{margin:.25rem 0 .5rem;font-size:var(--s-1);color:var(--muted)}.cs-chal-note .tag.cs-chal{color:var(--ink)}@media (forced-colors:active){.cs-pbtn i.on{background:CanvasText}.cs-slot.hintcol{outline-color:Highlight}}@media (min-width:64rem) and (orientation:landscape){.cs-side .stepper > .btn{display:none}.cs-all[open] ~ .howto{display:none}.cs-board.cs-sweeping{padding-block:clamp(.5rem,1.3vh,1.2rem)}.cs-board.cs-sweeping:not(.cs-signed){--ch:clamp(2.75rem,calc(12.5vh - 2.8rem),7rem)}.cs-board.cs-sweeping.cs-signed{--ch:clamp(2.75rem,5.6vh,5.5rem)}}.tag.cs-easy{display:inline-flex;align-items:center;gap:.3rem;margin-left:.5rem;color:var(--ice);border-color:var(--ice)}.tag.cs-easy::before{content:"";width:.5rem;height:.5rem;border-radius:50%;background:currentColor}.cs-slot.next{outline:4px double var(--gold);outline-offset:-5px}.cs-slot.next::before{content:"NEXT";position:absolute;left:50%;top:-.15rem;transform:translate(-50%,-100%);padding:0 .3rem;background:var(--gold);color:var(--night);font:800 .7rem/1.3 var(--font);letter-spacing:.04em}.howto.cs-coach{border-left-color:var(--gold)}.howto.cs-coach h2::before{content:"\25B6  " / "";color:var(--accent)}@media (max-width:30rem){.cs-side .howto.cs-coach{order:-1}}@media (forced-colors:active){.cs-slot.next{outline-color:Highlight}.cs-slot.next::before{background:Highlight;color:HighlightText}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-carry-stack" viewBox="0 0 16 16"><path fill="#FFFBF0" d="M0 12h16v1h-16zM0 13h1v2h-1zM3 13h2v2h-2zM7 13h2v2h-2zM11 13h2v2h-2zM15 13h1v2h-1zM0 15h16v1h-16z"/><path fill="#73DFEE" d="M5 3h6v2h-6zM5 5h2v3h-2zM9 5h2v6h-2zM4 8h4v1h-4zM5 9h2v1h-2z"/><path fill="#FFCE44" d="M9 13h2v2h-2zM13 13h2v2h-2z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack"/></svg><span class="mark-t"><span class="mark-sep"> : </span>Carry Stack</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">Drop number pieces into a row of lights. Each drop is a sum: watch the carries run left, and off the end.</p><noscript><div class="nojs"><p>Row 0111 is 7. Drop a 1 on the right: 1 + 1 makes 0, carry 1, three times. The row reads 1000, which is 8.</p><ul><li><a href="../../read/chapter-06/#sec:ripple">Section 6.3: the ripple-carry adder</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">var CarryStackLogic = (function () {
+'use strict';
+var P_LEN = 6, GOALS = 4, TRIES = 60;
+var SV = [[1, 0], [0, 1], [1, 1]];
+function xs(s) {
+s = s >>> 0;
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+return (s ^ (s << 5)) >>> 0;
+}
+function rngFrom(state, step) {
+var r = { s: state >>> 0 };
+r.next = function () { r.s = (step || xs)(r.s); return r.s; };
+return r;
+}
+function seedState(family, seed) { return (Math.imul(family * 1024 + seed + 1, 0x9E3779B1) >>> 0) || 1; }
+function pieceValue(p) { return parseInt(p, 2); }
+function slotK(n, piece, slot) { return Math.min(slot, n - piece.length); }
+function add(n, row, piece, k) {
+var b = pieceValue(piece) << k, c = [0], s = 0, i, run = 0, best = 0, count = 0;
+for (i = 0; i < n; i++) {
+var t = ((row >> i) & 1) + ((b >> i) & 1) + c[i];
+s |= (t & 1) << i;
+c.push(t >> 1);
+if (t >> 1) { run++; count++; if (run > best) best = run; } else run = 0;
+}
+var half = 1 << (n - 1), full = 1 << n;
+function sv(x) { return x & half ? x - full : x; }
+return { before: row, operand: b, after: s, carries: c, cout: c[n], v: c[n - 1] ^ c[n], run: best, count: count,
+sum: row + b, xa: sv(row), xb: sv(b), xsum: sv(row) + sv(b), xr: sv(s) };
+}
+function met(goal, r) {
+switch (goal.t) {
+case 'make': return r.after === goal.v;
+case 'run': return r.run >= goal.len;
+case 'over': return r.cout === 1;
+case 'overmake': return r.cout === 1 && r.after === goal.v;
+case 'sv': return r.v === goal.v && r.cout === goal.c;
+case 'glow': return lit(r.after) >= goal.v;
+}
+return false;
+}
+function lit(v) { var c = 0; while (v) { c += v & 1; v >>= 1; } return c; }
+function choices(e) { return Array.isArray(e) ? e : [e]; }
+var edgeCache = { key: null, list: null };
+function edges(n, stream) {
+var key = n + ':' + JSON.stringify(stream);
+if (edgeCache.key === key) return edgeCache.list;
+var P = stream.length, list = [];
+for (var row = 0; row < (1 << n); row++) {
+for (var j = 0; j < P; j++) {
+choices(stream[j]).forEach(function (pc) {
+for (var k = 0; k <= n - pc.length; k++) {
+var r = add(n, row, pc, k);
+list.push([row * P + j, r, r.after * P + (j + 1) % P]);
+}
+});
+}
+}
+edgeCache.key = key; edgeCache.list = list;
+return list;
+}
+function dists(n, stream, goal) {
+var P = stream.length, N = (1 << n) * P, d = new Int16Array(N).fill(-1), preds = [], q = [], h, i;
+for (i = 0; i < N; i++) preds.push([]);
+edges(n, stream).forEach(function (e) {
+if (d[e[0]] < 0 && met(goal, e[1])) { d[e[0]] = 1; q.push(e[0]); }
+preds[e[2]].push(e[0]);
+});
+for (h = 0; h < q.length; h++) {
+var u = q[h], ps = preds[u];
+for (i = 0; i < ps.length; i++) if (d[ps[i]] < 0) { d[ps[i]] = d[u] + 1; q.push(ps[i]); }
+}
+return d;
+}
+function deadEnds(d) { var c = 0; for (var i = 0; i < d.length; i++) if (d[i] < 0) c++; return c; }
+function bestMove(n, stream, phase, row, goal, d) {
+var P = stream.length, best = -1, bk = -1, bp = null;
+choices(stream[phase]).forEach(function (pc) {
+for (var k = 0; k <= n - pc.length; k++) {
+var r = add(n, row, pc, k), val;
+if (met(goal, r)) val = 1;
+else { var nx = d[r.after * P + (phase + 1) % P]; val = nx < 0 ? -1 : nx + 1; }
+if (val > 0 && (best < 0 || val < best)) { best = val; bk = k; bp = pc; }
+}
+});
+return { k: bk, d: best, piece: bp };
+}
+var LADDER = [
+{ key: 'light-it-up', title: 'Light it up', n: 2, tier: 'plain', stream: [['1', '11']], start: 0, goals: [{ t: 'glow', v: 1 }] },
+{ key: 'first-carry', title: 'The first carry', n: 2, tier: 'plain', stream: [['1', '11']], start: 1, goals: [{ t: 'make', v: 2 }, { t: 'make', v: 3 }] },
+{ key: 'hop-of-two', title: 'A hop of two', n: 3, tier: 'plain', stream: [['1', '11']], start: 3, goals: [{ t: 'run', len: 2 }] },
+{ key: 'over-the-edge', title: 'Over the edge', n: 3, tier: 'plain', stream: [['1', '11']], start: 6, goals: [{ t: 'over' }, { t: 'make', v: 1 }] },
+{ key: 'four-lights', title: 'Four lights', n: 4, tier: 'plain', stream: [['1', '11']], start: 0, goals: [{ t: 'make', v: 3 }, { t: 'make', v: 6 }] },
+{ key: 'four-hops', title: 'A hop on four', n: 4, tier: 'plain', stream: [['1', '11']], start: 0, goals: [{ t: 'make', v: 3 }, { t: 'run', len: 2 }] },
+{ key: 'first-drops', title: 'First drops', n: 4, tier: 'plain', stream: ['1'], start: 0,
+goals: [{ t: 'make', v: 3 }, { t: 'make', v: 4 }, { t: 'make', v: 8 }] },
+{ key: 'two-at-once', title: 'Two at once', challenge: true, n: 4, tier: 'plain', stream: ['11', '1', '1', '11', '1', '1'], start: 0,
+goals: [{ t: 'make', v: 6 }, { t: 'run', len: 2 }, { t: 'run', len: 3 }] },
+{ challenge: true, key: 'off-the-end', title: 'Off the end', n: 4, tier: 'plain', stream: ['1', '11', '101', '1', '11', '1'], start: 5,
+goals: [{ t: 'over' }, { t: 'make', v: 0 }, { t: 'run', len: 4 }] },
+{ challenge: true, key: 'eight-lights', title: 'Eight lights', n: 8, tier: 'plain', stream: ['1', '11', '101', '1', '111', '1'], start: 0,
+goals: [{ t: 'make', v: 20 }, { t: 'make', v: 64 }, { t: 'run', len: 4 }] },
+{ challenge: true, key: 'long-carry', title: 'Long carry', n: 8, tier: 'plain', stream: ['11', '1', '101', '111', '1', '11'], start: 16,
+goals: [{ t: 'run', len: 5 }, { t: 'make', v: 128 }, { t: 'run', len: 7 }] },
+{ challenge: true, key: 'round-the-ring', title: 'Round the ring', n: 8, tier: 'plain', stream: ['111', '1', '11', '1', '101', '1'], start: 240,
+goals: [{ t: 'overmake', v: 3 }, { t: 'make', v: 255 }, { t: 'make', v: 0 }] },
+{ challenge: true, key: 'carry-out', title: 'Carry-out', n: 8, tier: 'named', stream: ['11', '1', '101', '1', '111', '1'], start: 250,
+goals: [{ t: 'over' }, { t: 'overmake', v: 5 }, { t: 'run', len: 8 }] },
+{ key: 'signed-four', title: 'Signs, four bits', n: 4, tier: 'signed', stream: ['1', '11', '1', '101', '1', '11'], start: 2,
+goals: [{ t: 'sv', v: 1, c: 0 }, { t: 'sv', v: 0, c: 1 }, { t: 'sv', v: 1, c: 1 }] },
+{ challenge: true, key: 'signed-eight', title: 'Signs, eight bits', n: 8, tier: 'signed', stream: ['11', '1', '101', '1', '111', '1'], start: 96,
+goals: [{ t: 'sv', v: 1, c: 0 }, { t: 'sv', v: 0, c: 1 }, { t: 'sv', v: 1, c: 1 }] }
+];
+var FAMILIES = [
+{ key: 'four', title: 'Four lights', n: 4, tier: 'plain', pool: ['1', '11', '101'], kinds: ['make', 'run', 'over'], run: [2, 4], d: [1, 4], rand: false },
+{ key: 'eight', title: 'Eight lights', n: 8, tier: 'plain', pool: ['1', '11', '101', '111'], kinds: ['make', 'run'], run: [3, 6], d: [2, 6], rand: false },
+{ key: 'ring', title: 'Round the ring', n: 8, tier: 'named', pool: ['1', '11', '101', '111'], kinds: ['overmake', 'make', 'run'], run: [5, 8], d: [2, 7], rand: true },
+{ key: 'signed', title: 'Signs', n: 8, tier: 'signed', pool: ['1', '11', '101', '111'], kinds: ['sv', 'overmake'], run: [2, 2], d: [1, 6], rand: true }
+];
+function genStream(rng, pool) {
+for (var t = 0; t < 50; t++) {
+var s = [];
+for (var j = 0; j < P_LEN; j++) s.push(pool[rng.next() % pool.length]);
+if (pool.every(function (p) { return s.indexOf(p) >= 0; })) return { stream: s, fallback: false };
+}
+var f = [];
+for (var i = 0; i < P_LEN; i++) f.push(pool[i % pool.length]);
+return { stream: f, fallback: true };
+}
+function nextGoal(rng, fam, n, stream, row, phase) {
+var F = FAMILIES[fam], P = stream.length, g, d;
+for (var t = 0; t < TRIES; t++) {
+var kind = F.kinds[rng.next() % F.kinds.length];
+if (kind === 'make') { g = { t: 'make', v: rng.next() % (1 << n) }; if (g.v === row) continue; }
+else if (kind === 'run') g = { t: 'run', len: F.run[0] + rng.next() % (F.run[1] - F.run[0] + 1) };
+else if (kind === 'over') g = { t: 'over' };
+else if (kind === 'overmake') g = { t: 'overmake', v: rng.next() % (1 << n) };
+else { var p = SV[rng.next() % 3]; g = { t: 'sv', v: p[0], c: p[1] }; }
+d = dists(n, stream, g);
+if (deadEnds(d)) continue;
+var here = d[row * P + phase];
+if (here >= F.d[0] && here <= F.d[1]) return { goal: g, d: d, fallback: false };
+}
+g = { t: 'run', len: 1 };
+return { goal: g, d: dists(n, stream, g), fallback: true };
+}
+function ladderSpec(i) {
+var L = LADDER[i];
+return { ladder: i, key: L.key, title: L.title, n: L.n, tier: L.tier, stream: L.stream.slice(), start: L.start, goals: L.goals, challenge: !!L.challenge };
+}
+function genSpec(fam, seed, step) {
+var F = FAMILIES[fam], rng = rngFrom(seedState(fam, seed), step), st = genStream(rng, F.pool);
+var start = F.rand ? rng.next() % (1 << F.n) : 0;
+return { fam: fam, seed: seed, key: F.key, title: F.title, n: F.n, tier: F.tier, stream: st.stream, start: start,
+rngState: rng.s, step: step, streamFallback: st.fallback };
+}
+function Game(spec) {
+this.spec = spec; this.n = spec.n; this.stream = spec.stream; this.tier = spec.tier;
+this.row = spec.start; this.phase = 0; this.gi = 0; this.done = false; this.fallbacks = 0; this.hist = [];
+this.total = spec.goals ? spec.goals.length : GOALS;
+this.rng = spec.goals ? null : rngFrom(spec.rngState, spec.step);
+this.load();
+}
+Game.prototype.load = function () {
+if (this.spec.goals) { this.goal = this.spec.goals[this.gi]; this.d = dists(this.n, this.stream, this.goal); }
+else {
+var r = nextGoal(this.rng, this.spec.fam, this.n, this.stream, this.row, this.phase);
+this.goal = r.goal; this.d = r.d; this.fallbacks += r.fallback ? 1 : 0;
+}
+};
+Game.prototype.tray = function () { return Array.isArray(this.stream[this.phase]) ? this.stream[this.phase] : null; };
+Game.prototype.piece = function () {
+var tr = this.tray();
+return tr ? (tr.indexOf(this.pick) >= 0 ? this.pick : tr[0]) : this.stream[this.phase];
+};
+Game.prototype.toGo = function () { return this.d[this.row * this.stream.length + this.phase]; };
+Game.prototype.best = function () { return bestMove(this.n, this.stream, this.phase, this.row, this.goal, this.d); };
+Game.prototype.snap = function () {
+return [this.row, this.phase, this.gi, this.done, this.goal, this.d, this.rng ? this.rng.s : null, this.fallbacks];
+};
+Game.prototype.undo = function () {
+if (!this.hist.length) return false;
+var s = this.hist.pop();
+this.row = s[0]; this.phase = s[1]; this.gi = s[2]; this.done = s[3]; this.goal = s[4]; this.d = s[5];
+if (this.rng) this.rng.s = s[6];
+this.fallbacks = s[7];
+return true;
+};
+Game.prototype.path = function (limit) {
+var row = this.row, ph = this.phase, out = [], P = this.stream.length;
+while (out.length < (limit || 12)) {
+var b = bestMove(this.n, this.stream, ph, row, this.goal, this.d);
+if (b.k < 0) break;
+out.push([b.k, b.piece]);
+var r = add(this.n, row, b.piece, b.k);
+if (met(this.goal, r)) break;
+row = r.after; ph = (ph + 1) % P;
+}
+return out;
+};
+Game.prototype.drop = function (slot, piece) {
+this.hist.push(this.snap());
+var tr = this.tray(), pc = tr && piece && tr.indexOf(piece) >= 0 ? piece : this.piece();
+var k = slotK(this.n, pc, slot), r = add(this.n, this.row, pc, k);
+var ok = !this.done && met(this.goal, r);
+this.row = r.after; this.phase = (this.phase + 1) % this.stream.length;
+if (ok) { this.gi++; if (this.gi >= this.total) this.done = true; else this.load(); }
+return { res: r, met: ok, k: k, piece: pc };
+};
+function replay(spec, events) {
+var g = new Game(spec);
+events.forEach(function (e) { if (e[0] === 'd') g.drop(e[1], e[2]); else g.undo(); });
+return g;
+}
+function Practice(n) { this.n = n; this.row = 0; this.hist = []; this.tier = 'plain'; }
+Practice.prototype.fits = function (piece) { return piece.length <= this.n; };
+Practice.prototype.drop = function (piece, slot) {
+var k = slotK(this.n, piece, slot);
+this.hist.push(this.row);
+var r = add(this.n, this.row, piece, k);
+this.row = r.after;
+return { res: r, k: k };
+};
+Practice.prototype.clear = function () { this.hist.push(this.row); this.row = 0; };
+Practice.prototype.undo = function () { if (!this.hist.length) return false; this.row = this.hist.pop(); return true; };
+var MINUS = '−';
+function num(x) { return x < 0 ? MINUS + String(-x) : String(x); }
+function bits(v, n) {
+var s = '';
+for (var i = n - 1; i >= 0; i--) { s += (v >> i) & 1; if (i && i % 4 === 0) s += ' '; }
+return s;
+}
+function plural(k, one, many) { return k + ' ' + (k === 1 ? one : many); }
+function goalText(g, n, tier) {
+var plain = tier === 'plain';
+switch (g.t) {
+case 'make': return plain ? 'Make the lights read ' + bits(g.v, n) + '.' : 'Make the row read ' + bits(g.v, n) + ' (' + g.v + ').';
+case 'run': return 'In one drop, make the carry hop left at least ' + plural(g.len, 'time', 'times') + '.';
+case 'over': return plain ? 'Make a carry hop off the left end.' : 'Make the carry-out c' + n + ' equal 1.';
+case 'overmake': return plain ? 'Make a carry hop off the left end and leave the lights reading ' + bits(g.v, n) + '.'
+: 'Make c' + n + ' = 1 and leave ' + bits(g.v, n) + ' (' + g.v + ').';
+case 'sv': return 'Make V = ' + g.v + ' with c' + n + ' = ' + g.c + '.';
+case 'glow': return g.v === 1 ? 'Make a light glow.' : 'Make ' + g.v + ' lights glow.';
+}
+return '';
+}
+function goalSub(g, tier) {
+if (tier === 'plain') {
+if (g.t === 'glow') return 'Any drop lights something here: try any column.';
+if (g.t === 'make') return 'A corner mark shows each light that differs from the goal.';
+if (g.t === 'run') return 'On a lit light, a 1 makes it dark and hops left, maybe again.';
+if (g.t === 'over' || g.t === 'overmake') return 'A hop past the leftmost light is lost.';
+}
+if (g.t !== 'sv') return '';
+if (g.v && !g.c) return 'Signed overflow, but no carry-out.';
+if (!g.v) return 'A carry-out, but no signed overflow.';
+return 'Signed overflow and a carry-out together.';
+}
+function carryLine(r) {
+if (!r.count) return 'No carry.';
+if (r.run === 1) return r.count === 1 ? 'One carry hop.' : r.count + ' carries, one hop each.';
+return 'The carry hopped ' + r.run + ' times.';
+}
+function differ(a, b, n) { var k = 0; for (var i = 0; i < n; i++) if (((a ^ b) >> i) & 1) k++; return k; }
+function progressText(g, r, n, tier) {
+if (met(g, r)) return '';
+var plain = tier === 'plain';
+switch (g.t) {
+case 'make': return 'Not yet: ' + plural(differ(r.after, g.v, n), 'light differs', 'lights differ') + ' from the goal.';
+case 'run': return r.run ? 'Your longest carry hopped ' + plural(r.run, 'time', 'times') + '. Need at least ' + g.len + '.'
+: 'No carry: drop on a lit light. Need at least ' + plural(g.len, 'hop', 'hops') + '.';
+case 'over': return plain ? 'Not yet: nothing went off the left end.' : 'Not yet: c' + n + ' = 0.';
+case 'overmake':
+if (!r.cout) return plain ? 'Not yet: nothing went off the left end.' : 'Not yet: c' + n + ' = 0.';
+return plain ? 'A carry went off, but the lights read ' + bits(r.after, n) + '.'
+: 'c' + n + ' = 1, but the row reads ' + bits(r.after, n) + '.';
+case 'sv': return 'Now V = ' + r.v + ' and c' + n + ' = ' + r.cout + '. Need V = ' + g.v + ', c' + n + ' = ' + g.c + '.';
+case 'glow': return 'Not yet: ' + plural(lit(r.after), 'light glows', 'lights glow') + '. Need ' + g.v + '.';
+}
+return '';
+}
+var PIECE_ORDER = ['1', '11', '101', '111'];
+function example(g, n) {
+var best = null, bk = null;
+for (var row = 0; row < (1 << n); row++) {
+var pop = differ(row, 0, n);
+for (var pi = 0; pi < PIECE_ORDER.length; pi++) {
+var p = PIECE_ORDER[pi];
+for (var k = 0; k <= n - p.length; k++) {
+var r = add(n, row, p, k);
+if (!met(g, r)) continue;
+var key = [g.t === 'run' ? r.run - g.len : 0, pop, pi, k, row];
+if (!bk || lessKey(key, bk)) { bk = key; best = { row: row, piece: p, k: k, res: r }; }
+}
+}
+}
+return best;
+}
+function lessKey(a, b) { for (var i = 0; i < a.length; i++) { if (a[i] !== b[i]) return a[i] < b[i]; } return false; }
+function exampleText(g, ex, n, tier) {
+var r = ex.res, s = bits(r.before, n) + ' + ' + bits(r.operand, n) + ' = ' + bits(r.after, n) + (r.cout ? ', and a 1 goes off.' : '.');
+switch (g.t) {
+case 'make': return s + ' The lights now read the goal.';
+case 'run': return s + ' Each arrow is one hop: ' + plural(r.run, 'hop', 'hops') + '. A hop off the left end counts too.';
+case 'over': return s + (tier === 'plain' ? ' The last hop leaves the left end.' : ' The carry-out c' + n + ' is 1.');
+case 'overmake': return s + (tier === 'plain' ? ' A 1 hops off and the goal pattern is left.' : ' c' + n + ' = 1 and the goal pattern is left.');
+case 'sv': return s + ' Here V = ' + r.v + ' and c' + n + ' = ' + r.cout + '.';
+case 'glow': return s + ' A light glows now.';
+}
+return s;
+}
+function dropText(r, n, tier, noCarryLine) {
+var full = 1 << n, half = full >> 1;
+if (tier === 'signed') {
+return 'Signed: ' + num(r.xa) + ' + ' + num(r.xb) + ' = ' + num(r.xsum) + '. ' +
+(r.v ? 'That is outside ' + num(-half) + ' to ' + (half - 1) + ', so the row reads ' + num(r.xr) + ': V = 1.'
+: 'It fits, so V = 0.') + ' Carry-out c' + n + ' = ' + r.cout + '.';
+}
+var s = r.before + ' + ' + r.operand + ' = ' + r.sum + '. ';
+if (tier === 'named') s += r.cout ? 'c' + n + ' = 1, so the row keeps ' + r.sum + ' ' + MINUS + ' ' + full + ' = ' + r.after + '. '
+: 'c' + n + ' = 0. ';
+else if (r.cout) s += 'A carry fell off the left end, so the row keeps ' + r.after + '. ';
+return noCarryLine ? s.replace(/ $/, '') : s + carryLine(r);
+}
+function statusText(game, out) {
+var miss = !out.met && !game.done;
+var s = dropText(out.res, game.n, game.tier, miss && game.goal.t === 'run');
+if (miss) s += ' ' + progressText(game.goal, out.res, game.n, game.tier);
+if (out.met) s += game.done ? ' Goal done. Puzzle done.' : ' Goal done. Next: ' + goalText(game.goal, game.n, game.tier);
+return s;
+}
+var LOOK = { make: 'Look at the corner marks: those lights differ from the goal.',
+run: 'Look for lit lights side by side, then drop on the right one.',
+over: 'Look at the leftmost light: light it before a carry can leave.',
+sv: 'Look at the left light: it shows the sign.',
+glow: 'Look for a dark light: a drop there lights it.' };
+function hintText(game, step) {
+var g = game.goal;
+if (step === 1) return LOOK[g.t === 'overmake' ? 'over' : g.t];
+var tray = !!game.tray();
+if (step === 2) { var b = game.best(); return 'One good drop: ' + (tray ? 'piece ' + b.piece + ', ' : '') + 'right end on the ' + (1 << b.k) + 's column. It is not the only one.'; }
+var path = game.path(), cols = path.slice(0, 4).map(function (s) { return (1 << s[0]) + 's' + (tray ? ' (' + s[1] + ')' : ''); }).join(', ');
+return 'Path to the goal: ' + cols + ' column' + (path.slice(0, 4).length > 1 ? 's' : '') + (path.length > 4 ? ', then look again' : '') + '.';
+}
+function slotLabel(n, piece, slot) {
+var k = slotK(n, piece, slot);
+return 'Drop with its right end on the ' + (1 << k) + 's column, adding ' + (pieceValue(piece) << k);
+}
+function sweepK(n, piece, t) {
+var m = n - piece.length;
+if (m <= 0) return 0;
+var u = t % (2 * m);
+return u <= m ? m - u : u - m;
+}
+function Sweep(game) { this.game = game; this.T = 0; this.t = 0; this.log = []; }
+Sweep.prototype.k = function () { return sweepK(this.game.n, this.game.piece(), this.t); };
+Sweep.prototype.tick = function () { this.T += 1; this.t += 1; };
+Sweep.prototype.drop = function () {
+var k = this.k(), out = this.game.drop(k);
+this.log.push(this.T); this.t = 0;
+return out;
+};
+function sweepReplay(spec, log, upto) {
+var sw = new Sweep(new Game(spec)), ks = [], i = 0;
+while (sw.T <= upto) {
+while (i < log.length && log[i] === sw.T) { ks.push(sw.k()); sw.drop(); i++; }
+if (sw.T === upto) break;
+sw.tick();
+}
+return { ks: ks, row: sw.game.row, gi: sw.game.gi, done: sw.game.done, T: sw.T };
+}
+var RATES = [2, 3, 4], RATE_NAMES = ['Slow', 'Steady', 'Quick'], GAP_MS = 250;
+function pacer(rate) { return { rate: rate, base: null, offset: 0, last: null, paused: true, why: 'start' }; }
+function pacerFrame(p, ts, taken) {
+if (p.paused) return 0;
+if (p.base === null || p.last === null) { p.base = ts; p.last = ts; p.offset = taken; return 0; }
+if (ts - p.last > GAP_MS) { pause(p, 'gap'); return 0; }
+p.last = ts;
+var due = p.offset + Math.floor((ts - p.base) * p.rate / 1000);
+return due > taken ? due - taken : 0;
+}
+function pause(p, why) { p.paused = true; p.why = why; p.base = null; p.last = null; }
+function resume(p) { p.paused = false; p.why = ''; p.base = null; p.last = null; }
+function setRate(p, rate) { p.rate = rate; p.base = null; p.last = null; }
+var api = {
+replay: replay, Practice: Practice, progressText: progressText, example: example, exampleText: exampleText, plural: plural,
+sweepK: sweepK, Sweep: Sweep, sweepReplay: sweepReplay, RATES: RATES, RATE_NAMES: RATE_NAMES, GAP_MS: GAP_MS,
+pacer: pacer, pacerFrame: pacerFrame, pause: pause, resume: resume, setRate: setRate,
+P_LEN: P_LEN, GOALS: GOALS, LADDER: LADDER, FAMILIES: FAMILIES, xs: xs, seedState: seedState, add: add, met: met,
+dists: dists, deadEnds: deadEnds, bestMove: bestMove, slotK: slotK, pieceValue: pieceValue, ladderSpec: ladderSpec,
+genSpec: genSpec, nextGoal: nextGoal, rngFrom: rngFrom, Game: Game, bits: bits, num: num, goalText: goalText,
+goalSub: goalSub, dropText: dropText, carryLine: carryLine, statusText: statusText, hintText: hintText, slotLabel: slotLabel
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = CarryStackLogic; }
+var CarryStack = (function () {
+'use strict';
+var G = CarryStackLogic;
+var PREFIX = 'CS', VERSION = 2, LADDER_FAMILY = 4;
+var CH6 = 'read/chapter-06/#', CH1 = 'read/chapter-01/#';
+var WHY = {
+column: { href: CH6 + 'sec:one-column', line: 'Each column adds two bits and the carry from its right.', link: 'Section 6.2: half adders and full adders' },
+ripple: { href: CH6 + 'sec:ripple', line: 'The carry passes from column to column: a ripple.', link: 'Section 6.3: the ripple-carry adder' },
+wrap: { href: CH1 + 'sec:wrap-around', line: 'A row of fixed width wraps round instead of growing.', link: 'Section 1.4.3: counting past the largest pattern' },
+cout: { href: CH6 + 'sec:unsigned-addition', line: 'The carry out of the left end is the carry-out.', link: 'Section 6.3.1: carry-out and unsigned overflow' },
+tc: { href: CH1 + 'sec:twos-complement', line: 'In two’s complement the left column counts negative.', link: 'Section 1.5.3: two’s complement' },
+signed: { href: CH6 + 'sec:signed-overflow', line: 'Signed overflow: the true sum does not fit the range.', link: 'Section 6.5.1: signed overflow' },
+both: { href: CH6 + 'sec:carry-vs-overflow', line: 'One sum can show a carry-out, signed overflow, both or neither.', link: 'Section 6.5.2: carry-out is not signed overflow' },
+delay: { href: CH6 + 'sec:carry-delay', line: 'A long carry run is what makes a ripple adder slow.', link: 'Section 6.7: how long does the carry take?' }
+};
+var MODES = [
+{ id: 'practice', name: 'Practice', sub: 'No goals.', practice: true },
+{ id: 'first', name: 'First steps', sub: 'One idea at a time.', ladder: [0, 1, 2, 3, 4, 5, 6], easy: true },
+{ id: 'more', name: 'More lights', sub: 'Four and eight lights.', ladder: [7, 8, 9, 10, 11] },
+{ id: 'flags', name: 'Flags', sub: 'Carry-out, overflow.', tag: 'after the section', ladder: [12, 13, 14] },
+{ id: 'endless', name: 'Endless', sub: 'New goals, no end.', fams: [0, 1, 2, 3] },
+{ id: 'sweep', name: 'Sweep', sub: 'Drop it in time.', tag: 'Paced', fams: [0, 1, 2, 3], sweep: true }
+];
+var SWEEP = 5, PRACTICE = 0, PIECES = ['1', '11', '101', '111'];
+var COACH = ['Pick a piece in the tray: either works.', 'Go to the column marked NEXT, or any column.',
+'Press it: the piece drops and is added to the row.'];
+var HOWTO_PRACTICE = ['Pick a piece, then a column: arrow keys, or point.', 'Drop it: Space, Enter, or a tap. Watch the sum.',
+'Undo takes back the last drop. Clear turns every light off.'];
+var HOWTO = ['Move the piece over a column: arrow keys, or point.', 'Drop it: Space, Enter, or a tap. It is added to the row.',
+'A lit light plus 1 goes dark and carries 1 to the left.'];
+var HOWTO_SWEEP = ['The piece moves along the columns on its own.', 'Drop it where it is: Space, Enter, or a tap.',
+'Step: one press moves it one column. Run: it moves at your speed.'];
+var S, R, shell, say, root, W;
+function el(t, p, c) { return shell.el(t, p, c); }
+function href(key) { return root.getAttribute('data-root') + WHY[key].href; }
+function sweeping() { return S.mode === SWEEP; }
+function practising() { return S.mode === PRACTICE; }
+function puzzleFor(family, seed) {
+var spec = family === LADDER_FAMILY ? G.ladderSpec(seed) : G.genSpec(family, seed, shell.prng);
+return { family: family, seed: seed, spec: spec, code: shell.encode(PREFIX, VERSION, family, seed) };
+}
+function modeOf(p) {
+for (var i = 0; i < MODES.length; i++) {
+var m = MODES[i];
+if (p.family === LADDER_FAMILY && m.ladder && m.ladder.indexOf(p.seed) >= 0) return { m: i, k: m.ladder.indexOf(p.seed) };
+if (p.family !== LADDER_FAMILY && m.fams && m.fams.indexOf(p.family) >= 0) return { m: i, k: m.fams.indexOf(p.family) };
+}
+return { m: 0, k: 0 };
+}
+function levelOf(mi, k) {
+var m = MODES[mi];
+if (m.practice) return { practice: k + 2 };
+if (m.ladder) return puzzleFor(LADDER_FAMILY, m.ladder[k]);
+return puzzleFor(m.fams[k], S.seeds[m.fams[k]]);
+}
+function freshPuzzle() {
+var f = S.p.family;
+if (f === LADDER_FAMILY) f = [0, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 2, 3, 3][S.p.seed];
+S.seeds[f] = (S.seeds[f] + 1) % shell.SEEDS;
+return puzzleFor(f, S.seeds[f]);
+}
+function nextPuzzle() {
+if (S.p.family === LADDER_FAMILY && S.p.seed + 1 < G.LADDER.length) return puzzleFor(LADDER_FAMILY, S.p.seed + 1);
+if (S.p.family === LADDER_FAMILY) return puzzleFor(0, S.seeds[0]);
+return freshPuzzle();
+}
+function practiceGame(n) {
+var pr = new G.Practice(n);
+return { practice: true, pr: pr, n: n, tier: 'plain', phase: 0, gi: 0, total: 0, done: false, goal: null, hist: pr.hist,
+spec: { title: 'Practice', n: n }, stream: ['1'],
+get row() { return pr.row; },
+piece: function () { return pr.fits(S.prPiece) ? S.prPiece : '1'; },
+drop: function (slot) { var o = pr.drop(this.piece(), slot); return { res: o.res, met: false, k: o.k }; },
+undo: function () { return pr.undo(); } };
+}
+function load(p, msg, mi) {
+stopRun();
+if (p.practice) {
+S.p = { family: -1, seed: p.practice, spec: { n: p.practice, title: 'Practice' }, code: '' };
+S.g = practiceGame(p.practice); S.goalsSeen = []; S.hintStep = 0; S.used3 = false; S.last = null; S.sel = p.practice - 1;
+S.mode = PRACTICE; S.k = p.practice - 2; S.sw = null; S.hintK = null;
+render(true);
+say(msg || 'Practice: pick a piece and a column. There is no goal.', 'status');
+return;
+}
+S.p = p; S.g = new G.Game(p.spec); S.goalsSeen = [S.g.goal]; S.hintStep = 0; S.used3 = false; S.last = null; S.sel = p.spec.n - 1; S.hintK = null;
+var mk = modeOf(p);
+S.mode = mi === undefined ? mk.m : mi; S.k = mk.k;
+S.sw = new G.Sweep(S.g);
+G.pause(S.pc, 'start');
+if (p.spec.ladder === 0) { var nk = -1, pc = S.g.piece();
+for (var k = 0; k <= S.g.n - pc.length && nk < 0; k++) if (G.met(S.g.goal, G.add(S.g.n, S.g.row, pc, k))) nk = k;
+if (nk >= 0) S.sel = nk; }
+render(true);
+say(msg || (sweeping() ? (S.run === 'step' ? 'Step mode: Move shifts the piece one column. Drop adds it.' : 'Press Start, or choose Step.')
+: 'Arrow keys or a tap pick the column; Space, Enter or a tap drops.'), 'status');
+}
+function skeleton() {
+R = {};
+R.modes = shell.picker(W.mode, 'modes', MODES.map(function (m, i) {
+return { text: m.name, sub: m.sub, tag: m.tag, on: function () { if (S.mode !== i) load(levelOf(i, m.practice ? 2 : 0), null, i); } };
+}));
+R.levelBox = el('div', { class: 'level-box' });
+R.level = el('p', { class: 'level' });
+R.code = el('p', { class: 'code' });
+R.goal = el('p', { class: 'goal', id: 'cs-goal' });
+R.mini = el('div', { class: 'cs-mini', 'aria-hidden': 'true' });
+R.exQ = el('button', { type: 'button', class: 'btn cs-exq', text: '?', 'aria-label': 'Show an example of this goal', 'aria-expanded': 'false',
+'aria-controls': 'cs-ex', on: { click: function () { R.ex.open = !R.ex.open; R.exQ.setAttribute('aria-expanded', String(R.ex.open)); } } });
+R.goalRow = el('div', { class: 'cs-goalrow' }, [R.goal, R.mini, R.exQ]);
+R.exBody = el('div', { class: 'cs-ex-b' });
+R.ex = el('details', { class: 'cs-ex', id: 'cs-ex', name: 'cs-side' }, [el('summary', { text: 'Example' }), R.exBody]);
+R.ex.addEventListener('toggle', function () { R.exQ.setAttribute('aria-expanded', String(R.ex.open)); });
+R.sub = el('div', { class: 'subs cs-subs' });
+R.grid = el('div', { class: 'cs-grid' });
+R.readPh = el('p', { class: 'cs-read-ph' });
+R.status = el('p', { class: 'status' });
+R.msgWhy = el('div', { class: 'cs-msgwhy', hidden: true });
+R.hintBtn = el('button', { type: 'button', class: 'btn', text: W.hint, on: { click: onHint } });
+R.againBtn = el('button', { type: 'button', class: 'btn', text: W.startAgain, on: { click: function () { load(puzzleFor(S.p.family, S.p.seed), null, S.mode); } } });
+R.nextBtn = el('button', { type: 'button', class: 'btn', text: W.newPuzzle, on: { click: onNext } });
+R.undoBtn = el('button', { type: 'button', class: 'btn', text: 'Undo', 'aria-label': 'Undo the last drop', on: { click: onUndo } });
+R.clearBtn = el('button', { type: 'button', class: 'btn', text: 'Clear', on: { click: onClear } });
+R.tools = el('div', { class: 'tools' }, [R.hintBtn, R.undoBtn, R.clearBtn, R.againBtn, R.nextBtn]);
+R.pieceBtns = PIECES.map(function (pc) {
+return el('button', { type: 'button', class: 'btn cs-pbtn', 'aria-pressed': 'false', 'aria-label': 'Piece ' + pc, on: { click: function () { setPiece(pc); } } },
+pc.split('').map(function (b) { return el('i', { class: b === '1' ? 'on' : '' }); }).concat([el('span', { text: pc })]));
+});
+R.pieces = el('div', { class: 'cs-pieces', role: 'group', 'aria-label': 'Piece', hidden: true }, [R.pieceLab = el('span', { class: 'cs-pl', text: 'Piece' })].concat(R.pieceBtns));
+function pbtn(text, fn) { return el('button', { type: 'button', class: 'btn', text: text, on: { click: fn } }); }
+R.mStep = pbtn('Step', function () { setRun('step'); });
+R.mRun = pbtn('Run', function () { setRun('run'); });
+R.rates = G.RATE_NAMES.map(function (nm, i) { return pbtn(nm, function () { setRate(i); }); });
+R.main = pbtn('Start', onMain);
+R.drop = pbtn('Drop', function () { onDrop(0); });
+R.drop.classList.add('cs-dropbtn');
+R.paced = el('div', { class: 'cs-paced', hidden: true }, [
+el('div', { class: 'cs-pg', role: 'group', 'aria-label': 'Paced: step or run' }, [R.mStep, R.mRun]),
+el('div', { class: 'cs-pg cs-rates', role: 'group', 'aria-label': 'Speed' }, R.rates),
+el('div', { class: 'cs-pg' }, [R.main, R.drop])]);
+R.board = el('section', { class: 'board px cs-board', 'aria-labelledby': 'cs-goal' }, [
+el('div', { class: 'level-row' }, [R.level, R.code]), R.goalRow, R.sub, R.grid, R.readPh,
+R.paced, el('div', { class: 'cs-foot' }, [el('div', { class: 'cs-msg' }, [R.status, R.msgWhy]), R.tools])]);
+R.goals = el('ol', { class: 'cs-goals' });
+R.allGoals = el('details', { class: 'cs-all', name: 'cs-side' }, [el('summary', { text: 'All goals' }), R.goals]);
+R.howto = el('section', { class: 'howto' });
+R.side = el('aside', { class: 'side cs-side' }, [R.levelBox, R.pieces, R.ex, R.allGoals, R.howto]);
+shell.clear(root);
+root.appendChild(R.modes.node);
+root.appendChild(el('div', { class: 'layout cs' }, [el('div', { class: 'main' }, [R.board]), R.side]));
+say = shell.live(R.status);
+R.n = 0; R.levelMode = -1;
+}
+function chal(m, k) { return !!(m.ladder && G.LADDER[m.ladder[k]].challenge); }
+function buildLevels() {
+var m = MODES[S.mode], items = m.practice ? [2, 3, 4, 5, 6, 7, 8] : (m.ladder || m.fams), count = items.length;
+shell.clear(R.levelBox);
+R.levels = shell.picker(m.practice ? 'Lights' : W.level, 'levels', items.map(function (x, k) {
+return { text: String(m.practice ? x : k + 1), label: m.practice ? x + ' lights' : shell.levelText(k + 1, count) + (chal(m, k) ? ', challenge' : ''),
+on: function () { load(levelOf(S.mode, k), null, S.mode); } };
+}));
+R.levels.buttons.forEach(function (b, k) { if (chal(m, k)) b.classList.add('chal'); });
+function step(d) { var k = S.k + d; if (k >= 0 && k < count) load(levelOf(S.mode, k), null, S.mode); }
+R.prev = el('button', { type: 'button', class: 'btn', 'aria-label': 'Previous level', text: '‹', on: { click: function () { step(-1); } } });
+R.next = el('button', { type: 'button', class: 'btn', 'aria-label': 'Next level', text: '›', on: { click: function () { step(1); } } });
+var stp = el('div', { class: 'stepper' });
+R.levels.node.replaceChild(stp, R.levels.list);
+[R.prev, R.levels.list, R.next].forEach(function (x) { stp.appendChild(x); });
+R.levelBox.appendChild(R.levels.node);
+var first = -1;
+for (var k = 0; k < count; k++) if (chal(m, k)) { first = k; break; }
+if (first >= 0) R.levelBox.appendChild(el('p', { class: 'cs-chal-note' }, [el('span', { class: 'tag cs-chal', text: 'Challenge' }),
+first === 0 ? ' All levels here.' : ' From level ' + (first + 1) + ' on.']));
+R.levelMode = S.mode;
+}
+function span(cls, text, extra) { return el('span', Object.assign({ class: cls, text: text || '' }, extra || {})); }
+function buildGrid(n) {
+shell.clear(R.grid);
+R.grid.style.setProperty('--n', n);
+R.grid.className = 'cs-grid cs-n' + n + (S.g.tier === 'plain' ? ' cs-plain' : '');
+R.slots = []; R.carry = []; R.cells = []; R.ws = []; R.sumRows = [];
+var c;
+R.grid.appendChild(span('lab', '', { 'aria-hidden': 'true' }));
+R.grid.appendChild(span('cs-off-l', 'off', { 'aria-hidden': 'true' }));
+R.track = el('div', { class: 'cs-track', role: 'group', 'aria-label': 'Columns: arrow keys move the piece, Space or Enter drops it' });
+for (c = n - 1; c >= 0; c--) {
+(function (c) {
+var b = el('button', { type: 'button', class: 'cs-slot', on: {
+click: function () { onDrop(c); },
+focus: function () { if (!sweeping() && S.sel !== c) { S.sel = c; renderTrack(false); } },
+pointerenter: function () { if (!sweeping() && S.sel !== c) { S.sel = c; renderTrack(false); } } } },
+[el('span', { class: 'cs-pc' }), el('span', { class: 'cs-pw', 'aria-hidden': 'true' })]);
+b._c = c;
+R.slots.push(R.track.appendChild(b));
+}(c));
+}
+R.grid.appendChild(R.track);
+R.pval = R.grid.appendChild(span('val cs-pval', '', { 'aria-hidden': 'true' }));
+R.grid.appendChild(span('lab'));
+R.offC = R.grid.appendChild(span('cs-off-c'));
+for (c = n - 1; c >= 0; c--) R.carry.push(R.grid.appendChild(span('cs-c')));
+R.grid.appendChild(span('val'));
+R.grid.appendChild(span('lab'));
+R.offR = R.grid.appendChild(span('cs-off-r', '', { 'aria-hidden': 'true' }));
+R.rowEl = el('div', { class: 'cs-row', role: 'img' });
+for (c = n - 1; c >= 0; c--) R.cells.push(R.rowEl.appendChild(span('cs-cell')));
+R.grid.appendChild(R.rowEl);
+R.read = R.grid.appendChild(el('div', { class: 'val cs-read' }));
+R.grid.appendChild(span('lab')); R.grid.appendChild(span(''));
+R.wRow = el('div', { class: 'cs-ws', 'aria-hidden': 'true' });
+for (c = n - 1; c >= 0; c--) R.ws.push(R.wRow.appendChild(span('cs-w')));
+R.grid.appendChild(R.wRow);
+R.grid.appendChild(span('val'));
+R.sum = el('div', { class: 'cs-sum', role: 'table', 'aria-label': 'The last drop as a column addition' });
+R.grid.appendChild(R.sum);
+R.slotSync = shell.roving(R.track, 'button.cs-slot');
+R.n = n;
+}
+function render(fresh) {
+var g = S.g, n = g.n, sp = S.p.spec, m = MODES[S.mode];
+if (R.levelMode !== S.mode) buildLevels();
+R.modes.set(S.mode);
+R.levels.set(S.k);
+var count = m.practice ? 7 : (m.ladder || m.fams).length, pr = practising();
+shell.enable(R.prev, S.k > 0); shell.enable(R.next, S.k < count - 1);
+if (fresh || R.n !== n || R.tier !== g.tier) { buildGrid(n); R.tier = g.tier; }
+var note = g.tier === 'named' ? ' · after section 6.3' : g.tier === 'signed' ? ' · after section 6.5' : '';
+shell.clear(R.level);
+R.level.appendChild(document.createTextNode(pr ? 'Practice · ' + n + ' lights · no goals' : shell.levelText(S.k + 1, count) + ' · ' + sp.title + note));
+if (sweeping()) R.level.appendChild(el('span', { class: 'tag', text: 'Paced' }));
+if (sp.challenge) R.level.appendChild(el('span', { class: 'tag cs-chal', text: 'Challenge' }));
+if (m.easy) R.level.appendChild(el('span', { class: 'tag cs-easy', text: 'Easy' }));
+R.code.textContent = pr ? '' : shell.codeText(S.p.code);
+R.code.hidden = pr;
+R.board.classList.toggle('cs-practice', pr);
+var tray = !pr && g.tray ? g.tray() : null;
+R.pieces.hidden = !pr && !tray;
+R.pieceLab.textContent = tray ? 'Tray: pick a piece' : 'Piece';
+R.pieceBtns.forEach(function (b, i) {
+b.hidden = !!tray && tray.indexOf(PIECES[i]) < 0;
+b.setAttribute('aria-pressed', String(PIECES[i] === (tray ? g.piece() : S.prPiece)));
+shell.enable(b, !pr || PIECES[i].length <= n);
+});
+R.hintBtn.hidden = pr; R.againBtn.hidden = pr; R.nextBtn.hidden = pr; R.clearBtn.hidden = !pr; R.undoBtn.hidden = sweeping();
+shell.enable(R.undoBtn, g.hist.length > 0);
+R.board.classList.toggle('cs-sweeping', sweeping());
+R.board.classList.toggle('cs-signed', g.tier === 'signed');
+R.board.classList.toggle('cs-hinting', S.hintStep > 0);
+renderGoal(); renderExample(); renderTrack(fresh); renderRow(fresh); renderSum(); renderGoals(); renderHowto(); renderWhy(); renderPaced();
+var done = g.done;
+R.nextBtn.textContent = done ? W.nextPuzzle : W.newPuzzle;
+R.nextBtn.classList.toggle('primary', done);
+if (!pr) shell.enable(R.hintBtn, !done && S.hintStep < hintMax());
+if (!S.hintStep) R.msgWhy.hidden = true;
+}
+function hintMax() { return S.used3 ? 2 : 3; }
+function inRun(r, c) {
+if (!r || !r.carries[c]) return false;
+var lo = c, hi = c;
+while (lo - 1 >= 1 && r.carries[lo - 1]) lo--;
+while (hi + 1 < r.carries.length && r.carries[hi + 1]) hi++;
+return hi - lo + 1 === r.run;
+}
+function differs(c) {
+var g = S.g;
+if (!g.goal || g.done || (g.goal.t !== 'make' && g.goal.t !== 'overmake')) return false;
+return ((g.row ^ g.goal.v) >> c) & 1;
+}
+function miniRow(v, n, cls, hops, cout) {
+var row = el('span', { class: 'mr ' + (cls || '') });
+row.appendChild(el('i', { class: 'mo' + (cout ? ' hop' : '') }));
+for (var c = n - 1; c >= 0; c--) {
+row.appendChild(el('i', { class: 'mb' + ((v >> c) & 1 ? ' on' : '') }));
+row.appendChild(el('i', { class: 'mg' + (hops && c > 0 && hops[c] ? ' hop' : '') }));
+}
+return row;
+}
+function renderExample() {
+var g = S.g, n = g.n;
+shell.clear(R.mini); shell.clear(R.exBody);
+var ex = g.done || !g.goal ? null : G.example(g.goal, n);
+R.mini.hidden = !ex; R.exQ.hidden = !ex; R.ex.hidden = !ex;
+if (!ex) return;
+var r = ex.res;
+R.mini.appendChild(miniRow(r.before, n, 'before'));
+R.mini.appendChild(miniRow(r.operand, n, 'piece'));
+R.mini.appendChild(miniRow(r.after, n, 'after', r.carries, r.cout));
+var t = el('div', { class: 'cs-ex-g', role: 'table', 'aria-label': 'Example: a drop that meets this kind of goal' });
+t.style.setProperty('--n', n);
+function line(label, lead, bitsOf, cls) {
+var cells = [el('span', { class: 'h', role: 'rowheader', text: label }), el('span', { class: 'd lead', role: 'cell', text: lead })];
+for (var c = n - 1; c >= 0; c--) cells.push(el('span', { class: 'd' + bitsOf.cls(c), role: 'cell', text: bitsOf.t(c) }));
+t.appendChild(el('div', { class: 'r ' + (cls || ''), role: 'row' }, cells));
+}
+line('carry in', r.cout ? '1' : '', { t: function (c) { return c > 0 && r.carries[c] ? '1' : ''; }, cls: function (c) { return c > 0 && r.carries[c] ? ' hop' : ''; } }, 'cr');
+line('row', '', { t: function (c) { return String((r.before >> c) & 1); }, cls: function () { return ''; } });
+line('piece', '+', { t: function (c) { return String((r.operand >> c) & 1); }, cls: function () { return ''; } });
+line('result', r.cout ? '1' : '', { t: function (c) { return String((r.after >> c) & 1); }, cls: function () { return ''; } }, 'res');
+R.exBody.appendChild(t);
+R.exBody.appendChild(el('p', { class: 'cs-ex-t', text: G.exampleText(g.goal, ex, n, g.tier) }));
+R.exBody.appendChild(el('p', { class: 'cs-ex-n', text: 'This is one example, not the answer for your row.' }));
+var kind = g.goal.t + '/' + g.tier;
+if (!S.seenKinds[kind] && S.p.spec.ladder !== 0) { S.seenKinds[kind] = true; R.ex.open = true; }
+R.exQ.setAttribute('aria-expanded', String(R.ex.open));
+}
+function renderGoal() {
+var g = S.g;
+shell.clear(R.goal);
+if (g.practice) {
+R.goal.appendChild(el('span', { text: 'Practice: drop anything.' }));
+R.goal.classList.remove('long');
+shell.clear(R.sub);
+R.sub.appendChild(el('p', { class: 'sub cs-prog', text: 'No goal here. Pick a piece and a column, and watch the sum and the hops.' }));
+return;
+}
+var text = g.done ? 'Puzzle done' : G.goalText(g.goal, g.n, g.tier), gs = el('span');
+var mm = /[01]{4}( [01]{4})?/.exec(text);
+if (mm) {
+gs.appendChild(document.createTextNode(text.slice(0, mm.index)));
+gs.appendChild(el('b', { text: mm[0] }));
+gs.appendChild(document.createTextNode(text.slice(mm.index + mm[0].length)));
+} else gs.textContent = text;
+R.goal.appendChild(gs);
+R.goal.classList.toggle('long', text.length > 34);
+shell.clear(R.sub);
+var pips = el('span', { class: 'cs-pips', 'aria-hidden': 'true' });
+for (var i = 0; i < g.total; i++) pips.appendChild(el('i', { class: i < g.gi ? 'v' : i === g.gi && !g.done ? 'now' : '' }));
+R.sub.appendChild(el('p', { class: 'sub cs-prog' }, [pips, g.done ? 'All ' + g.total + ' goals done. Keep dropping for fun, or press Next puzzle.'
+: 'Goal ' + (g.gi + 1) + ' of ' + g.total + (G.goalSub(g.goal, g.tier) ? '. ' + G.goalSub(g.goal, g.tier) : '')]));
+}
+function nextK() {
+var g = S.g;
+if (g.practice || sweeping() || !S.p.spec || S.p.spec.ladder !== 0 || g.done) return -1;
+var pc = g.piece(), r, k;
+for (k = 0; k <= g.n - pc.length; k++) { r = G.add(g.n, g.row, pc, k); if (G.met(g.goal, r)) return k; }
+return -1;
+}
+function pieceK() { return sweeping() ? S.sw.k() : G.slotK(S.g.n, S.g.piece(), S.sel); }
+function renderTrack(fresh) {
+var g = S.g, n = g.n, piece = g.piece(), k = pieceK(), w = piece.length, sw = sweeping();
+R.slots.forEach(function (b) {
+var c = b._c, inside = c >= k && c < k + w, bit = inside ? piece[k + w - 1 - c] : '';
+b.className = 'cs-slot' + (inside ? (bit === '1' ? ' p1' : ' p0') : '') + (c === k ? ' pk' : '') + (inside && fresh && S.last ? ' new' : '') +
+(S.hintK !== null && S.hintK !== undefined && c >= S.hintK && c < S.hintK + w ? ' hintcol' : '') + (c === nextK() ? ' next' : '');
+b.firstChild.textContent = bit;
+b.lastChild.textContent = inside ? shell.num(1 << c) : '';
+b.setAttribute('aria-label', sw ? 'Drop the piece where it is now: right end on the ' + (1 << k) + 's column, adding ' + (G.pieceValue(piece) << k)
+: G.slotLabel(n, piece, c));
+});
+R.pval.textContent = '+' + (G.pieceValue(piece) << k);
+for (var i = 0; i < n; i++) { var cc = n - 1 - i; R.cells[i].classList.toggle('land', cc >= k && cc < k + w); }
+}
+function renderRow(fresh) {
+var g = S.g, n = g.n, r = S.last, anim = !!r && !fresh, signed = g.tier === 'signed';
+var k = pieceK(), w = g.piece().length;
+for (var i = 0; i < n; i++) {
+var c = n - 1 - i, on = (g.row >> c) & 1, cell = R.cells[i];
+var changed = anim && (((r.before >> c) & 1) !== on);
+var nc = cell.cloneNode(false);
+nc.className = 'cs-cell' + (on ? ' on' : '') + (changed ? ' ch' : '') + (c >= k && c < k + w ? ' land' : '') + (differs(c) ? ' diff' : '');
+nc.style.setProperty('--i', String(c));
+nc.textContent = on ? '1' : '0';
+cell.parentNode.replaceChild(nc, cell); R.cells[i] = nc;
+var cin = r && c > 0 ? r.carries[c] : 0;
+var ce = R.carry[i].cloneNode(false);
+ce.className = 'cs-c' + (cin ? ' on' : '') + (cin && inRun(r, c) ? ' run' : '') + (anim ? ' an' : '');
+ce.style.setProperty('--i', String(c));
+ce.textContent = cin ? '1' : '';
+R.carry[i].parentNode.replaceChild(ce, R.carry[i]); R.carry[i] = ce;
+var wt = signed && c === n - 1 ? -(1 << c) : 1 << c;
+R.ws[i].textContent = shell.num(wt);
+R.ws[i].className = 'cs-w' + (wt < 0 ? ' sign' : '');
+}
+var off = r && r.cout;
+var oc = R.offC.cloneNode(false);
+oc.className = 'cs-off-c' + (off ? ' on' : '') + (off && inRun(r, n) ? ' run' : '') + (anim ? ' an' : '');
+oc.style.setProperty('--i', String(n));
+oc.textContent = off ? '1' : '';
+oc.setAttribute('aria-hidden', 'true');
+R.offC.parentNode.replaceChild(oc, R.offC); R.offC = oc;
+R.offR.textContent = off ? 'lost' : '';
+R.rowEl.setAttribute('aria-label', 'Row ' + G.bits(g.row, n) + ', ' + rowValue());
+var u = g.row, x = u & (1 << (n - 1)) ? u - (1 << n) : u;
+shell.clear(R.read);
+if (signed) {
+R.read.appendChild(el('span', { class: 'n', text: shell.num(x) }));
+R.read.appendChild(el('span', { class: 'k', text: u + ' unsigned' }));
+} else R.read.appendChild(el('span', { class: 'n', text: String(u) }));
+R.readPh.textContent = 'The row reads ' + rowValue() + '.';
+}
+function rowValue() {
+var g = S.g, n = g.n, u = g.row;
+if (g.tier !== 'signed') return String(u);
+var x = u & (1 << (n - 1)) ? u - (1 << n) : u;
+return shell.num(x) + ' as a signed number (' + u + ' unsigned)';
+}
+function renderSum() {
+var g = S.g, n = g.n, r = S.last, signed = g.tier === 'signed', named = g.tier !== 'plain';
+shell.clear(R.sum);
+function line(label, lead, bitsOf, value, cls, leadCls) {
+var cells = [span('lab h', label, { role: 'rowheader' }), span('d lead' + (leadCls ? ' ' + leadCls : ''), lead, { role: 'cell' })];
+var bits = el('span', { class: 'sbits', role: 'cell' });
+for (var c = n - 1; c >= 0; c--) bits.appendChild(span('d', bitsOf(c)));
+cells.push(bits);
+cells.push(span('val v', value, { role: 'cell' }));
+R.sum.appendChild(el('div', { class: 'r ' + (cls || ''), role: 'row' }, cells));
+}
+if (!r) {
+line(named ? 'c' : 'carry in', '', function () { return ''; }, '', 'cr');
+line('row', '', function (c) { return String((g.row >> c) & 1); }, rowValue().split(' ')[0]);
+line('piece', '+', function () { return '·'; }, '', 'pc');
+line('result', '', function () { return ''; }, '', 'res');
+R.sum.appendChild(el('p', { class: 'cs-sum-note', text: named ? 'Column addition: drop a piece to fill it in.' : 'The sum: drop a piece to fill it in.' }));
+return;
+}
+line(named ? 'c' : 'carry in', r.cout ? '1' : '', function (c) { return c > 0 ? String(r.carries[c]) : ''; }, '', 'cr');
+line('row', '', function (c) { return String((r.before >> c) & 1); }, signed ? shell.num(r.xa) : String(r.before));
+line('piece', '+', function (c) { return String((r.operand >> c) & 1); }, signed ? shell.num(r.xb) : String(r.operand), 'pc');
+line('result', r.cout ? '1' : '', function (c) { return String((r.after >> c) & 1); }, signed ? shell.num(r.xr) : String(r.after), 'res', r.cout && named ? 'lost' : '');
+var note = r.cout ? (named ? 'The 1 on the left is c' + n + ': the row has no room for it.' : 'The 1 on the left fell off: the row has no room for it.')
+: (named ? 'c' + n + ' = 0: the sum fits.' : 'Nothing fell off.');
+if (signed) note = 'V = c' + (n - 1) + ' xor c' + n + ' = ' + r.carries[n - 1] + ' xor ' + r.cout + ' = ' + r.v + '.';
+R.sum.appendChild(el('p', { class: 'cs-sum-note', text: note }));
+}
+function renderGoals() {
+var g = S.g;
+shell.clear(R.goals);
+R.allGoals.hidden = !!g.practice;
+for (var i = 0; i < g.total; i++) {
+var st = i < g.gi ? 'v' : i === g.gi && !g.done ? 'now' : 'later';
+var known = g.spec.goals ? g.spec.goals[i] : (i <= g.gi && S.goalsSeen ? S.goalsSeen[i] : null);
+var text = known ? G.goalText(known, g.n, g.tier) : 'A new goal comes when this one is done.';
+R.goals.appendChild(el('li', { class: st }, [el('span', { class: 'gi', 'aria-hidden': 'true', text: st === 'v' ? '✓' : st === 'now' ? '›' : '○' }),
+el('span', { class: 'vh', text: st === 'v' ? 'Done: ' : st === 'now' ? 'Now: ' : 'Later: ' }), text]));
+}
+}
+function hintWhy() {
+var t = S.g.goal.t;
+if (t === 'make') return 'column';
+if (t === 'run') return 'ripple';
+if (t === 'sv') return 'signed';
+return S.g.tier === 'plain' ? 'wrap' : 'cout';
+}
+function renderHowto() {
+var g = S.g;
+shell.clear(R.howto);
+R.howto.appendChild(el('h2', { text: 'How to play' }));
+var ol = el('ol', { class: 'howto-l' });
+var coach = S.p.spec && S.p.spec.ladder === 0 && !sweeping();
+if (coach) R.howto.firstChild.textContent = 'Start here';
+R.howto.classList.toggle('cs-coach', !!coach);
+(coach ? COACH : g.practice ? HOWTO_PRACTICE : sweeping() ? HOWTO_SWEEP : HOWTO).forEach(function (t) { ol.appendChild(el('li', { text: t })); });
+R.howto.appendChild(ol);
+if (g.tier !== 'plain') {
+var key = g.tier === 'signed' ? 'signed' : 'cout';
+R.howto.appendChild(el('p', { class: 'cs-tier' }, [el('a', { href: href(key), text: g.tier === 'signed' ? 'Read section 6.5 first?' : 'Read section 6.3 first?' }),
+g.tier === 'signed' ? ' These puzzles read the row as a signed number.' : ' These puzzles use the carry-out c' + g.n + '.']));
+}
+}
+function whyKeys() {
+var t = S.g.tier;
+if (t === 'plain') return ['column', 'ripple', 'wrap', 'delay'];
+if (t === 'named') return ['column', 'ripple', 'cout', 'wrap', 'delay'];
+return ['tc', 'signed', 'both', 'cout'];
+}
+function renderWhy() {
+var slot = shell.whySlot();
+if (!slot) return;
+var sec = el('section', { class: 'why' }, [el('h2', { text: W.why })]);
+whyKeys().forEach(function (k) { sec.appendChild(el('p', {}, [WHY[k].line + ' ', el('a', { href: href(k), text: WHY[k].link })])); });
+slot.appendChild(sec);
+}
+function renderPaced() {
+var on = sweeping();
+R.paced.hidden = !on;
+if (!on) return;
+var run = S.run === 'run';
+R.mStep.setAttribute('aria-pressed', String(!run)); R.mRun.setAttribute('aria-pressed', String(run));
+R.rates.forEach(function (b, i) { b.setAttribute('aria-pressed', String(i === S.rateIx)); b.hidden = !run; });
+R.main.textContent = run ? (S.pc.paused ? (S.pc.why === 'start' ? 'Start' : 'Go on') : 'Pause') : 'Move';
+R.main.setAttribute('aria-label', run ? R.main.textContent : 'Move the piece one column');
+shell.enable(R.main, !S.g.done);
+}
+function setRun(m) {
+if (S.run === m) return;
+stopRun(); G.pause(S.pc, 'start'); S.run = m; renderPaced();
+say(m === 'step' ? 'Step mode: Move shifts the piece one column. Drop adds it.' : 'Run mode: press Start. You can pause at any time.');
+}
+function setRate(i) {
+S.rateIx = i; G.setRate(S.pc, G.RATES[i]); renderPaced();
+say('Speed: ' + G.RATE_NAMES[i].toLowerCase() + '.');
+}
+function stopRun() { if (S.loop) S.loop.stop(); }
+function onFrame(ts) {
+var due = G.pacerFrame(S.pc, ts, S.sw.T);
+if (S.pc.paused) { stopRun(); renderPaced(); say('Paused: the page missed some frames. Press Go on.'); return; }
+for (var i = 0; i < due; i++) S.sw.tick();
+if (due) renderTrack(false);
+}
+function onMain() {
+if (S.g.done) return;
+if (S.run === 'step') { S.sw.tick(); renderTrack(false); say('The piece is over the ' + (1 << S.sw.k()) + 's column.'); return; }
+if (S.pc.paused) { G.resume(S.pc); S.loop.start(); renderPaced(); say('Running at ' + G.RATE_NAMES[S.rateIx].toLowerCase() + ' speed.'); }
+else pauseRun('button');
+}
+function pauseRun(why) {
+if (!sweeping() || S.run !== 'run' || S.pc.paused) return;
+stopRun(); G.pause(S.pc, why); renderPaced();
+say(why === 'away' ? 'Paused while the page was in the background. Press Go on.' : 'Paused. Press Go on.');
+}
+function onDrop(c) {
+var g = S.g, out;
+if (sweeping()) out = S.sw.drop();
+else { out = g.drop(c); S.sel = c; }
+S.last = out.res; S.hintK = null;
+if (g.practice) {
+render(false); renderTrack(true);
+say(G.dropText(out.res, g.n, 'plain'), 'status');
+return;
+}
+if (S.hintStep >= 3) S.used3 = true;
+S.hintStep = 0;
+if (out.met) { S.used3 = false; if (!g.done) S.goalsSeen.push(g.goal); }
+if (g.done && sweeping()) { stopRun(); G.pause(S.pc, 'start'); }
+render(false);
+renderTrack(true);
+say(G.statusText(g, out), out.met ? 'status done' : 'status');
+}
+function onHint() {
+if (S.g.done || S.hintStep >= hintMax()) return;
+S.hintStep += 1;
+if (S.hintStep >= 3) S.used3 = true;
+shell.enable(R.hintBtn, S.hintStep < hintMax());
+var t = 'Hint ' + S.hintStep + ' of 3. ' + G.hintText(S.g, S.hintStep);
+if (S.hintStep === 2 && S.used3) t += ' The path is shown once per goal.';
+if (S.hintStep === 2) {
+var bm = S.g.best();
+S.hintK = bm.k;
+if (S.g.tray && S.g.tray()) { S.g.pick = bm.piece; render(false); }
+if (!sweeping()) S.sel = S.hintK;
+renderTrack(false); renderRowLand();
+}
+say(t, 'status cs-hint');
+R.board.classList.add('cs-hinting');
+shell.clear(R.msgWhy);
+R.msgWhy.hidden = S.hintStep !== 1;
+if (S.hintStep === 1) R.msgWhy.appendChild(shell.whyLink(href(hintWhy()), WHY[hintWhy()].link));
+}
+function renderRowLand() {
+var n = S.g.n, k = pieceK(), w = S.g.piece().length;
+for (var i = 0; i < n; i++) { var c = n - 1 - i; R.cells[i].classList.toggle('land', c >= k && c < k + w); }
+}
+function onUndo() {
+var g = S.g, gi = g.gi;
+if (sweeping() || !g.undo()) return;
+S.last = null; S.hintStep = 0; S.hintK = null;
+if (g.gi !== gi) { S.used3 = false; S.goalsSeen = S.goalsSeen.slice(0, g.gi + 1); S.goalsSeen[g.gi] = g.goal; }
+render(false);
+say('Undone: the lights read ' + G.bits(g.row, g.n) + ' again.', 'status');
+}
+function onClear() {
+if (!S.g.practice) return;
+S.g.pr.clear(); S.last = null;
+render(false);
+say('Cleared: every light is off. Undo brings the row back.', 'status');
+}
+function setPiece(pc) {
+if (pc.length > S.g.n) return;
+if (!S.g.practice) { S.g.pick = pc; S.hintK = null; render(false); say('Piece ' + pc + ' picked.', 'status'); return; }
+S.prPiece = pc;
+render(false);
+say('Piece ' + pc + ' chosen.', 'status');
+}
+function onNext() { load(S.g.done ? nextPuzzle() : freshPuzzle(), null, sweeping() ? SWEEP : undefined); }
+function init(rootEl, api) {
+root = rootEl; shell = api; W = shell.WORDS;
+var reduced = shell.reducedMotion();
+S = { seeds: [0, 0, 0, 0], run: reduced ? 'step' : 'run', rateIx: 1, seenKinds: {}, prPiece: '1' };
+S.pc = G.pacer(G.RATES[1]);
+S.loop = shell.frames(onFrame);
+skeleton();
+if (typeof window !== 'undefined') {
+window.addEventListener('blur', function () { pauseRun('away'); });
+document.addEventListener('visibilitychange', function () { if (document.hidden) pauseRun('away'); });
+}
+var d = shell.decode(PREFIX, shell.fragment(), VERSION, 5), p = null, old = false;
+if (d && d.ok && (d.family !== LADDER_FAMILY || d.seed < G.LADDER.length)) p = puzzleFor(d.family, d.seed);
+else if (d && d.family >= 0) { old = true; p = puzzleFor(d.family, 0); }
+if (p && p.family !== LADDER_FAMILY) S.seeds[p.family] = p.seed;
+load(p || puzzleFor(LADDER_FAMILY, 0), old ? 'This code is from an earlier version. Here is a new puzzle of the same kind.' : null);
+}
+return { init: init };
+}());
+PlayShell.boot(CarryStack);</script></body></html>

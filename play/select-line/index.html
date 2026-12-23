@@ -1,0 +1,845 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : Select Line · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.sl-board{--cell:2.6rem;--lane:calc(var(--cell) + 1.1rem);--sw:3.6rem}.sl-col{min-width:0}.sl-goal{flex-wrap:wrap;row-gap:.6rem;margin:.35rem 0 .2rem}.sl-goal-l{margin:0}.sl-strip{display:flex;flex-wrap:wrap;gap:.3rem;margin:0;padding:0;list-style:none}.sl-t{position:relative;min-width:2rem;height:2rem;padding:0 .3rem;display:grid;place-items:center;border:2px solid var(--unlit-line);font:700 var(--s-1)/1 var(--mono);color:var(--ivory)}.sl-t.is-now{border:3px solid var(--gold)}.sl-t.is-now::before{content:"▼" / "";position:absolute;top:-.85rem;left:0;right:0;text-align:center;font-size:.6rem;color:var(--gold)}.sl-t.is-got{background:var(--ivory);border-color:var(--ivory);color:var(--navy)}.sl-t.is-got::after{content:"";position:absolute;left:15%;right:15%;bottom:-.4rem;height:.2rem;background:var(--gold)}.sl-par{margin:0 0 .2rem;padding:.1rem .6rem;border-left:4px solid var(--goal);background:var(--night);font:650 var(--s-1)/1.5 var(--font);color:var(--ivory)}.sl-mux{display:inline-grid;justify-items:stretch;max-width:100%}.sl-lanes-w{display:block}.sl-lanes-w:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}.sl-lanes{display:grid;grid-auto-flow:column;grid-auto-columns:var(--lane);gap:0;margin:0;padding:0;list-style:none}.sl-lane{display:grid;justify-items:center;align-content:start;gap:.2rem;padding:.2rem 0 .25rem;border:2px solid transparent}.sl-lane.is-chosen{border:3px solid var(--ice);background:rgba(115,223,238,.08)}.sl-lh{padding:0 .25rem;font:700 .72rem/1.3 var(--mono);color:var(--on-dark-muted);white-space:nowrap}.sl-lane.is-chosen .sl-lh{color:var(--night);background:var(--ice)}.sl-cells{display:grid;gap:.2rem;margin:0;padding:0;list-style:none}.sl-c{width:var(--cell);height:var(--cell);display:grid;place-items:center;border:2px solid var(--unlit-line);cursor:default;background-color:var(--night);background-image:radial-gradient(rgba(115,223,238,.25) 1px,transparent 1.5px);background-size:.5rem .5rem;font:800 calc(var(--cell) * .42)/1 var(--mono);color:var(--ivory);opacity:.6}.sl-c.gate{opacity:1;border-width:4px;border-style:double}.sl-c.v1{background:var(--lit);border-color:var(--lit);color:var(--lit-ink)}.sl-c.gate.v1{border-color:var(--ivory)}.sl-c.empty{background-image:none;border-style:dotted}.sl-c.none{border-style:dashed;background-image:none}.sl-c.tok{background:var(--lit);border-color:var(--lit);color:var(--lit-ink)}.sl-foot.lamp{width:var(--cell);min-height:1.6rem;text-align:center;border:2px solid var(--unlit-line);font:800 var(--s0)/1.6rem var(--mono);color:var(--ivory)}.sl-foot.lamp.on{background:var(--lit);border-color:var(--lit);color:var(--lit-ink);box-shadow:0 .2rem 0 var(--night)}.sl-wire{display:block;width:100%;height:2.1rem;overflow:visible}.sl-wedge{fill:var(--night);stroke:var(--ice-line);stroke-width:2;stroke-dasharray:4 3}.sl-stub{fill:none;stroke:var(--ice-line);stroke-width:1.5;stroke-dasharray:3 3}.sl-route{fill:none;stroke:var(--ivory);stroke-width:5;stroke-linejoin:round}.sl-out{display:flex;justify-content:center;align-items:center;gap:.4rem;margin:0}.sl-out-a{color:var(--ivory);font-size:.8rem}.sl-out-l{font-weight:650;font-size:var(--s-1);color:var(--ivory)}.sl-out-v{min-width:2.4rem;padding:.05rem .5rem;text-align:center;border:3px solid var(--ivory);background:var(--night);font:800 var(--s1)/1.4 var(--mono);color:var(--ivory)}.sl-out-v.v1{border-style:double;border-width:5px;color:var(--gold)}.sl-tree{display:flex;flex-wrap:wrap;gap:.3rem .6rem;margin:.4rem 0 0}.sl-part{margin:0;padding:.1rem .5rem;border:2px dashed var(--unlit-line);font:500 var(--s-1)/1.4 var(--mono);color:var(--on-dark-muted)}.sl-part.is-on,.sl-part.last{border-style:solid;border-color:var(--ice);color:var(--ivory)}.sl-part b{color:var(--gold)}.sl-ctl{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;margin-top:.6rem}.sl-sw-h,.sl-main-row{display:flex;align-items:center;gap:.4rem}.sl-sw-l{margin:0;font-weight:650;font-size:var(--s-1);color:var(--ivory)}.sl-sw-row{display:flex;gap:.5rem;padding:.25rem}.sl-sw{position:relative;width:var(--sw);height:calc(var(--sw) + .9rem);padding:0 0 .9rem;display:grid;place-items:center;border:3px solid var(--ivory);border-radius:0;background:var(--night);color:var(--ivory);cursor:pointer;box-shadow:.2rem .2rem 0 var(--ice-line);font:800 calc(var(--sw) * .45)/1 var(--mono);transition:background-color .12s,transform .08s}.sl-sw[aria-pressed="true"]{background:var(--lit);border-color:var(--lit);color:var(--lit-ink);box-shadow:.2rem .2rem 0 var(--night)}.sl-sw-w{position:absolute;bottom:.12rem;left:0;right:0;text-align:center;font:700 .68rem/1 var(--mono)}.sl-sw.sl-en{margin-left:.5rem}.sl-sw[aria-disabled="true"]{cursor:default;opacity:.6}.sl-sw:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}.sl-pick{margin:0;font:700 var(--s-1)/1.3 var(--mono);color:var(--ice)}.sl-main{min-width:6rem}.is-next{outline:5px double var(--ivory);outline-offset:5px}.side .is-next{outline-color:var(--navy)}.sl-sw-row.is-next{outline-offset:2px}.sl-next{display:inline-block;padding:0 .35rem;background:var(--gold);color:var(--night);font:800 .7rem/1.5 var(--font);letter-spacing:.04em}.side .sl-next{align-self:center}.sl-badge{display:inline-grid;place-items:center;width:1.35rem;height:1.35rem;border:2px solid var(--ivory);border-radius:50%;background:var(--night);color:var(--ivory);font:800 .75rem/1 var(--font);flex:none}.sl-coach li::marker{font-weight:800}.sl-now{margin:.5rem 0 0;padding:.35rem .75rem;border:2px solid var(--navy);border-left:6px solid var(--gold);background:var(--paper);font-size:var(--s0)}.sl-note{color:var(--muted);font-size:var(--s-1)}.sl-result{font-weight:650}.sl-pace .row{margin-bottom:.2rem}.sl-sub{color:var(--muted)}.side .tools{align-items:center}@media (max-width:30rem){.sl-board{--cell:2.1rem;--lane:calc(var(--cell) + 1.5rem);--sw:3rem}.sl-goal{row-gap:.9rem}.sl-board.n8{--cell:1.85rem;--lane:calc(var(--cell) + .35rem)}.sl-board.n8 .sl-lh{font-size:.6rem;padding:0}}@media (max-width:22rem){.sl-board.n8{--cell:1.6rem}}@media (min-width:64rem) and (orientation:landscape){#play-root > .picker + .picker{margin-top:clamp(.2rem,.8vh,.5rem)}.sl-board{--cell:clamp(1.9rem,5.4vh,3.6rem);--lane:calc(var(--cell) + clamp(.8rem,1.6vw,1.6rem));--sw:clamp(2.75rem,6.4vh,4.2rem);padding-block:clamp(.5rem,1.6vh,1.4rem);display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:clamp(1rem,2.5vw,2.5rem);align-items:start}.sl-board.n8,.sl-board.k-tree{--cell:clamp(1.8rem,4.9vh,3.2rem)}.sl-board.k-tree{--cell:clamp(1.7rem,4.3vh,3rem)}.sl-board.k-tree .sl-goal{margin-top:.5rem}.sl-board.n8{--lane:calc(var(--cell) + clamp(.4rem,.9vw,1rem))}.sl-board > *{grid-column:1 / -1;min-width:0}.sl-board > .sl-mux{grid-column:1;grid-row:3}.sl-board > .sl-ctl{grid-column:2;grid-row:3;margin:0;align-self:center}.sl-board .goal{font-size:clamp(var(--s0),2.9vh,var(--s2))}.sl-board .sl-goal{flex-wrap:nowrap;align-items:center;margin:clamp(.7rem,1.6vh,1.1rem) 0 clamp(.3rem,.9vh,.6rem)}.sl-strip{flex-wrap:nowrap}.sl-goal-l{white-space:nowrap}.sl-t{height:clamp(1.6rem,3.6vh,2.4rem);min-width:clamp(1.6rem,3.6vh,2.4rem)}.sl-tree{margin-top:.3rem}.sl-board .status{margin-top:clamp(.3rem,1vh,.8rem)}.sl-layout{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.sl-now{margin-top:clamp(.3rem,1vh,.6rem);padding-block:.25rem}.side .tools{margin-top:.4rem}.side .howto .sl-sub{margin-bottom:.25rem}}@media (prefers-reduced-motion:no-preference){.sl-sw:not([aria-disabled="true"]):active{transform:translate(.15rem,.15rem);box-shadow:none}}@media (prefers-reduced-motion:reduce){.sl-sw{transition:none}}@media (forced-colors:active){.sl-c,.sl-sw,.sl-t,.sl-foot.lamp,.sl-out-v{border-color:ButtonText}.sl-c.v1,.sl-c.tok,.sl-sw[aria-pressed="true"],.sl-foot.lamp.on,.sl-out-v.v1{border:5px double Highlight}.sl-lane.is-chosen{border:4px double Highlight}.sl-t.is-now{border:4px double Highlight}.is-next{outline:5px double Highlight}.sl-next{border:1px solid CanvasText}.sl-route{stroke:Highlight}.sl-wedge,.sl-stub{stroke:CanvasText}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-select-line" viewBox="0 0 16 16"><path fill="#FFFBF0" d="M8 0h2v7h-2zM13 0h2v7h-2zM1 2h4v1h-4zM1 3h1v2h-1zM4 3h1v2h-1zM1 5h4v1h-4zM0 7h16v1h-16zM0 8h1v1h-1zM15 8h1v1h-1zM1 9h1v1h-1zM14 9h1v1h-1zM2 10h1v1h-1zM13 10h1v1h-1zM3 11h1v1h-1zM12 11h1v1h-1zM4 12h1v1h-1zM11 12h1v1h-1zM5 13h2v1h-2zM9 13h3v1h-3z"/><path fill="#73DFEE" d="M2 0h2v2h-2zM2 6h2v1h-2zM2 8h2v1h-2zM3 9h2v1h-2zM4 10h2v1h-2zM5 11h2v1h-2zM6 12h2v1h-2zM7 13h2v3h-2z"/><path fill="#FFCE44" d="M2 3h2v2h-2z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line"/></svg><span class="mark-t"><span class="mark-sep"> : </span>Select Line</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">Bits come down the lanes. Set the switches so the output plays the pattern.</p><noscript><div class="nojs"><p>This game needs JavaScript. One case: with the select at 10, a 4:1 multiplexer connects data input 2 to its output.</p><ul><li><a href="../../read/chapter-05/#def:mux">Section 5.2: multiplexers</a></li><li><a href="../../read/chapter-05/#sec:mux">Section 5.2: multiplexer trees</a></li><li><a href="../../read/chapter-05/#def:decoder">Section 5.3: decoders</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">var SelectLineLogic = (function () {
+'use strict';
+var PREFIX = 'MX', VERSION = 1;
+var P = 32;
+var VIEW = 3;
+var LEVELS = [
+{ id: 1, kind: 'mux', n: 2, k: 1, T: 6, tier: 0, title: 'Two lanes' },
+{ id: 2, kind: 'mux', n: 4, k: 2, T: 8, tier: 0, title: 'Four lanes' },
+{ id: 3, kind: 'mux', n: 4, k: 2, T: 10, tier: 0, title: 'Fewer changes', pairs: true },
+{ id: 4, kind: 'mux', n: 8, k: 3, T: 8, tier: 1, title: 'Eight data inputs' },
+{ id: 5, kind: 'tree', n: 4, k: 2, T: 8, tier: 1, first: 0, title: 'A tree of 2:1 parts' },
+{ id: 6, kind: 'tree', n: 4, k: 2, T: 8, tier: 1, first: 1, title: 'The other bit first' },
+{ id: 7, kind: 'dec', n: 4, k: 2, T: 8, tier: 2, title: 'A decoder' },
+{ id: 8, kind: 'dec', n: 8, k: 3, T: 8, tier: 2, title: 'A 3-to-8 decoder' }
+];
+var RATES = [0.75, 1.25, 2];
+var RATE_NAMES = ['Slow', 'Steady', 'Quick'];
+var GAP_MS = 250;
+function pop(x) { var c = 0; while (x) { c += x & 1; x >>>= 1; } return c; }
+function parts(lv) {
+var o = 1 - lv.first;
+return [0, 1].map(function (p) { return [0, 1].map(function (b) { return (p << o) | (b << lv.first); }); });
+}
+function treeOut(lv, sel, col) {
+var ps = parts(lv), f = (sel >> lv.first) & 1, o = (sel >> (1 - lv.first)) & 1;
+var a = col[ps[0][f]], b = col[ps[1][f]];
+return { a: a, b: b, part: o, y: o ? b : a };
+}
+function outOf(lv, sel, en, col) {
+if (lv.kind === 'dec') { return en ? sel : -1; }
+if (lv.kind === 'tree') { return treeOut(lv, sel, col).y; }
+return col[sel];
+}
+function decode(lv, sel, en) {
+var out = [];
+for (var j = 0; j < lv.n; j++) { out.push(en && j === sel ? 1 : 0); }
+return out;
+}
+function nStates(lv) { return lv.kind === 'dec' ? 2 * lv.n : lv.n; }
+function selOf(lv, id) { return id % lv.n; }
+function enOf(lv, id) { return lv.kind === 'dec' ? (id >= lv.n ? 1 : 0) : 1; }
+function idOf(lv, sel, en) { return lv.kind === 'dec' ? en * lv.n + sel : sel; }
+function id0(lv) { return idOf(lv, 0, 1); }
+function cost(lv, i, j) { return pop(selOf(lv, i) ^ selOf(lv, j)) + (enOf(lv, i) !== enOf(lv, j) ? 1 : 0); }
+function seedState(li, seed) {
+var s = (Math.imul(li + 1, 0x9E3779B1) ^ Math.imul(seed + 1, 0x85EBCA77)) >>> 0;
+return s || 1;
+}
+function puzzle(li, seed, prng) {
+var lv = LEVELS[li], s = seedState(li, seed), data = [], target = [], t, j;
+function next() { s = prng(s); return s; }
+if (lv.kind !== 'dec') {
+for (j = 0; j < lv.n; j++) { data.push([]); }
+for (t = 0; t < P; t++) {
+var col = [];
+if (lv.pairs) {
+col = [0, 0, 1, 1];
+for (var i = 3; i > 0; i--) { var r = next() % (i + 1), x = col[i]; col[i] = col[r]; col[r] = x; }
+} else {
+for (j = 0; j < lv.n; j++) { col.push((next() >>> 9) & 1); }
+if (col.every(function (b) { return b === col[0]; })) { col[next() % lv.n] ^= 1; }
+}
+for (j = 0; j < lv.n; j++) { data[j].push(col[j]); }
+}
+for (t = 0; t < lv.T; t++) { target.push((next() >>> 11) & 1); }
+} else {
+var noneAt = 1 + next() % (lv.T - 1);
+for (t = 0; t < lv.T; t++) {
+var q = next();
+target.push(t === noneAt || (t > 0 && q % 8 === 0) ? -1 : (q >>> 3) % lv.n);
+}
+}
+return { li: li, seed: seed, data: data, target: target };
+}
+function colAt(pz, t) { return pz.data.map(function (d) { return d[t % P]; }); }
+function code(shell, li, seed) { return shell.encode(PREFIX, VERSION, li, seed); }
+function start(li, pz, plan) {
+var lv = LEVELS[li];
+return { li: li, lv: lv, pz: pz, plan: !!plan, sel: 0, en: 1, psel: 0, pen: 1, n: 0, k: 0, c: 0, done: false,
+log: [], ev: null };
+}
+function column(st) { return st.lv.kind === 'dec' ? null : colAt(st.pz, st.plan ? st.k : st.n); }
+function columnAhead(st, i) { return st.lv.kind === 'dec' ? null : colAt(st.pz, (st.plan ? st.k : st.n) + i); }
+function want(st) { return st.done ? null : st.pz.target[st.k]; }
+function output(st) { return outOf(st.lv, st.sel, st.en, column(st)); }
+function setSel(st, sel, en) {
+if (st.done) { return false; }
+st.sel = sel; st.en = st.lv.kind === 'dec' ? en : 1;
+st.log.push([st.n, st.sel, st.en]);
+return true;
+}
+function toggleBit(st, b) { return b >= 0 && b < st.lv.k ? setSel(st, st.sel ^ (1 << b), st.en) : false; }
+function toggleEn(st) { return st.lv.kind === 'dec' ? setSel(st, st.sel, 1 - st.en) : false; }
+function tick(st) {
+if (st.done) { return null; }
+var lv = st.lv, y = output(st), w = want(st), hit = y === w;
+if (st.plan && !hit) { st.ev = { hit: false, y: y, w: w, sel: st.sel, en: st.en, plan: true }; return st.ev; }
+st.c += cost(lv, idOf(lv, st.psel, st.pen), idOf(lv, st.sel, st.en));
+st.psel = st.sel; st.pen = st.en;
+if (hit) { st.k += 1; if (st.k >= st.pz.target.length) { st.done = true; } }
+st.n += 1;
+st.ev = { hit: hit, y: y, w: w, sel: st.sel, en: st.en, n: st.n - 1 };
+return st.ev;
+}
+function replay(li, pz, log, nTicks) {
+var st = start(li, pz, false), i = 0;
+while (st.n < nTicks && !st.done) {
+while (i < log.length && log[i][0] <= st.n) { setSel(st, log[i][1], log[i][2]); i++; }
+tick(st);
+}
+return st;
+}
+function planTable(lv, target, k0, colOf) {
+var S = nStates(lv), T = target.length, INF = 1e9, best = [], t, i, j;
+best[T] = []; for (i = 0; i < S; i++) { best[T].push(0); }
+for (t = T - 1; t >= k0; t--) {
+var col = colOf(t), row = [];
+for (i = 0; i < S; i++) {
+var m = INF;
+for (j = 0; j < S; j++) {
+if (outOf(lv, selOf(lv, j), enOf(lv, j), col) !== target[t]) { continue; }
+var v = cost(lv, i, j) + best[t + 1][j];
+if (v < m) { m = v; }
+}
+row.push(m);
+}
+best[t] = row;
+}
+return best;
+}
+function planBest(lv, target, k0, id, colOf) {
+var best = planTable(lv, target, k0, colOf), S = nStates(lv), nextId = -1, m = 1e9, space = 1, t, j;
+if (k0 >= target.length) { return { par: 0, next: -1, space: 1 }; }
+var col = colOf(k0);
+for (j = 0; j < S; j++) {
+if (outOf(lv, selOf(lv, j), enOf(lv, j), col) !== target[k0]) { continue; }
+var v = cost(lv, id, j) + best[k0 + 1][j];
+if (nextId < 0 || v < m || (v === m && cost(lv, id, j) < cost(lv, id, nextId))) { m = v; nextId = j; }
+}
+for (t = k0; t < target.length; t++) {
+var c = colOf(t), cnt = 0;
+for (j = 0; j < S; j++) { if (outOf(lv, selOf(lv, j), enOf(lv, j), c) === target[t]) { cnt++; } }
+space *= cnt;
+}
+return { par: best[k0][id], next: nextId, space: space };
+}
+function planPar(li, pz) {
+var lv = LEVELS[li];
+return planBest(lv, pz.target, 0, id0(lv), function (t) { return lv.kind === 'dec' ? null : colAt(pz, t); });
+}
+function pacedPar(li, pz, n) {
+var lv = LEVELS[li], S = nStates(lv), T = pz.target.length, INF = 1e9, best = INF, k, i, j, t;
+var cur = [];
+for (k = 0; k <= T; k++) { cur.push([]); for (i = 0; i < S; i++) { cur[k].push(INF); } }
+cur[0][id0(lv)] = 0;
+for (t = 0; t < n; t++) {
+var col = lv.kind === 'dec' ? null : colAt(pz, t), nxt = [];
+for (k = 0; k <= T; k++) { nxt.push([]); for (i = 0; i < S; i++) { nxt[k].push(INF); } }
+for (k = 0; k < T; k++) {
+for (i = 0; i < S; i++) {
+if (cur[k][i] >= INF) { continue; }
+for (j = 0; j < S; j++) {
+var v = cur[k][i] + cost(lv, i, j), kk = outOf(lv, selOf(lv, j), enOf(lv, j), col) === pz.target[k] ? k + 1 : k;
+if (kk === T) { if (v < best) { best = v; } } else if (v < nxt[kk][j]) { nxt[kk][j] = v; }
+}
+}
+}
+cur = nxt;
+}
+return best >= INF ? -1 : best;
+}
+function parTarget(li, pz, plan) {
+var T = pz.target.length;
+return plan ? { changes: planPar(li, pz).par, ticks: null } : { changes: pacedPar(li, pz, T), ticks: T };
+}
+function cue(st, ctx) {
+if (st.done) { return 'next'; }
+if (!ctx.plan && ctx.pace >= 0 && !ctx.paused) { return 'watch'; }
+if (output(st) !== want(st)) { return 'switches'; }
+if (ctx.plan) { return 'send'; }
+if (ctx.pace < 0) { return 'step'; }
+return 'start';
+}
+var COACH = [1, 4, 7];
+function coach(st) { return COACH.indexOf(st.lv.id) >= 0 && st.k === 0 && !st.done; }
+function hint(st) {
+var lv = st.lv, w = want(st), col = column(st), lanes = [];
+if (w === null) { return null; }
+if (lv.kind !== 'dec') { for (var j = 0; j < lv.n; j++) { if (col[j] === w) { lanes.push(j); } } }
+var base = st.plan ? 0 : st.n - st.k;
+var b = planBest(lv, st.pz.target, st.k, idOf(lv, st.psel, st.pen),
+function (t) { return lv.kind === 'dec' ? null : colAt(st.pz, t + base); });
+return { want: w, lanes: lanes, sel: selOf(lv, b.next), en: enOf(lv, b.next),
+flips: cost(lv, idOf(lv, st.sel, st.en), b.next) };
+}
+function pacer(rate) { return { rate: rate, base: null, offset: 0, last: null, paused: true, why: 'start' }; }
+function pacerFrame(p, ts, taken) {
+if (p.paused) { return 0; }
+if (p.base === null || p.last === null) { p.base = ts; p.last = ts; p.offset = taken; return 0; }
+if (ts - p.last > GAP_MS) { pause(p, 'gap'); return 0; }
+p.last = ts;
+var due = p.offset + Math.floor((ts - p.base) * p.rate / 1000);
+return due > taken ? due - taken : 0;
+}
+function pause(p, why) { p.paused = true; p.why = why; p.base = null; p.last = null; }
+function resume(p) { p.paused = false; p.why = ''; p.base = null; p.last = null; }
+function setRate(p, rate) { p.rate = rate; p.base = null; p.last = null; }
+function frame(st, p, ts, feed) {
+var due = pacerFrame(p, ts, st.n), evs = [];
+for (var i = 0; i < due && !st.done; i++) {
+if (feed) { feed(st); }
+evs.push(tick(st));
+}
+return evs;
+}
+var api = { PREFIX: PREFIX, VERSION: VERSION, P: P, VIEW: VIEW, LEVELS: LEVELS, RATES: RATES, RATE_NAMES: RATE_NAMES,
+GAP_MS: GAP_MS, pop: pop, parts: parts, treeOut: treeOut, outOf: outOf, decode: decode, nStates: nStates,
+selOf: selOf, enOf: enOf, idOf: idOf, id0: id0, cost: cost, seedState: seedState, puzzle: puzzle, colAt: colAt,
+code: code, start: start, column: column, columnAhead: columnAhead, want: want, output: output, setSel: setSel,
+toggleBit: toggleBit, toggleEn: toggleEn, tick: tick, replay: replay, planBest: planBest, planPar: planPar,
+pacedPar: pacedPar, parTarget: parTarget, cue: cue, coach: coach, COACH: COACH, hint: hint, pacer: pacer, pacerFrame: pacerFrame, pause: pause, resume: resume,
+setRate: setRate, frame: frame };
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = SelectLineLogic; }
+var SelectLine = (function () {
+'use strict';
+var L = SelectLineLogic;
+var SVGNS = 'http://www.w3.org/2000/svg';
+var CH5 = 'read/chapter-05/#';
+var MODES = [
+{ id: 'plan', text: 'Plan', sub: 'Still lanes. Set the switches, then send.' },
+{ id: 'flow', text: 'Flow', sub: 'Bits move down at your speed. Step or run.', tag: 'Paced' }
+];
+var AFTER = ['', 'multiplexers', 'decoders'];
+var SUB = {
+1: 'One switch picks which lane reaches the output.',
+2: 'The switches make a number. That lane reaches the output.',
+3: 'Two lanes carry each bit. Pick the one that needs fewer changes.',
+4: 'An 8:1 multiplexer: y takes the data input that select s names.',
+5: 'First-level parts pick with s0; the last part picks with s1.',
+6: 'First-level parts pick with s1, so d0 pairs with d2.',
+7: 'A 2-to-4 decoder: input a makes one output active. EN = 0: none.',
+8: 'A 3-to-8 decoder: input a makes one output active. EN = 0: none.'
+};
+var HOW = {
+plan: ['The switches choose which lane reaches the output.', 'Make the output give the next bit, then press Send.',
+'Each switch you change between sends counts as a change. Look ahead.'],
+flow: ['At each tick the bits move down one row.', 'The chosen lane’s bottom bit goes to the output.',
+'Missed? The wanted bit waits for the next tick. Nothing is lost.'],
+dec: ['Input a picks one output, and it becomes active.', 'With EN at 0, no output is active.',
+'Match each pattern as it reaches the outputs.']
+};
+var WHY = {
+mux: [{ label: 'def:mux', line: 'A multiplexer connects y to the data input that the select names.', link: 'Section 5.2: multiplexers' },
+{ label: 'sec:gray', path: 'read/chapter-01/#', line: 'Codes one flip apart are neighbours, as in the Gray code.', link: 'Chapter 1: Gray code' }],
+tree: [{ label: 'sec:mux', line: 'Large multiplexers are trees; the select bits divide among the levels.', link: 'Section 5.2: multiplexer trees' },
+{ label: 'exr:mux8-tree', line: 'Which inputs share a first-level part depends on its select bit.', link: 'Exercise: Which select goes first?' }],
+dec: [{ label: 'def:decoder', line: 'A decoder makes one output active; disabled, none is active.', link: 'Section 5.3: decoders' },
+{ label: 'sec:codes-onehot', line: 'One-hot: at most one wire is active.', link: 'One-hot, binary and thermometer codes' }]
+};
+function init(root, S) {
+var el = S.el, W = S.WORDS, base = root.getAttribute('data-root') || '../../';
+var reduced = S.reducedMotion();
+var G = { mode: 'flow', li: 0, seeds: L.LEVELS.map(function () { return 0; }), pace: -1, hint: 0,
+st: null, pz: null, p: L.pacer(L.RATES[1]) };
+G.loop = S.frames(onFrame);
+var frag = S.decode(L.PREFIX, S.fragment(), L.VERSION, L.LEVELS.length);
+if (frag && frag.ok) { G.li = frag.family; G.seeds[frag.family] = frag.seed; }
+var modePick = S.picker(W.mode, 'modes', MODES.map(function (m) {
+return { text: m.text, sub: m.sub, tag: m.tag, on: function () { setMode(m.id); } };
+}));
+var levelPick = S.picker(W.level, 'levels', L.LEVELS.map(function (lv, i) {
+return { text: String(i + 1), label: S.levelText(i + 1, L.LEVELS.length) + ': ' + lv.title, on: function () { startLevel(i); } };
+}));
+var stepPrev = el('button', { type: 'button', class: 'btn', 'aria-label': 'Previous level', text: '‹', on: { click: function () { if (G.li > 0) { startLevel(G.li - 1); } } } });
+var stepNext = el('button', { type: 'button', class: 'btn', 'aria-label': 'Next level', text: '›', on: { click: function () { if (G.li + 1 < L.LEVELS.length) { startLevel(G.li + 1); } } } });
+var stp = el('div', { class: 'stepper' });
+levelPick.node.replaceChild(stp, levelPick.list);
+[stepPrev, levelPick.list, stepNext].forEach(function (x) { stp.appendChild(x); });
+var levelLine = el('p', { class: 'level' }), codeLine = el('p', { class: 'code' });
+var sub = el('p', { class: 'sl-sub' });
+var goalLab = el('span', { class: 'sl-goal-l', id: 'sl-goal' });
+var strip = el('ol', { class: 'sl-strip', 'aria-label': 'Goal pattern' }), parChip = el('p', { class: 'sl-par' });
+var goal = el('div', { class: 'goal sl-goal' }, [goalLab, strip]);
+var lanes = el('ol', { class: 'sl-lanes' });
+var lanesWrap = el('div', { class: 'sl-lanes-w', tabindex: '0', role: 'group',
+'aria-label': 'Lanes. Only the bottom row reaches the output. Space or Enter presses the main button. Keys 1 to 3 flip the switches.' }, [lanes]);
+var wire = document.createElementNS(SVGNS, 'svg');
+wire.setAttribute('class', 'sl-wire'); wire.setAttribute('aria-hidden', 'true'); wire.setAttribute('focusable', 'false');
+wire.setAttribute('preserveAspectRatio', 'none');
+var badge2 = el('span', { class: 'sl-badge', 'aria-hidden': 'true', text: '2' });
+var outLab = el('span', { class: 'sl-out-l' }), outVal = el('span', { class: 'sl-out-v' });
+var outRow = el('p', { class: 'sl-out' }, [badge2, el('span', { class: 'sl-out-a', 'aria-hidden': 'true', text: '▼' }), outLab, outVal]);
+var muxBox = el('div', { class: 'sl-mux' }, [lanesWrap, wire, outRow]);
+var treeRow = el('div', { class: 'sl-tree', hidden: true });
+var badge1 = el('span', { class: 'sl-badge', 'aria-hidden': 'true', text: '1' });
+var nextSw = el('span', { class: 'sl-next', 'aria-hidden': 'true', text: 'NEXT', hidden: true });
+var swLab = el('p', { class: 'sl-sw-l' });
+var swRow = el('div', { class: 'sl-sw-row', role: 'group', 'aria-label': 'Switches' });
+var swPick = el('p', { class: 'sl-pick' });
+var bMain = el('button', { type: 'button', class: 'btn sl-main', on: { click: main } });
+var badge3 = el('span', { class: 'sl-badge', 'aria-hidden': 'true', text: '3' });
+var nextMain = el('span', { class: 'sl-next', 'aria-hidden': 'true', text: 'NEXT', hidden: true });
+var ctl = el('div', { class: 'sl-ctl' }, [parChip, el('div', { class: 'sl-sw-h' }, [badge1, nextSw, swLab]), swRow, swPick,
+el('div', { class: 'sl-main-row' }, [badge3, nextMain, bMain])]);
+var status = el('p', { class: 'status' });
+var say = S.live(status);
+var board = el('section', { class: 'board px sl-board', 'aria-labelledby': 'sl-goal' },
+[el('div', { class: 'level-row' }, [levelLine, codeLine]), goal, muxBox, treeRow, ctl, status]);
+var nowLine = el('p', { class: 'sl-now', id: 'sl-now' });
+function tool(text, fn) { return el('button', { type: 'button', class: 'btn', text: text, on: { click: fn } }); }
+var bHint = tool(W.hint, moreHint), bStart = tool(W.startAgain, function () { startRound(); say('Same puzzle, from the start.', 'status'); }),
+bNew = tool(W.newPuzzle, newPuzzle), bNext = tool(W.nextPuzzle, nextPuzzle);
+var nextTools = el('span', { class: 'sl-next', 'aria-hidden': 'true', text: 'NEXT', hidden: true });
+var tools = el('div', { class: 'tools' }, [bHint, bStart, bNew, nextTools, bNext]);
+var paceBtns = ['Step'].concat(L.RATE_NAMES).map(function (nm, i) {
+return el('button', { type: 'button', class: 'btn', 'aria-pressed': 'false', text: nm, on: { click: function () { setPace(i - 1); } } });
+});
+var paceSec = el('section', { class: 'sl-pace', 'aria-labelledby': 'sl-pace-h' }, [el('h2', { id: 'sl-pace-h', text: 'Pace' }),
+el('div', { class: 'row', role: 'group', 'aria-label': 'Pace' }, paceBtns),
+el('p', { class: 'sl-note', text: 'Step: one press is one tick. A speed runs the ticks for you.' })]);
+var endSec = el('section', { class: 'sl-end', 'aria-labelledby': 'sl-end-h', hidden: true });
+var hintStep = el('p', { class: 'step' }), hintBody = el('p', { class: 'hint-body' });
+var hintSec = el('section', { class: 'hint', 'aria-label': 'Hints', hidden: true }, [hintStep, hintBody]);
+var howSec = el('section', { class: 'howto' });
+var side = el('aside', { class: 'side' }, [endSec, howSec, paceSec, hintSec, tools]);
+root.appendChild(modePick.node);
+root.appendChild(levelPick.node);
+root.appendChild(el('div', { class: 'layout sl-layout' }, [el('div', { class: 'sl-col' }, [board, nowLine]), side]));
+var syncSw = S.roving(swRow, '.sl-sw');
+var swShown = '';
+function lv() { return L.LEVELS[G.li]; }
+function dec() { return lv().kind === 'dec'; }
+function bits(v, k) { var s = ''; for (var b = k - 1; b >= 0; b--) { s += (v >> b) & 1; } return s; }
+function laneName(j) { return dec() ? 'y' + j : lv().tier ? 'd' + j : 'Lane ' + j; }
+function selName() { return dec() ? 'a' : 's'; }
+function swName(b) {
+var w = 1 << b;
+return lv().tier ? (dec() ? 'Address bit a' : 'Select bit s') + b + ', worth ' + w : 'Switch worth ' + w;
+}
+function outName(o) { return o < 0 ? 'no output is active' : 'output y' + o + ' is active'; }
+function choiceLine() {
+var st = G.st, l = lv(), y = L.output(st);
+if (dec()) { return (st.en ? 'a = ' + bits(st.sel, l.k) + ', EN = 1: ' : 'EN = 0: ') + outName(y) + '.'; }
+if (l.tier) { return 's = ' + bits(st.sel, l.k) + ': data input d' + st.sel + ' reaches y. y = ' + y + '.'; }
+return 'Lane ' + st.sel + ' reaches the output. It carries ' + y + '.';
+}
+function judgedLine(ev) {
+var l = lv();
+if (dec()) {
+if (ev.hit) { return 'Caught: ' + outName(ev.y) + '.'; }
+var wantTxt = ev.w < 0 ? 'none active' : 'y' + ev.w + ' active';
+return (ev.y < 0 ? 'No output is active' : 'y' + ev.y + ' is active') + ', but the pattern wants ' + wantTxt + '.' +
+(ev.plan ? '' : ' It waits.');
+}
+if (ev.hit) { return 'Caught: the output gave ' + ev.y + '.'; }
+if (ev.plan) { return laneName(ev.sel) + ' carries ' + ev.y + ' here. The pattern wants ' + ev.w + '.'; }
+return 'The output gave ' + ev.y + '. The ' + ev.w + ' waits for the next tick.';
+}
+function startLine() {
+if (G.mode === 'plan') { return 'Set the switches, then press Send.'; }
+return G.pace < 0 ? 'Press Step to move the bits down one row.' : 'Press Start. You can pause at any time.';
+}
+function setMode(id) {
+if (G.mode === id) { return; }
+stopRun(); G.mode = id; startRound();
+say(id === 'plan' ? 'Plan: the lanes stand still. ' + startLine() : 'Flow: the bits move. ' + startLine(), 'status');
+}
+function startLevel(i, msg) {
+stopRun(); G.li = i; startRound();
+say(msg || S.levelText(i + 1, L.LEVELS.length) + ': ' + lv().title + '.', 'status');
+}
+function startRound() {
+stopRun();
+G.pz = L.puzzle(G.li, G.seeds[G.li], S.prng);
+G.st = L.start(G.li, G.pz, G.mode === 'plan');
+L.pause(G.p, 'start');
+G.hint = 0; G.result = null; G.par = null;
+render();
+}
+function newPuzzle() {
+G.seeds[G.li] = (G.seeds[G.li] + 1) % S.SEEDS;
+startRound(); say('Another puzzle on this level. ' + startLine(), 'status');
+}
+function nextPuzzle() {
+if (bNext.getAttribute('aria-disabled') === 'true') { return; }
+if (G.li + 1 < L.LEVELS.length) { startLevel(G.li + 1); return; }
+newPuzzle();
+}
+function setPace(i) {
+if (G.mode !== 'flow') { return; }
+stopRun(); G.pace = i; L.pause(G.p, G.st.n ? 'button' : 'start');
+if (i >= 0) { L.setRate(G.p, L.RATES[i]); }
+render();
+say(i < 0 ? 'Step: each press of Step moves the bits one row.' : 'Speed: ' + L.RATE_NAMES[i].toLowerCase() + '. Press ' + bMain.textContent + '.', 'status');
+}
+function flip(b) {
+if (!L.toggleBit(G.st, b)) { return; }
+render(); say(choiceLine(), 'status');
+}
+function flipEn() {
+if (!L.toggleEn(G.st)) { return; }
+render(); say(choiceLine(), 'status');
+}
+function main() {
+var st = G.st;
+if (st.done) { return; }
+if (G.mode === 'plan' || G.pace < 0) { judged([L.tick(st)]); return; }
+if (G.p.paused) { L.resume(G.p); G.loop.start(); render(); say('Running at ' + L.RATE_NAMES[G.pace].toLowerCase() + ' speed.', 'status'); }
+else { pauseRun('button'); }
+}
+function judged(evs) {
+var ev = evs[evs.length - 1];
+if (!ev) { return; }
+if (ev.hit || !G.st.plan) { G.hint = 0; }
+if (G.st.done) { finish(); return; }
+render();
+say(judgedLine(ev), ev.hit ? 'status' : 'status miss');
+}
+function onFrame(ts) {
+var evs = L.frame(G.st, G.p, ts, null);
+if (G.p.paused) { stopRun(); render(); say('Paused: the page missed some frames. Press Go on.', 'status'); return; }
+if (G.st.done) { stopRun(); }
+if (evs.length) { judged(evs); }
+}
+function stopRun() { if (G.loop) { G.loop.stop(); } }
+function pauseRun(why) {
+if (G.mode !== 'flow' || G.pace < 0 || G.p.paused) { return; }
+stopRun(); L.pause(G.p, why); render();
+say(why === 'away' ? 'Paused while the page was in the background. Press Go on.' : 'Paused. Press Go on.', 'status');
+}
+function moreHint() {
+if (bHint.getAttribute('aria-disabled') === 'true' || G.st.done) { return; }
+if (G.hint < 3) { G.hint += 1; }
+render();
+say('Hint ' + G.hint + ' of 3. ' + hintText(G.hint), 'status');
+}
+function hintText(k) {
+var h = L.hint(G.st), l = lv();
+if (!h) { return ''; }
+if (dec()) {
+if (k === 1) { return h.want < 0 ? 'The pattern wants no output active.' : 'The pattern wants output y' + h.want + ' active.'; }
+if (k === 2) { return h.want < 0 ? 'Only EN = 0 makes every output inactive.' : h.want + ' in binary is ' + bits(h.want, l.k) + '.'; }
+return h.want < 0 ? 'Set EN = 0. a can wait at ' + bits(h.sel, l.k) + '.' : 'Set a = ' + bits(h.sel, l.k) + ' and EN = 1.';
+}
+var names = h.lanes.map(laneName).join(', ');
+if (k === 1) { return 'The pattern wants ' + h.want + ' now. ' + names + ' carry ' + h.want + '.'; }
+if (k === 2) { return laneName(h.sel) + ' keeps the changes fewest over the whole pattern.'; }
+return (l.tier ? 'Set s = ' : 'Set the switches to ') + bits(h.sel, l.k) + '.';
+}
+function finish() {
+var st = G.st, lines;
+stopRun(); G.hint = 0;
+if (st.plan) {
+var par = L.planPar(G.li, G.pz).par;
+lines = ['You: ' + st.c + ' changes. Fewest possible: ' + par + '.'];
+} else {
+lines = ['You: ' + st.n + ' ticks and ' + st.c + ' changes.',
+'Fewest possible: ' + lv().T + ' ticks. Within ' + st.n + ' ticks, fewest changes: ' + L.pacedPar(G.li, G.pz, st.n) + '.'];
+}
+G.result = lines;
+render();
+say('Pattern made. ' + lines[0], 'status done');
+}
+function show(node, on) { if (on) { node.removeAttribute('hidden'); } else { node.setAttribute('hidden', ''); } }
+function buildSwitches() {
+var key = G.li + (dec() ? 'd' : 'm');
+if (swShown === key) { return; }
+swShown = key;
+S.clear(swRow);
+var l = lv();
+for (var b = l.k - 1; b >= 0; b--) {
+(function (bit) {
+swRow.appendChild(el('button', { type: 'button', class: 'sl-sw', 'aria-pressed': 'false', 'aria-label': swName(bit), 'data-bit': bit,
+on: { click: function () { flip(bit); } } }, [el('span', { class: 'sl-sw-v', text: '0' }),
+el('span', { class: 'sl-sw-w', 'aria-hidden': 'true', text: l.tier ? selName() + bit : l.k === 1 ? 'switch' : 'worth ' + (1 << bit) })]));
+}(b));
+}
+if (dec()) {
+swRow.appendChild(el('button', { type: 'button', class: 'sl-sw sl-en', 'aria-pressed': 'true', 'aria-label': 'Enable EN', 'data-bit': 'en',
+on: { click: flipEn } }, [el('span', { class: 'sl-sw-v', text: '1' }), el('span', { class: 'sl-sw-w', 'aria-hidden': 'true', text: 'EN' })]));
+}
+syncSw();
+}
+function nowText(c) {
+var st = G.st, l = lv(), w = L.want(st), yW = l.tier ? 'y' : 'the output';
+var goalTxt = dec() ? (w < 0 ? 'no output active' : 'output y' + w + ' active') : String(w);
+if (c === 'next') { return 'Pattern made. Press Next puzzle, or New puzzle for another one.'; }
+if (c === 'switches') {
+if (dec()) { return 'Set a and EN so the outputs show ' + goalTxt + '.'; }
+return (l.tier ? 'Set s until y shows ' : (l.k === 1 ? 'Click the switch until the output shows ' : 'Click the switches until the output shows ')) + goalTxt + '.';
+}
+if (c === 'watch') { return 'Keep ' + yW + ' on the next goal bit as the rows arrive.'; }
+var shows = dec() ? 'The outputs show ' + goalTxt + '. ' : (l.tier ? 'y shows ' : 'The output shows ') + goalTxt + '. ';
+return shows + 'Press ' + bMain.textContent + '.';
+}
+function renderCue() {
+var st = G.st, c = L.cue(st, { plan: G.mode === 'plan', pace: G.pace, paused: G.p.paused });
+G.cue = c;
+nowLine.textContent = '';
+nowLine.appendChild(el('strong', { text: 'Now: ' }));
+nowLine.appendChild(document.createTextNode(nowText(c)));
+var onSw = c === 'switches', onMain = c === 'send' || c === 'step' || c === 'start', onNext = c === 'next';
+swRow.classList.toggle('is-next', onSw); show(nextSw, onSw);
+bMain.classList.toggle('is-next', onMain); show(nextMain, onMain);
+bNext.classList.toggle('is-next', onNext); show(nextTools, onNext);
+bMain.classList.toggle('primary', onMain);
+Array.prototype.forEach.call(swRow.querySelectorAll('.sl-sw'), function (b) { desc(b, onSw); });
+desc(bMain, onMain); desc(bNext, onNext);
+var co = L.coach(st);
+[badge1, badge2, badge3].forEach(function (b) { show(b, co); });
+board.classList.toggle('is-coach', co);
+return co;
+}
+function desc(node, on) { if (on) { node.setAttribute('aria-describedby', 'sl-now'); } else { node.removeAttribute('aria-describedby'); } }
+function coachLines() {
+var l = lv(), last = G.mode === 'plan' ? 'Send' : G.pace < 0 ? 'Step' : 'Start';
+if (dec()) { return ['Set a and EN.', 'Watch which output becomes active.', 'Press ' + last + ' when the outputs match the goal.']; }
+if (l.tier) { return ['Set the select bits.', 'Watch which data input reaches y.', 'Press ' + last + ' when y shows the goal bit.']; }
+return [l.k === 1 ? 'Click the switch.' : 'Set the switches.', 'Watch which lane passes to the output.', 'Press ' + last + ' when the output shows the goal bit.'];
+}
+function render() {
+var l = lv(), st = G.st, n = L.LEVELS.length, flow = G.mode === 'flow';
+modePick.set(G.mode === 'plan' ? 0 : 1);
+levelPick.set(G.li);
+S.enable(stepPrev, G.li > 0); S.enable(stepNext, G.li + 1 < n);
+levelLine.textContent = S.levelText(G.li + 1, n) + ': ' + l.title + (l.tier ? ' · after the section on ' + AFTER[l.tier] : '');
+if (flow) { levelLine.appendChild(document.createTextNode(' ')); levelLine.appendChild(el('span', { class: 'tag', text: 'Paced' })); }
+codeLine.textContent = S.codeText(L.code(S, G.li, G.seeds[G.li]));
+goalLab.textContent = dec() ? 'Goal: the outputs should show' : l.tier ? 'Goal: y should play' : 'Goal: the output should play';
+sub.textContent = SUB[l.id];
+var pt = G.par || (G.par = L.parTarget(G.li, G.pz, G.mode === 'plan'));
+parChip.textContent = 'Fewest possible: ' + pt.changes + ' changes' + (pt.ticks ? ' in ' + pt.ticks + ' ticks.' : '.');
+renderStrip(); renderLanes(); renderWire(); renderTree(); buildSwitches();
+Array.prototype.forEach.call(swRow.querySelectorAll('.sl-sw'), function (b) {
+var on = b.getAttribute('data-bit') === 'en' ? st.en : (st.sel >> +b.getAttribute('data-bit')) & 1;
+b.setAttribute('aria-pressed', on ? 'true' : 'false');
+b.firstChild.textContent = String(on);
+if (st.done) { b.setAttribute('aria-disabled', 'true'); } else { b.removeAttribute('aria-disabled'); }
+});
+swLab.textContent = dec() ? 'Input a and enable EN' : l.tier ? 'Select s' : l.k === 1 ? 'Switch' : 'Switches';
+var y = L.output(st);
+swPick.textContent = dec() ? (st.en ? 'a = ' + bits(st.sel, l.k) + ' → y' + st.sel : 'EN = 0 → none') :
+l.tier ? 's = ' + bits(st.sel, l.k) + ' → d' + st.sel : 'picks lane ' + st.sel;
+outLab.textContent = dec() ? 'Active output' : l.tier ? 'Output y' : 'Output';
+outVal.textContent = dec() ? (y < 0 ? 'none' : 'y' + y) : String(y);
+outVal.className = 'sl-out-v' + (!dec() && y ? ' v1' : '');
+bMain.textContent = !flow ? 'Send' : G.pace < 0 ? 'Step' : !G.p.paused ? 'Pause' : (G.p.why === 'start' ? 'Start' : 'Go on');
+S.enable(bMain, !st.done);
+show(paceSec, flow && !st.done);
+paceBtns.forEach(function (b, i) { b.setAttribute('aria-pressed', i - 1 === G.pace ? 'true' : 'false'); });
+var on = G.hint > 0 && !st.done;
+show(hintSec, on);
+if (on) { hintStep.textContent = 'Hint ' + G.hint + ' of 3'; hintBody.textContent = hintText(G.hint); }
+S.enable(bHint, !st.done && G.hint < 3);
+S.enable(bNext, st.done);
+if (st.done) { bNext.classList.add('primary'); } else { bNext.classList.remove('primary'); }
+board.className = 'board px sl-board k-' + l.kind + ' n' + l.n + (st.done ? ' is-done' : '');
+var co = renderCue();
+S.clear(howSec);
+howSec.appendChild(el('h2', { text: co ? 'Three steps' : 'How to play' }));
+howSec.appendChild(sub);
+var ol = el('ol', { class: 'howto-l' + (co ? ' sl-coach' : '') });
+(co ? coachLines() : dec() ? HOW.dec : HOW[G.mode]).forEach(function (t) { ol.appendChild(el('li', { text: t })); });
+howSec.appendChild(ol);
+show(howSec, !st.done && !on);
+show(endSec, st.done);
+if (st.done) {
+S.clear(endSec);
+endSec.appendChild(el('h2', { id: 'sl-end-h', text: 'Pattern made' }));
+(G.result || []).forEach(function (t) { endSec.appendChild(el('p', { class: 'sl-result', text: t })); });
+var w = WHY[l.kind][0];
+endSec.appendChild(S.whyLink(base + (w.path || CH5) + w.label, w.link));
+}
+setWhy();
+}
+function svgEl(tag, attrs) {
+var x = document.createElementNS(SVGNS, tag);
+Object.keys(attrs).forEach(function (k) { x.setAttribute(k, attrs[k]); });
+return x;
+}
+function renderWire() {
+var l = lv(), st = G.st, W = l.n * 10, mid = W / 2;
+while (wire.firstChild) { wire.removeChild(wire.firstChild); }
+wire.style.display = dec() ? 'none' : '';
+if (dec()) { return; }
+wire.setAttribute('viewBox', '0 0 ' + W + ' 30');
+wire.appendChild(svgEl('polygon', { class: 'sl-wedge', points: '1,9 ' + (W - 1) + ',9 ' + (mid + 6) + ',25 ' + (mid - 6) + ',25', 'vector-effect': 'non-scaling-stroke' }));
+for (var j = 0; j < l.n; j++) {
+if (j === st.sel && !st.done) { continue; }
+wire.appendChild(svgEl('path', { class: 'sl-stub', d: 'M' + (j * 10 + 5) + ' 0V9', 'vector-effect': 'non-scaling-stroke' }));
+}
+if (!st.done) {
+wire.appendChild(svgEl('path', { class: 'sl-route', d: 'M' + (st.sel * 10 + 5) + ' 0V9L' + mid + ' 25V30', 'vector-effect': 'non-scaling-stroke' }));
+}
+}    var whyKind = '';
+function setWhy() {
+var kind = lv().kind;
+if (whyKind === kind) { return; }
+whyKind = kind;
+var slot = S.whySlot();
+if (!slot) { return; }
+slot.appendChild(S.why(WHY[kind].map(function (w) { return { line: w.line, href: base + (w.path || CH5) + w.label }; }), 'Read it'));
+var links = slot.querySelectorAll('a');
+for (var i = 0; i < links.length; i++) { links[i].textContent = WHY[kind][i].link; }
+}
+function renderStrip() {
+var st = G.st, T = st.pz.target;
+S.clear(strip);
+T.forEach(function (w, i) {
+var got = i < st.k, now = i === st.k && !st.done;
+var txt = dec() ? (w < 0 ? '–' : 'y' + w) : String(w);
+var lab = 'Target ' + (i + 1) + ': ' + (dec() ? (w < 0 ? 'none active' : 'y' + w + ' active') : w) + (got ? ', caught' : now ? ', next' : '');
+strip.appendChild(el('li', { class: 'sl-t' + (got ? ' is-got' : '') + (now ? ' is-now' : '') + (dec() || w ? ' v1' : ' v0'), 'aria-label': lab },
+[el('span', { 'aria-hidden': 'true', text: txt })]));
+});
+}
+function renderLanes() {
+var st = G.st, l = lv(), V = L.VIEW, cols = [], i, j;
+S.clear(lanes);
+lanes.className = 'sl-lanes n' + l.n;
+if (!dec()) { for (i = 0; i < V; i++) { cols.push(L.columnAhead(st, i)); } }
+var outs = dec() ? L.decode(l, st.sel, st.en) : null;
+for (j = 0; j < l.n; j++) {
+var chosen = !dec() && st.sel === j && !st.done, cells = el('ol', { class: 'sl-cells', 'aria-hidden': 'true' });
+var desc = [];
+for (i = V - 1; i >= 0; i--) {
+var v, cls = 'sl-c' + (i === 0 ? ' gate' : '');
+if (dec()) {
+var t = st.pz.target[st.k + i];
+if (t === undefined || st.done) { v = ''; cls += ' empty'; }
+else if (t < 0) { v = '–'; cls += ' none'; }
+else { v = t === j ? '●' : ''; cls += t === j ? ' tok' : ' empty'; }
+} else { v = String(cols[i][j]); cls += cols[i][j] ? ' v1' : ' v0'; desc.unshift(v); }
+cells.appendChild(el('li', { class: cls, text: v }));
+}
+var foot;
+if (dec()) {
+foot = el('span', { class: 'sl-foot lamp' + (outs[j] ? ' on' : ''), 'aria-hidden': 'true', text: String(outs[j]) });
+var wantJ = st.done ? null : st.pz.target[st.k];
+desc = [(outs[j] ? 'active' : 'inactive') + (wantJ === null ? '' : wantJ === j ? '; wanted active now' : '; wanted inactive now')];
+} else {
+foot = null;
+desc = [desc[0] + ' at the gate, then ' + desc.slice(1).join(', ') + (chosen ? '; chosen' : '')];
+}
+lanes.appendChild(el('li', { class: 'sl-lane' + (chosen ? ' is-chosen' : ''), 'aria-label': laneName(j) + ': ' + desc[0] },
+[el('span', { class: 'sl-lh', 'aria-hidden': 'true', text: dec() ? 'y' + j : l.tier ? 'd' + j : 'Lane ' + j }), cells, foot]));
+}
+}
+function renderTree() {
+var l = lv(), st = G.st;
+show(treeRow, l.kind === 'tree');
+if (l.kind !== 'tree') { return; }
+S.clear(treeRow);
+var ps = L.parts(l), r = L.treeOut(l, st.sel, L.column(st)), f = 's' + l.first, o = 's' + (1 - l.first);
+['A', 'B'].forEach(function (nm, p) {
+treeRow.appendChild(el('p', { class: 'sl-part' + (r.part === p && !st.done ? ' is-on' : '') },
+['Part ' + nm + ': d' + ps[p][0] + ', d' + ps[p][1] + ' by ' + f + ' → ', el('b', { text: String(p ? r.b : r.a) })]));
+});
+treeRow.appendChild(el('p', { class: 'sl-part last' }, ['Last part by ' + o + ' → y = ', el('b', { text: String(r.y) })]));
+}
+document.addEventListener('keydown', function (e) {
+if (e.altKey || e.ctrlKey || e.metaKey) { return; }
+var l = lv(), t = e.target;
+if (t && t.tagName === 'INPUT') { return; }
+var d = '123'.indexOf(e.key);
+if (d >= 0 && d < l.k) { e.preventDefault(); if (!e.repeat) { flip(l.k - 1 - d); } return; }
+if ((e.key === 'e' || e.key === 'E') && dec()) { e.preventDefault(); if (!e.repeat) { flipEn(); } return; }
+if ((e.key === ' ' || e.key === 'Enter') && (t === lanesWrap || t === document.body || t === document.documentElement)) {
+e.preventDefault(); if (!e.repeat) { main(); }
+}
+});
+window.addEventListener('blur', function () { pauseRun('away'); });
+document.addEventListener('visibilitychange', function () { if (document.hidden) { pauseRun('away'); } });
+startRound();
+say(S.levelText(G.li + 1, L.LEVELS.length) + ': ' + lv().title + '.', 'status');
+}
+return { init: init };
+}());
+PlayShell.boot(SelectLine);</script></body></html>

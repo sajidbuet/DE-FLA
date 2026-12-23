@@ -1,0 +1,47 @@
+Web fonts of the online reader (site/reader/fonts/, served as read/assets/fonts/)
+==============================================================================
+
+All files are unmodified copies of the OpenType fonts installed with MiKTeX on the
+authoring machine (copied 2026-12-17). They are served as they are (no subsetting, no
+WOFF2 conversion), so they are not "Modified Versions" in the sense of the SIL Open Font
+License 1.1 and the Reserved Font Names are not affected. Each family's licence text sits
+beside the fonts; the copyright line in each font's name table matches its licence file.
+
+Family / files                              Version  Source (MiKTeX package path)
+Inter                                       4.000    fonts/opentype/public/inter/
+  Inter-Regular.otf, Inter-Bold.otf
+  Licence: Inter-OFL.txt, from https://github.com/rsms/inter (LICENSE.txt)
+  "Copyright (c) 2016 The Inter Project Authors", SIL OFL 1.1
+Libertinus Serif / Sans / Math              7.051    fonts/opentype/public/libertinus-fonts/
+  LibertinusSerif-Regular/Italic/Semibold/SemiboldItalic.otf,
+  LibertinusSans-Regular/Bold/Italic.otf, LibertinusMath-Regular.otf
+  Licence: Libertinus-OFL.txt, from https://github.com/alerque/libertinus (OFL.txt)
+  "Copyright 2012-2024 The Libertinus Project Authors", Reserved Font Names
+  "Linux Libertine", "Biolinum", "STIX Fonts", SIL OFL 1.1
+Source Code Pro                             2.042 (upright), 1.062 (italic)
+                                                     fonts/opentype/adobe/sourcecodepro/
+  SourceCodePro-Regular.otf, SourceCodePro-Semibold.otf, SourceCodePro-RegularIt.otf
+  Licence: SourceCodePro-OFL.md, from https://github.com/adobe-fonts/source-code-pro
+  (LICENSE.md of the release), "(c) 2023 Adobe", Reserved Font Name "Source", SIL OFL 1.1
+
+SHA-256
+00fd6f4691ee8884a33b46bf45851b341927c37c30064f558e1befb242971c49  Inter-Bold.otf
+be6d709dcb730ddaf050cbdae6fe89bd56d5d14dc66885639bbf6f06bd03521b  Inter-Regular.otf
+e81bd44acbb7119c8f00128b36fecc5d980e10d2450a226ba52402ccf4da9d32  LibertinusMath-Regular.otf
+6d321e921ae278afb3e81f7a1df4b65816b92928e838f3d11fc1abfe4c15715f  LibertinusSans-Bold.otf
+cd74ad255b2f04939196bb280bd3856285f25fe44eab9eb350e704b425dba4d5  LibertinusSans-Italic.otf
+41b60a752ab3b0eb1b1a689272b1502f165b2ed95d097194c2f56bc2009fa66e  LibertinusSans-Regular.otf
+6b91c901e9a843f5c011a81d0ee07c4af23895c2e78d4a8a1cee094e81bedac2  LibertinusSerif-Italic.otf
+eaca0213ab907e36524aa61130ed5b8faa8c0b0f54e74bf84b7c87e85ba25df7  LibertinusSerif-Regular.otf
+27985deb13136c759dfc5079fb2dd1487c789096c3dce03b096a06fd137d1b9d  LibertinusSerif-Semibold.otf
+bff1ec3eb69e0dfd51e3f3b43340bae4e894dd7faaf0cc9b4c67720113fa83ee  LibertinusSerif-SemiboldItalic.otf
+9f9664e2edf6f045c11e774f9bd0be6993971f2544a39061a5ce478b96b051f8  SourceCodePro-Regular.otf
+6989245c8747ecef5d927f412b49e2cef495053434b635f560f20cc81a1433d1  SourceCodePro-RegularIt.otf
+1be15ad5855dab0017af32153342989b91fec313efcdbeda69bdeec92794da0d  SourceCodePro-Semibold.otf
+262481e844521b326f5ecd053e59b98c8b2da78c8ee1bdbb6e8174305e54935a  Inter-OFL.txt
+9aeecc8107c489ec1ec0068b0313e531a760edf3493705b32ab8ab8215a8794e  Libertinus-OFL.txt
+7c940e28a5388e9bba866cf0e408edda45fe0899ba98665b8f6ab31dc5e4b8ff  SourceCodePro-OFL.md
+
+Total of the font files: 4,351,504 bytes. WOFF2 subsets would be much smaller, but a converted or subset font may count as a
+Modified Version under the OFL (with renaming for the families with Reserved Font Names);
+left for an author decision.

@@ -1,0 +1,23 @@
+Copyright (c) 2026 Sajid Muhaimin Choudhury. All rights reserved. (This note only; the vendored files keep their own licence.)
+
+StPageFlip (npm package "page-flip"), vendored unchanged for the landing page (CP-04, R-10).
+Read by scripts/build_landing.py, which copies the files below to build/landing-page/vendor/page-flip/ and
+checks the SHA-256 values with --check. Register: planning/publication/third-party-register.csv, TP-024.
+
+package:  page-flip
+version:  2.0.7
+licence:  MIT (LICENSE in this folder, unchanged from the package; identical to
+          https://github.com/Nodlik/StPageFlip/blob/master/LICENSE, "Copyright (c) 2020 Nodlik")
+project:  https://github.com/Nodlik/StPageFlip
+source:   https://registry.npmjs.org/page-flip/-/page-flip-2.0.7.tgz
+tarball:  sha1 b6eaf9dac78fd1dceeb7cb4d0e2eeb203591ea1e (npm "shasum", matched)
+          sha512 integrity matched npm's dist.integrity
+          sha256 871f33a759f927f83e92556beeebfe264aa78c2ccb2686092c1d43a19f5a0cf2
+retrieved: 2026-12-17
+
+file: page-flip.browser.js  from package/dist/js/page-flip.browser.js  sha256 bbaca0bbef57a22bb66a3fc69d67baf9a17fb9a9c89ec9ed35e2b91abe4bd1e7
+file: LICENSE               from package/LICENSE                       sha256 88d7b609a3be5efa2abe8648ddc35d5489579db5e06299545760df45c2c32d66
+
+The browser build carries no licence header of its own; the LICENSE file travels with it. The build embeds the
+library's CSS (package/src/Style/stPageFlip.css) and appends it to <head> when it loads; site/style.css repeats
+those layout rules and overrides the perspective.

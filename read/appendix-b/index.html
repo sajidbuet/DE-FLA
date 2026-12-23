@@ -1,0 +1,1420 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix B. Reference tables — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-b/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/" aria-current="page">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-b/" aria-current="page"><span class="num">B</span><span class="sn-t">Reference tables</span></a><ol class="sn-secs"><li><a href="#sec:appb-numbers"><span class="num">B.1</span><span class="sn-t">Number conversions, powers of two and ranges</span></a></li><li><a href="#sec:appb-codes"><span class="num">B.2</span><span class="sn-t">Code tables for BCD, Gray code, ASCII and displays</span></a></li><li><a href="#sec:appb-gates"><span class="num">B.3</span><span class="sn-t">Gates</span></a></li><li><a href="#sec:appb-algebra"><span class="num">B.4</span><span class="sn-t">Boolean algebra</span></a></li><li><a href="#sec:appb-kmaps"><span class="num">B.5</span><span class="sn-t">Karnaugh maps</span></a></li><li><a href="#sec:appb-arithmetic"><span class="num">B.6</span><span class="sn-t">Arithmetic condition signals</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix B</p>
+<h1>Reference tables</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:appb-numbers"><span class="num">B.1</span>Number conversions, powers of two and ranges</a></li><li><a href="#sec:appb-codes"><span class="num">B.2</span>Code tables for BCD, Gray code, ASCII and displays</a></li><li><a href="#sec:appb-gates"><span class="num">B.3</span>Gates</a></li><li><a href="#sec:appb-algebra"><span class="num">B.4</span>Boolean algebra</a></li><li><a href="#sec:appb-kmaps"><span class="num">B.5</span>Karnaugh maps</a></li><li><a href="#sec:appb-arithmetic"><span class="num">B.6</span>Arithmetic condition signals</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:reference-tables">
+<p>This appendix collects the tables most often needed while solving exercises, working in the laboratory or revising: number conversions and ranges, codes, the basic gates, the identities of Boolean algebra, Karnaugh-map layouts and the signals that report the result of an addition or a subtraction. Each table condenses a table or section of a chapter and names it; the chapter gives the explanation and the method, which are not repeated here.</p>
+<section id="sec:appb-numbers">
+<h2><span class="num">B.1</span>Number conversions, powers of two and ranges</h2>
+<p>Patterns, their readings in the usual radices, and the ranges of the integer interpretations (<a href="../chapter-01/#sec:octal-hex" class="xref">Sections 1.3</a> to <a href="../chapter-01/#sec:signed" class="xref">1.5</a>). Bits are numbered from 0 at the LSB.</p>
+<figure class="table" id="tab:appb-digits"><figcaption><span class="num">Table B.1</span>The integers 0 to 15 (<a href="../chapter-01/#tab:digits-0-15" class="xref">Table 1.1</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: right;">Decimal</th>
+<th style="text-align: center;">Binary</th>
+<th style="text-align: center;">Octal</th>
+<th style="text-align: center;">Hex</th>
+<th style="text-align: right;">Decimal</th>
+<th style="text-align: center;">Binary</th>
+<th style="text-align: center;">Octal</th>
+<th style="text-align: center;">Hex</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: center;"><span class="sans-serif">0000</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: center;"><span class="sans-serif">1000</span></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">8</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: center;"><span class="sans-serif">0001</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: center;"><span class="sans-serif">1001</span></td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;">9</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: center;"><span class="sans-serif">0010</span></td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: center;"><span class="sans-serif">1010</span></td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;">A</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: center;"><span class="sans-serif">0011</span></td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: center;"><span class="sans-serif">1011</span></td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;">B</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: center;"><span class="sans-serif">0100</span></td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: center;"><span class="sans-serif">1100</span></td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">C</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: center;"><span class="sans-serif">0101</span></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: center;"><span class="sans-serif">1101</span></td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">D</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: center;"><span class="sans-serif">0110</span></td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: center;"><span class="sans-serif">1110</span></td>
+<td style="text-align: center;">16</td>
+<td style="text-align: center;">E</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: center;"><span class="sans-serif">0111</span></td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: center;"><span class="sans-serif">1111</span></td>
+<td style="text-align: center;">17</td>
+<td style="text-align: center;">F</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:appb-powers"><figcaption><span class="num">Table B.2</span>Powers of two (<a href="../chapter-01/#sec:powers-of-two" class="xref">Section 1.4.1</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math></th>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>n</mi></msup></math></th>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math></th>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>n</mi></msup></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">2048</td>
+</tr>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">4096</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">8192</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">16 384</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">15</td>
+<td style="text-align: right;">32 768</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">16</td>
+<td style="text-align: right;">65 536</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">64</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">1 048 576</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">128</td>
+<td style="text-align: right;">24</td>
+<td style="text-align: right;">16 777 216</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">256</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">1 073 741 824</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">512</td>
+<td style="text-align: right;">32</td>
+<td style="text-align: right;">4 294 967 296</td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">1024</td>
+<td style="text-align: right;">40</td>
+<td style="text-align: right;">1 099 511 627 776</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:appb-prefixes"><figcaption><span class="num">Table B.3</span>Decimal (SI) and binary (IEC) prefixes [<a href="../references/#ref-nistbinaryprefixes" class="cite">8</a>]; the last column is how much larger the binary factor is (<a href="../chapter-01/#tab:prefixes" class="xref">Table 1.2</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">SI prefix</th>
+<th style="text-align: left;">Factor</th>
+<th style="text-align: left;">IEC prefix</th>
+<th style="text-align: left;">Factor</th>
+<th style="text-align: right;">Difference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">kilo (k)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>3</mn></msup></math></td>
+<td style="text-align: left;">kibi (Ki)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mn>10</mn></msup><mo>=</mo><mtext mathvariant="normal">1024</mtext></mrow></math></td>
+<td style="text-align: right;">2.4 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">mega (M)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>6</mn></msup></math></td>
+<td style="text-align: left;">mebi (Mi)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mn>20</mn></msup><mo>=</mo><mtext mathvariant="normal">1 048 576</mtext></mrow></math></td>
+<td style="text-align: right;">4.9 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">giga (G)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>9</mn></msup></math></td>
+<td style="text-align: left;">gibi (Gi)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mn>30</mn></msup><mo>=</mo><mtext mathvariant="normal">1 073 741 824</mtext></mrow></math></td>
+<td style="text-align: right;">7.4 %</td>
+</tr>
+<tr>
+<td style="text-align: left;">tera (T)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>12</mn></msup></math></td>
+<td style="text-align: left;">tebi (Ti)</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mn>40</mn></msup><mo>=</mo><mtext mathvariant="normal">1 099 511 627 776</mtext></mrow></math></td>
+<td style="text-align: right;">10.0 %</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:appb-ranges"><figcaption><span class="num">Table B.4</span>Ranges of an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit field. Sign-magnitude has two patterns for zero, the other two interpretations one (<a href="../chapter-01/#tab:range-comparison" class="xref">Table 1.3</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math></th>
+<th style="text-align: left;">Unsigned</th>
+<th style="text-align: left;">Sign-magnitude</th>
+<th style="text-align: left;">Two’s complement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">any</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mn>0</mn></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mi>N</mi></msup><mo>−</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mrow><mo stretchy="true" form="prefix">(</mo><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">0 to 15</td>
+<td style="text-align: left;">−7 to 7</td>
+<td style="text-align: left;">−8 to 7</td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">0 to 255</td>
+<td style="text-align: left;">−127 to 127</td>
+<td style="text-align: left;">−128 to 127</td>
+</tr>
+<tr>
+<td style="text-align: right;">16</td>
+<td style="text-align: left;">0 to 65 535</td>
+<td style="text-align: left;">−32 767 to 32 767</td>
+<td style="text-align: left;">−32 768 to 32 767</td>
+</tr>
+<tr>
+<td style="text-align: right;">32</td>
+<td style="text-align: left;">0 to 4 294 967 295</td>
+<td style="text-align: left;">−2 147 483 647 to 2 147 483 647</td>
+<td style="text-align: left;">−2 147 483 648 to 2 147 483 647</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>IEEE 754 binary32.</strong>  One sign bit <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>s</mi></math>,</span> an 8-bit exponent field <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi></math> stored with a bias of 127, and a 23-bit fraction field <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> [<a href="../references/#ref-ieee7542019" class="cite">13</a>]. For <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>≤</mo><mi>E</mi><mo>≤</mo><mn>254</mn></mrow></math> the value is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow><mi>s</mi></msup><mo>×</mo><msub><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mi>.</mi><mi>f</mi><mo stretchy="true" form="postfix">)</mo></mrow><mn>2</mn></msub><mo>×</mo><msup><mn>2</mn><mrow><mi>E</mi><mo>−</mo><mn>127</mn></mrow></msup></mrow></math> (<a href="../chapter-01/#eq:binary32" class="xref">Equation (1.14)</a>); <a href="#tab:appb-binary32" class="xref">Table B.5</a> gives the other cases.</p>
+<figure class="table" id="tab:appb-binary32"><figcaption><span class="num">Table B.5</span>How the exponent field selects the kind of binary32 value (<a href="../chapter-01/#tab:binary32-special" class="xref">Table 1.4</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Exponent field <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi></math></th>
+<th style="text-align: left;">Fraction field <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math></th>
+<th style="text-align: left;">Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">all zeros (0)</td>
+<td style="text-align: left;">all zeros</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>±</mi><mn>0</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">all zeros (0)</td>
+<td style="text-align: left;">non-zero</td>
+<td style="text-align: left;">subnormal (very small) number</td>
+</tr>
+<tr>
+<td style="text-align: left;">1 to 254</td>
+<td style="text-align: left;">any</td>
+<td style="text-align: left;">normal number, <a href="../chapter-01/#eq:binary32" class="xref">Equation (1.14)</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">all ones (255)</td>
+<td style="text-align: left;">all zeros</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>infinity</td>
+</tr>
+<tr>
+<td style="text-align: left;">all ones (255)</td>
+<td style="text-align: left;">non-zero</td>
+<td style="text-align: left;">NaN (“not a number”)</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:appb-codes">
+<h2><span class="num">B.2</span>Code tables for BCD, Gray code, ASCII and displays</h2>
+<p>Codes are interpretations that are not weighted sums (<a href="../chapter-01/#sec:codes" class="xref">Section 1.7</a>).</p>
+<p><strong>BCD.</strong>  Each decimal digit is stored as the unsigned value of its own 4-bit group, the most significant digit in the leftmost group (<a href="../chapter-01/#def:bcd" class="xref">Definition 1.12</a>). The six patterns <span class="sans-serif">1010</span> to <span class="sans-serif">1111</span> are invalid.</p>
+<figure class="table" id="tab:appb-bcd"><figcaption><span class="num">Table B.6</span>BCD digits (<a href="../chapter-01/#tab:bcd" class="xref">Table 1.5</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Digit</th>
+<th style="text-align: center;">0</th>
+<th style="text-align: center;">1</th>
+<th style="text-align: center;">2</th>
+<th style="text-align: center;">3</th>
+<th style="text-align: center;">4</th>
+<th style="text-align: center;">5</th>
+<th style="text-align: center;">6</th>
+<th style="text-align: center;">7</th>
+<th style="text-align: center;">8</th>
+<th style="text-align: center;">9</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">Pattern</td>
+<td style="text-align: center;"><span class="sans-serif">0000</span></td>
+<td style="text-align: center;"><span class="sans-serif">0001</span></td>
+<td style="text-align: center;"><span class="sans-serif">0010</span></td>
+<td style="text-align: center;"><span class="sans-serif">0011</span></td>
+<td style="text-align: center;"><span class="sans-serif">0100</span></td>
+<td style="text-align: center;"><span class="sans-serif">0101</span></td>
+<td style="text-align: center;"><span class="sans-serif">0110</span></td>
+<td style="text-align: center;"><span class="sans-serif">0111</span></td>
+<td style="text-align: center;"><span class="sans-serif">1000</span></td>
+<td style="text-align: center;"><span class="sans-serif">1001</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>Gray code.</strong>  Neighbouring positions differ in exactly one bit, and so do the last and the first (<a href="../chapter-01/#def:gray" class="xref">Definition 1.13</a>). From binary, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>G</mi><mi>i</mi></msub><mo>=</mo><msub><mi>B</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>⊕</mo><msub><mi>B</mi><mi>i</mi></msub></mrow></math> with <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>B</mi><mn>4</mn></msub><mo>=</mo><mn>0</mn></mrow></math>;</span> back to binary, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>B</mi><mn>3</mn></msub><mo>=</mo><msub><mi>G</mi><mn>3</mn></msub></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>B</mi><mi>i</mi></msub><mo>=</mo><msub><mi>B</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>⊕</mo><msub><mi>G</mi><mi>i</mi></msub></mrow></math> (<a href="../chapter-05/#wex:gray" class="xref">Worked Example 5.6</a>). The 3-bit code is positions 0 to 7 without the leading 0.</p>
+<figure class="table" id="tab:appb-gray"><figcaption><span class="num">Table B.7</span>The 4-bit reflected Gray code (<a href="../chapter-01/#tab:gray" class="xref">Table 1.6</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Position</th>
+<th style="text-align: center;">Binary</th>
+<th style="text-align: center;">Gray</th>
+<th style="text-align: center;">Position</th>
+<th style="text-align: center;">Binary</th>
+<th style="text-align: center;">Gray</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;"><span class="sans-serif">0000</span></td>
+<td style="text-align: center;"><span class="sans-serif">0000</span></td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;"><span class="sans-serif">1000</span></td>
+<td style="text-align: center;"><span class="sans-serif">1100</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;"><span class="sans-serif">0001</span></td>
+<td style="text-align: center;"><span class="sans-serif">0001</span></td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;"><span class="sans-serif">1001</span></td>
+<td style="text-align: center;"><span class="sans-serif">1101</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><span class="sans-serif">0010</span></td>
+<td style="text-align: center;"><span class="sans-serif">0011</span></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;"><span class="sans-serif">1010</span></td>
+<td style="text-align: center;"><span class="sans-serif">1111</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><span class="sans-serif">0011</span></td>
+<td style="text-align: center;"><span class="sans-serif">0010</span></td>
+<td style="text-align: center;">11</td>
+<td style="text-align: center;"><span class="sans-serif">1011</span></td>
+<td style="text-align: center;"><span class="sans-serif">1110</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;"><span class="sans-serif">0100</span></td>
+<td style="text-align: center;"><span class="sans-serif">0110</span></td>
+<td style="text-align: center;">12</td>
+<td style="text-align: center;"><span class="sans-serif">1100</span></td>
+<td style="text-align: center;"><span class="sans-serif">1010</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;"><span class="sans-serif">0101</span></td>
+<td style="text-align: center;"><span class="sans-serif">0111</span></td>
+<td style="text-align: center;">13</td>
+<td style="text-align: center;"><span class="sans-serif">1101</span></td>
+<td style="text-align: center;"><span class="sans-serif">1011</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;"><span class="sans-serif">0110</span></td>
+<td style="text-align: center;"><span class="sans-serif">0101</span></td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;"><span class="sans-serif">1110</span></td>
+<td style="text-align: center;"><span class="sans-serif">1001</span></td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;"><span class="sans-serif">0111</span></td>
+<td style="text-align: center;"><span class="sans-serif">0100</span></td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;"><span class="sans-serif">1111</span></td>
+<td style="text-align: center;"><span class="sans-serif">1000</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>Parity.</strong>  For data bits <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>D</mi><mn>3</mn></msub><msub><mi>D</mi><mn>2</mn></msub><msub><mi>D</mi><mn>1</mn></msub><msub><mi>D</mi><mn>0</mn></msub></mrow></math>,</span> the even-parity bit <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>P</mi><mo>=</mo><msub><mi>D</mi><mn>3</mn></msub><mo>⊕</mo><msub><mi>D</mi><mn>2</mn></msub><mo>⊕</mo><msub><mi>D</mi><mn>1</mn></msub><mo>⊕</mo><msub><mi>D</mi><mn>0</mn></msub></mrow></math> makes the total number of 1s even (<a href="../chapter-02/#eq:parity" class="xref">Equation (2.1)</a>); a single parity bit detects an odd number of changed bits, but not which bits changed.</p>
+<p><strong>ASCII.</strong>  A 7-bit character code, normally carried in a byte whose MSB is <span class="sans-serif">0</span> [<a href="../references/#ref-cerf1969ascii" class="cite">5</a>]. <a href="#tab:appb-ascii" class="xref">Table B.8</a> lists the printable characters, code points <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">20</mn><mn>16</mn></msub></math> to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">7</mn><mi mathvariant="normal">E</mi></mrow><mn>16</mn></msub></math>:</span> the row gives the first hexadecimal digit (bits 6 to 4), the column the second (bits 3 to 0), so A is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">41</mn><mn>16</mn></msub></math> and the digit character 7 is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">37</mn><mn>16</mn></msub></math> (<a href="../chapter-01/#sec:character-codes" class="xref">Section 1.7.3</a>). SP, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">20</mn><mn>16</mn></msub></math>,</span> is the space. Code points <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">00</mn><mn>16</mn></msub></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">1</mn><mi mathvariant="normal">F</mi></mrow><mn>16</mn></msub></math> are control characters and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">7</mn><mi mathvariant="normal">F</mi></mrow><mn>16</mn></msub></math> is DEL (delete); none of them prints.</p>
+<figure class="table" id="tab:appb-ascii"><figcaption><span class="num">Table B.8</span>The printable ASCII characters by code point, after the code chart of RFC 20 [<a href="../references/#ref-cerf1969ascii" class="cite">5</a>]. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">7</mn><mi mathvariant="normal">F</mi></mrow><mn>16</mn></msub></math> (DEL) is shown only to complete the last row.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<tbody>
+<tr>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td colspan="16" style="text-align: center;">Second hexadecimal digit (bits 3 to 0)</td>
+</tr>
+<tr>
+<td style="text-align: center;">First</td>
+<td style="text-align: center;">Bits 6–4</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">F</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;"><span class="sans-serif">010</span></td>
+<td style="text-align: center;"><span> SP</span></td>
+<td style="text-align: center;"><code>!</code></td>
+<td style="text-align: center;"><code>"</code></td>
+<td style="text-align: center;"><code>#</code></td>
+<td style="text-align: center;"><code>$</code></td>
+<td style="text-align: center;"><code>%</code></td>
+<td style="text-align: center;"><code>&amp;</code></td>
+<td style="text-align: center;"><code>’</code></td>
+<td style="text-align: center;"><code>(</code></td>
+<td style="text-align: center;"><code>)</code></td>
+<td style="text-align: center;"><code>*</code></td>
+<td style="text-align: center;"><code>+</code></td>
+<td style="text-align: center;"><code>,</code></td>
+<td style="text-align: center;"><code>-</code></td>
+<td style="text-align: center;"><code>.</code></td>
+<td style="text-align: center;"><code>/</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;"><span class="sans-serif">011</span></td>
+<td style="text-align: center;"><code>0</code></td>
+<td style="text-align: center;"><code>1</code></td>
+<td style="text-align: center;"><code>2</code></td>
+<td style="text-align: center;"><code>3</code></td>
+<td style="text-align: center;"><code>4</code></td>
+<td style="text-align: center;"><code>5</code></td>
+<td style="text-align: center;"><code>6</code></td>
+<td style="text-align: center;"><code>7</code></td>
+<td style="text-align: center;"><code>8</code></td>
+<td style="text-align: center;"><code>9</code></td>
+<td style="text-align: center;"><code>:</code></td>
+<td style="text-align: center;"><code>;</code></td>
+<td style="text-align: center;"><code>&lt;</code></td>
+<td style="text-align: center;"><code>=</code></td>
+<td style="text-align: center;"><code>&gt;</code></td>
+<td style="text-align: center;"><code>?</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;"><span class="sans-serif">100</span></td>
+<td style="text-align: center;"><code>@</code></td>
+<td style="text-align: center;"><code>A</code></td>
+<td style="text-align: center;"><code>B</code></td>
+<td style="text-align: center;"><code>C</code></td>
+<td style="text-align: center;"><code>D</code></td>
+<td style="text-align: center;"><code>E</code></td>
+<td style="text-align: center;"><code>F</code></td>
+<td style="text-align: center;"><code>G</code></td>
+<td style="text-align: center;"><code>H</code></td>
+<td style="text-align: center;"><code>I</code></td>
+<td style="text-align: center;"><code>J</code></td>
+<td style="text-align: center;"><code>K</code></td>
+<td style="text-align: center;"><code>L</code></td>
+<td style="text-align: center;"><code>M</code></td>
+<td style="text-align: center;"><code>N</code></td>
+<td style="text-align: center;"><code>O</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;"><span class="sans-serif">101</span></td>
+<td style="text-align: center;"><code>P</code></td>
+<td style="text-align: center;"><code>Q</code></td>
+<td style="text-align: center;"><code>R</code></td>
+<td style="text-align: center;"><code>S</code></td>
+<td style="text-align: center;"><code>T</code></td>
+<td style="text-align: center;"><code>U</code></td>
+<td style="text-align: center;"><code>V</code></td>
+<td style="text-align: center;"><code>W</code></td>
+<td style="text-align: center;"><code>X</code></td>
+<td style="text-align: center;"><code>Y</code></td>
+<td style="text-align: center;"><code>Z</code></td>
+<td style="text-align: center;"><code>[</code></td>
+<td style="text-align: center;"><code>\</code></td>
+<td style="text-align: center;"><code>]</code></td>
+<td style="text-align: center;"><code>^</code></td>
+<td style="text-align: center;"><code>_</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;"><span class="sans-serif">110</span></td>
+<td style="text-align: center;"><code>‘</code></td>
+<td style="text-align: center;"><code>a</code></td>
+<td style="text-align: center;"><code>b</code></td>
+<td style="text-align: center;"><code>c</code></td>
+<td style="text-align: center;"><code>d</code></td>
+<td style="text-align: center;"><code>e</code></td>
+<td style="text-align: center;"><code>f</code></td>
+<td style="text-align: center;"><code>g</code></td>
+<td style="text-align: center;"><code>h</code></td>
+<td style="text-align: center;"><code>i</code></td>
+<td style="text-align: center;"><code>j</code></td>
+<td style="text-align: center;"><code>k</code></td>
+<td style="text-align: center;"><code>l</code></td>
+<td style="text-align: center;"><code>m</code></td>
+<td style="text-align: center;"><code>n</code></td>
+<td style="text-align: center;"><code>o</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;"><span class="sans-serif">111</span></td>
+<td style="text-align: center;"><code>p</code></td>
+<td style="text-align: center;"><code>q</code></td>
+<td style="text-align: center;"><code>r</code></td>
+<td style="text-align: center;"><code>s</code></td>
+<td style="text-align: center;"><code>t</code></td>
+<td style="text-align: center;"><code>u</code></td>
+<td style="text-align: center;"><code>v</code></td>
+<td style="text-align: center;"><code>w</code></td>
+<td style="text-align: center;"><code>x</code></td>
+<td style="text-align: center;"><code>y</code></td>
+<td style="text-align: center;"><code>z</code></td>
+<td style="text-align: center;"><code>{</code></td>
+<td style="text-align: center;"><code>|</code></td>
+<td style="text-align: center;"><code>}</code></td>
+<td style="text-align: center;"><code> </code></td>
+<td style="text-align: center;"><span> DEL</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>Seven-segment patterns.</strong>  Segment <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> is at the top, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> follow clockwise, and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math> is in the middle; the digit shapes are those of <a href="../chapter-05/#fig:hex-shapes" class="xref">Figure 5.7</a>. <a href="#tab:appb-seg" class="xref">Table B.9</a> gives the patterns of <a href="../chapter-05/#lst:hex7seg" class="xref">Listing 5.7</a>, whose segments are active high (a 1 lights a segment) and whose output is ordered <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math>,</span> <code>seg[6]</code> to <code>seg[0]</code>. A display with active-low segments needs every pattern complemented.</p>
+<figure class="table" id="tab:appb-seg"><figcaption><span class="num">Table B.9</span>Hexadecimal-to-seven-segment patterns, active high (<a href="../chapter-05/#lst:hex7seg" class="xref">Listing 5.7</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Hex</th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>c</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>d</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>e</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math></th>
+<th style="text-align: center;">Hex</th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>c</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>d</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>e</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">8</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">A</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:appb-gates">
+<h2><span class="num">B.3</span>Gates</h2>
+<p><a href="#fig:appb-gate-card" class="xref">Figure B.1</a> shows the seven basic gates with their truth tables (<a href="../chapter-02/#tab:not-and-or" class="xref">Tables 2.2</a> and <a href="../chapter-02/#tab:more-gates" class="xref">2.4</a>). AND and OR extend to any number of inputs; an XOR of several inputs is <span class="sans-serif">1</span> when an odd number of them are <span class="sans-serif">1</span>. In an expression, complement is applied first, then AND, then XOR, then OR; parentheses override this order and are used whenever XOR is mixed with AND or OR. XNOR is written <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math> in this book.</p>
+<figure class="figure" id="fig:appb-gate-card"><div class="fig-art" data-fig="FIG-0155"><svg role="img" aria-hidden="true" focusable="false" style="max-width:586px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="366.122" height="241.398" viewBox="0 0 366.122 241.398">
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M143.14962-1.99254V-111.3933C143.14962-112.49376 144.04169-113.38583 145.14214-113.38583H223.36179C224.46225-113.38583 225.35431-112.49376 225.35431-111.3933V-1.99254C225.35431-.89207 224.46225 0 223.36179 0H145.14214C144.04169 0 143.14962-.89207 143.14962-1.99254ZM225.35431-113.38583"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-226.919" x="173.153 179.43843 186.14528">AND</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M168.62244-24.8316H159.73352M168.62244-37.5306H159.73352"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M168.62244-18.4821H187.18251C194.19605-18.4821 199.8815-24.16756 199.8815-31.18109 199.8815-38.19464 194.19605-43.8801 187.18251-43.8801H168.62244Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M199.8815-31.18109H208.7704"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M159.73352-24.8316H155.48157"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-212.308" x="147.393">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M159.73352-37.5306H155.48157"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-199.653" x="148.325">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M208.7704-31.18109H213.02236"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-206.003" x="213.127">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-182.955" x="169.282 176.97515 185.27802 191.58138">&#x1d44c;=&#x1d434;&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.526" x="163.252">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.57" x="175.057">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.57" x="194.919">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M158.74018-71.71654H206.92913"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M188.50392-62.3622V-109.41734"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-158.276" x="164.2">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-158.276" x="175.539">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-158.276" x="195.186">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-149.773" x="164.2">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-149.745" x="175.539">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-149.773" x="195.186">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-141.241" x="164.2">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-141.269" x="175.539">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-141.269" x="195.186">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-132.737" x="164.2">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-132.737" x="175.539">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-132.737" x="195.186">1</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M236.69293-1.99254V-111.3933C236.69293-112.49376 237.585-113.38583 238.68546-113.38583H316.9051C318.00556-113.38583 318.89765-112.49376 318.89765-111.3933V-1.99254C318.89765-.89207 318.00556 0 316.9051 0H238.68546C237.585 0 236.69293-.89207 236.69293-1.99254ZM318.89765-113.38583"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-226.928" x="269.942 277.1061">OR</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M261.40733-24.8316H253.27684"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M261.40733-37.5306H253.27684"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M262.16578-18.4821H270.7098C280.03794-18.22014 288.7615-23.09657 293.42366-31.18033 288.7619-39.26367 280.03755-44.1405 270.7102-43.87892L259.4828-43.8801C263.18229-35.90538 263.18229-26.45695 259.4828-18.48225Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M293.4248-31.18109H302.31373"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M253.27684-24.8316H249.02489"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-212.308" x="240.936">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M253.27684-37.5306H249.02489"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-199.653" x="241.868">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M302.31373-31.18109H306.56568"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-206.003" x="306.67">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-183.022" x="257.928 265.6212 273.92405 282.21797 290.0187">&#x1d44c;=&#x1d434;+&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.526" x="256.795">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.57" x="268.6">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.57" x="288.462">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M252.28348-71.71654H300.47245"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M282.04725-62.3622V-109.41734"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-158.276" x="257.744">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-158.276" x="269.082">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-158.276" x="288.729">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-149.773" x="257.744">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-149.745" x="269.082">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-149.745" x="288.729">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-141.241" x="257.744">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-141.269" x="269.082">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-141.241" x="288.729">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-132.737" x="257.744">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-132.737" x="269.082">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-132.737" x="288.729">1</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M2.83466-126.71695V-236.1177C2.83466-237.21817 3.72673-238.11025 4.82718-238.11025H83.04683C84.14728-238.11025 85.03935-237.21817 85.03935-236.1177V-126.71695C85.03935-125.61649 84.14728-124.72441 83.04683-124.72441H4.82718C3.72673-124.72441 2.83466-125.61649 2.83466-126.71695ZM85.03935-238.11025"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-102.194" x="29.485 36.191854 42.477289 49.18414">NAND</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M28.30748-149.55602H19.41856M28.30748-162.255H19.41856"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M28.30748-143.20652H46.86754C53.88109-143.20652 59.56653-148.89197 59.56653-155.9055 59.56653-162.91905 53.88109-168.60449 46.86754-168.60449H28.30748Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M63.47798-155.9055H68.45544"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="M63.47798-155.9055C63.47798-154.8254 62.60237-153.94979 61.52226-153.94979 60.44214-153.94979 59.56653-154.8254 59.56653-155.9055 59.56653-156.98563 60.44214-157.86124 61.52226-157.86124 62.60237-157.86124 63.47798-156.98563 63.47798-155.9055ZM61.52226-155.9055" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M63.47798-155.9055C63.47798-154.8254 62.60237-153.94979 61.52226-153.94979 60.44214-153.94979 59.56653-154.8254 59.56653-155.9055 59.56653-156.98563 60.44214-157.86124 61.52226-157.86124 62.60237-157.86124 63.47798-156.98563 63.47798-155.9055ZM61.52226-155.9055"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d=""/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M19.41856-149.55602H15.16661"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-87.584" x="7.078">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M19.41856-162.255H15.16661"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-74.929" x="8.01">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M68.45544-155.9055H72.7074"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-81.278" x="72.812">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000019073487 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.334" x="28.967 36.660154">&#x1d44c;=</tspan></text>
+<path transform="matrix(1,0,0,-1,44.968004,176.909)" stroke-width=".359" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 0H11.558"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000019073487 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.334" x="44.968 51.271364">&#x1d434;&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.801" x="22.937">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="34.742">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="54.604">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M18.4252-196.44095H66.61415"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M48.18896-187.08661V-234.14176"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="23.885">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="35.224">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-33.524" x="54.871">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.048" x="23.885">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.02" x="35.224">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-25.02" x="54.871">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.516" x="23.885">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.544" x="35.224">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000038146974 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-16.516" x="54.871">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="23.885">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="35.224">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-8.04" x="54.871">0</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M96.37798-126.71695V-236.1177C96.37798-237.21817 97.27003-238.11025 98.3705-238.11025H176.59015C177.6906-238.11025 178.58267-237.21817 178.58267-236.1177V-126.71695C178.58267-125.61649 177.6906-124.72441 176.59015-124.72441H98.3705C97.27003-124.72441 96.37798-125.61649 96.37798-126.71695ZM178.58267-238.11025"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000076293949 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-102.203" x="126.274 132.98085 140.14499">NOR</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M121.09238-149.55602H112.96188"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M121.09238-162.255H112.96188"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M121.85078-143.20652H130.39484C139.72296-142.94454 148.44655-147.82099 153.10869-155.90473 148.44693-163.98809 139.72258-168.8649 130.39524-168.60334L119.16785-168.60449C122.86732-160.62979 122.86732-151.18137 119.16785-143.20667Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M157.0213-155.9055H161.99877"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="M157.0213-155.9055C157.0213-154.8254 156.14569-153.94979 155.06558-153.94979 153.98546-153.94979 153.10985-154.8254 153.10985-155.9055 153.10985-156.98563 153.98546-157.86124 155.06558-157.86124 156.14569-157.86124 157.0213-156.98563 157.0213-155.9055ZM155.06558-155.9055" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M157.0213-155.9055C157.0213-154.8254 156.14569-153.94979 155.06558-153.94979 153.98546-153.94979 153.10985-154.8254 153.10985-155.9055 153.10985-156.98563 153.98546-157.86124 155.06558-157.86124 156.14569-157.86124 157.0213-156.98563 157.0213-155.9055ZM155.06558-155.9055"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d=""/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M112.96188-149.55602H108.70993"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000076293949 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-87.584" x="100.621">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M112.96188-162.255H108.70993"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-74.929" x="101.553">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M161.99877-155.9055H166.25072"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-81.278" x="166.355">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.401" x="117.613 125.30616">&#x1d44c;=</tspan></text>
+<path transform="matrix(1,0,0,-1,133.614,176.842)" stroke-width=".359" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 0H21.353"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.401" x="133.614 141.9079 149.70865">&#x1d434;+&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000076293949 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.801" x="116.48">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="128.285">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="148.147">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M111.96852-196.44095H160.15747"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M141.73227-187.08661V-234.14176"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="117.429">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="128.767">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-33.524" x="148.414">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.048" x="117.429">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.02" x="128.767">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-25.048" x="148.414">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.516" x="117.429">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.544" x="128.767">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-16.544" x="148.414">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="117.429">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="128.767">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-8.04" x="148.414">0</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M189.92127-126.71695V-236.1177C189.92127-237.21817 190.81334-238.11025 191.9138-238.11025H270.13346C271.2339-238.11025 272.12599-237.21817 272.12599-236.1177V-126.71695C272.12599-125.61649 271.2339-124.72441 270.13346-124.72441H191.9138C190.81334-124.72441 189.92127-125.61649 189.92127-126.71695ZM272.12599-238.11025"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-102.203" x="220.266 226.07622 233.24036">XOR</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M214.63568-149.55602H206.50519"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M214.63568-162.255H206.50519"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M215.39409-143.20652H223.93813C233.26627-142.94454 241.98986-147.82099 246.65198-155.90473 241.99024-163.98809 233.26589-168.8649 223.93852-168.60334L212.71115-168.60449C216.41062-160.62979 216.41062-151.18137 212.71115-143.20667Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M210.273-168.60449C213.97248-160.62979 213.97248-151.18137 210.273-143.20667"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M246.65316-155.9055H255.54206"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M206.50519-149.55602H202.25324"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-87.584" x="194.164">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M206.50519-162.255H202.25324"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-74.929" x="195.097">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M255.54206-155.9055H259.794"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-81.278" x="259.898">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-58.468" x="210.788 218.48114 226.78401 235.07791 243.62287">&#x1d44c;=&#x1d434;&#x2295;&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.801" x="210.023">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="221.828">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="241.691">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M205.51183-196.44095H253.70078"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M235.27558-187.08661V-234.14176"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="210.972">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="222.31">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-33.552" x="241.958">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.048" x="210.972">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.02" x="222.31">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-25.02" x="241.958">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.516" x="210.972">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.544" x="222.31">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-16.516" x="241.958">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="210.972">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="222.31">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-8.04" x="241.958">0</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M283.46458-126.71695V-236.1177C283.46458-237.21817 284.35664-238.11025 285.4571-238.11025H363.67674C364.7772-238.11025 365.66929-237.21817 365.66929-236.1177V-126.71695C365.66929-125.61649 364.7772-124.72441 363.67674-124.72441H285.4571C284.35664-124.72441 283.46458-125.61649 283.46458-126.71695ZM365.66929-238.11025"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-102.203" x="310.348 316.3734 323.08027 330.2444">XNOR</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.17897-149.55602H300.0485"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.17897-162.255H300.0485"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.9374-143.20652H317.4814C326.80958-142.94454 335.53318-147.82099 340.19529-155.90473 335.53355-163.98809 326.8092-168.8649 317.48185-168.60334L306.25444-168.60449C309.95393-160.62979 309.95393-151.18137 306.25444-143.20667Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M303.8163-168.60449C307.51576-160.62979 307.51576-151.18137 303.8163-143.20667"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M344.1079-155.9055H349.08537"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="M344.1079-155.9055C344.1079-154.8254 343.2323-153.94979 342.1522-153.94979 341.07209-153.94979 340.19648-154.8254 340.19648-155.9055 340.19648-156.98563 341.07209-157.86124 342.1522-157.86124 343.2323-157.86124 344.1079-156.98563 344.1079-155.9055ZM342.1522-155.9055" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M344.1079-155.9055C344.1079-154.8254 343.2323-153.94979 342.1522-153.94979 341.07209-153.94979 340.19648-154.8254 340.19648-155.9055 340.19648-156.98563 341.07209-157.86124 342.1522-157.86124 343.2323-157.86124 344.1079-156.98563 344.1079-155.9055ZM342.1522-155.9055"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d=""/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M300.0485-149.55602H295.79655"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-87.584" x="287.708">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M300.0485-162.255H295.79655"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-74.929" x="288.64">&#x1d435;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M349.08537-155.9055H353.3373"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-81.278" x="353.442">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.571" x="304.332 312.02519">&#x1d44c;=</tspan></text>
+<path transform="matrix(1,0,0,-1,320.333,176.67099)" stroke-width=".359" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 0H22.088"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-57.571" x="320.333 328.62693 337.16294">&#x1d434;&#x2295;&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.801" x="303.567">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="315.372">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-45.845" x="335.234">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M299.0551-196.44095H347.24409"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M328.81889-187.08661V-234.14176"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="304.515">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-33.552" x="315.854">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-33.524" x="335.501">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.048" x="304.515">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-25.02" x="315.854">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-25.048" x="335.501">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.516" x="304.515">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-16.544" x="315.854">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.39801)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-16.544" x="335.501">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="304.515">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-8.012" x="315.854">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-8.012" x="335.501">1</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M49.60631-1.99254V-111.3933C49.60631-112.49376 50.49838-113.38583 51.59885-113.38583H129.81848C130.91895-113.38583 131.81102-112.49376 131.81102-111.3933V-1.99254C131.81102-.89207 130.91895 0 129.81848 0H51.59885C50.49838 0 49.60631-.89207 49.60631-1.99254ZM131.81102-113.38583"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-226.928" x="79.906 86.612857 93.73216">NOT</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M79.711-31.18109H70.82208"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M79.711-18.4821 101.70633-31.18109 79.711-43.8801Z"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M105.61778-31.18109H110.59525"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="M105.61778-31.18109C105.61778-30.10098 104.74217-29.22537 103.66206-29.22537 102.58194-29.22537 101.70633-30.10098 101.70633-31.18109 101.70633-32.26122 102.58194-33.13683 103.66206-33.13683 104.74217-33.13683 105.61778-32.26122 105.61778-31.18109ZM103.66206-31.18109" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M105.61778-31.18109C105.61778-30.10098 104.74217-29.22537 103.66206-29.22537 102.58194-29.22537 101.70633-30.10098 101.70633-31.18109 101.70633-32.26122 102.58194-33.13683 103.66206-33.13683 104.74217-33.13683 105.61778-32.26122 105.61778-31.18109ZM103.66206-31.18109"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" d="" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width="1.19554" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d=""/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M70.82208-31.18109H66.57013"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000038146974 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-205.959" x="58.481">&#x1d434;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M110.59525-31.18109H114.8472"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000076293949 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-206.003" x="114.952">&#x1d44c;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-182.058" x="78.366 86.05916">&#x1d44c;=</tspan></text>
+<path transform="matrix(1,0,0,-1,94.367,52.184999)" stroke-width=".359" stroke-linecap="butt" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 0H6.303"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-182.058" x="94.367">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.526" x="75.378">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-170.57" x="101.376">&#x1d44c;</tspan></text>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M65.19687-71.71654H113.38582"/>
+<path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M94.96062-62.3622V-92.40947"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-158.276" x="76.326">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39798)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-158.249" x="101.643">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-149.745" x="76.326">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.398)" font-size="7.97011" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-149.773" x="101.643">0</tspan></text>
+</svg>
+</div><figcaption><span class="num">Figure B.1</span>Gate card: name, symbol, Boolean expression and truth table of each basic gate (<a href="../chapter-02/#fig:seven-gates" class="xref">Figure 2.2</a>). A bubble on an output means that the output is inverted.</figcaption></figure></section>
+<section id="sec:appb-algebra">
+<h2><span class="num">B.4</span>Boolean algebra</h2>
+<p>Every identity holds together with its dual, obtained by exchanging <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>⋅</mi></math> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>+</mi></math> and 0 with 1 throughout (<a href="../chapter-02/#pri:duality" class="xref">Principle 2.4</a>). The theorems are referred to by name. <a href="#tab:appb-algebra" class="xref">Table B.10</a> combines <a href="../chapter-02/#tab:axioms" class="xref">Tables 2.5</a> and <a href="../chapter-02/#tab:theorems" class="xref">2.6</a>; any identity can be confirmed by perfect induction (<a href="../chapter-02/#sec:perfect-induction" class="xref">Section 2.5.2</a>).</p>
+<figure class="table" id="tab:appb-algebra"><figcaption><span class="num">Table B.10</span>Axioms and theorems of Boolean algebra, each with its dual (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>⇔</mo></math>:</span> exactly when).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Name</th>
+<th style="text-align: left;">Statement</th>
+<th style="text-align: left;">Dual</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="3" style="text-align: left;"><em>Axioms</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Two values</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> is 0 or 1, never both</td>
+<td style="text-align: left;">(its own dual)</td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">AND and OR</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi><mo>=</mo><mn>1</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mi>B</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo><mn>0</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mi>B</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+</tr>
+<tr>
+<td colspan="3" style="text-align: left;"><em>Rearrange an expression</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Distributive</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi><mo>+</mo><mi>A</mi><mi>C</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mi>C</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Commutative</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>=</mo><mi>B</mi><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mo>=</mo><mi>B</mi><mo>+</mo><mi>A</mi></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Associative</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mi>C</mi><mo>=</mo><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mi>C</mi><mo>=</mo><mi>A</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+</tr>
+<tr>
+<td colspan="3" style="text-align: left;"><em>Remove a gate or a term</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Complement law</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Identity</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mn>1</mn><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mn>0</mn><mo>=</mo><mi>A</mi></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Null element</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mn>0</mn><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mn>1</mn><mo>=</mo><mn>1</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Idempotence</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mi>A</mi><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>A</mi><mo>=</mo><mi>A</mi></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Absorption</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>A</mi><mi>B</mi><mo>=</mo><mi>A</mi></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Consensus</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi><mo>+</mo><mi>B</mi><mi>C</mi><mo>=</mo><mi>A</mi><mi>B</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mspace width="1.0em"></mspace><mrow></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+</tr>
+<tr>
+<td colspan="3" style="text-align: left;"><em>Merge two terms into one</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Combining</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mi>A</mi><mover><mi>B</mi><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;">Redundant literal</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>B</mi><mo>=</mo><mi>A</mi><mo>+</mo><mi>B</mi></mrow></math></td>
+</tr>
+<tr>
+<td colspan="3" style="text-align: left;"><em>Move a complement</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Involution</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;">(its own dual)</td>
+</tr>
+<tr>
+<td style="text-align: left;">De Morgan</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mspace width="0.167em"></mspace><mover><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:appb-kmaps">
+<h2><span class="num">B.5</span>Karnaugh maps</h2>
+<p><a href="#fig:appb-kmap-layouts" class="xref">Figure B.2</a> repeats the layouts of <a href="../chapter-03/#fig:kmap-layouts" class="xref">Figure 3.1</a>. The rules for reading a map (<a href="../chapter-03/#sec:kmap" class="xref">Sections 3.3</a>, <a href="../chapter-03/#sec:prime-implicants" class="xref">3.4</a> and <a href="../chapter-03/#sec:dont-cares" class="xref">3.6</a>):</p>
+<ul>
+<li><p>Rows and columns are labelled in the Gray order <span class="sans-serif">00</span>, <span class="sans-serif">01</span>, <span class="sans-serif">11</span>, <span class="sans-serif">10</span>, never in counting order. Cells on opposite edges are neighbours.</p></li>
+<li><p>A rectangle of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>k</mi></msup></math> neighbouring cells, wrap-around included, all 1 (or <span class="sans-serif">D</span>, a don’t-care), is one product term with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>n</mi><mo>−</mo><mi>k</mi></mrow></math> literals in a map of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> variables. A variable that is constant over the group appears, uncomplemented if it is 1 and complemented if it is 0; a variable that takes both values is eliminated (<a href="../chapter-03/#pri:kmap-group" class="xref">Principle 3.3</a>).</p></li>
+<li><p>Groups may overlap. A <span class="sans-serif">D</span> cell is included only when it makes a group larger, and only the 1-cells must be covered.</p></li>
+<li><p>A minimal sum of products uses prime implicants only: find them all, include every essential prime implicant, cover the remaining 1-cells at least cost, and check that every 1-cell and no 0-cell is covered.</p></li>
+</ul>
+<figure class="figure" id="fig:appb-kmap-layouts"><div class="fig-art" data-fig="FIG-0018"><svg role="img" aria-hidden="true" focusable="false" style="max-width:573px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="358.017" height="149.91" viewBox="0 0 358.017 149.91">
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M0-25.5118H25.5118V0H0Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M25.51181-25.5118H51.023614V0H25.51181Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M0-51.02359H25.5118V-25.51179H0Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M25.51181-51.02359H51.023614V-25.51179H25.51181Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.36" x="32.307">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.297" x="57.819">1</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000009536743 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-112.828" x="14.47">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.0000009536743 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-87.285" x="14.47">1</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 0-19.84251 19.84251"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-138.091" x="14.427">&#x1d435;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .00000023841859 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-131.284" x="3.833">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-57.983" x="13.367 16.29004 20.91669 26.188921 29.36302 36.563024 43.87959 48.811098 53.437749 57.212594 60.010107 64.63676 69.89105 72.61683 77.17175">(a)twovariables</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M87.87402-25.5118H113.385829V0H87.87402Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M113.38582-25.5118H138.89762V0H113.38582Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M138.89762-25.5118H164.40941V0H138.89762Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M164.40941-25.5118H189.9212V0H164.40941Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M87.87402-51.02359H113.385829V-25.51179H87.87402Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M113.38582-51.02359H138.89762V-25.51179H113.38582Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M138.89762-51.02359H164.40941V-25.51179H138.89762Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M164.40941-51.02359H189.9212V-25.51179H164.40941Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="118.096 122.265369">00</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="143.608 147.77738">01</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.197" x="169.12 173.28937">11</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="194.632 198.80138">10</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-112.828" x="102.444">0</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-87.285" x="102.444">1</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M87.87402 0 68.03151 19.84251"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000076293949 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-138.063" x="102.201 107.4553">&#x1d435;&#x1d436;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-131.383" x="91.806">&#x1d434;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-57.983" x="123.314 126.45224 131.70655 136.97878 140.15288 145.5865 149.28961 153.90729 160.7038 165.6353 170.26195 174.03679 176.8343 181.46096 186.71526 189.44104 193.99596">(b)threevariables</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M232.44095-25.5118H257.95277V0H232.44095Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M257.95274-25.5118H283.46455V0H257.95274Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M283.46455-25.5118H308.97636V0H283.46455Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.97633-25.5118H334.48814V0H308.97633Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M232.44095-51.02359H257.95277V-25.51179H232.44095Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M257.95274-51.02359H283.46455V-25.51179H257.95274Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M283.46455-51.02359H308.97636V-25.51179H283.46455Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.97633-51.02359H334.48814V-25.51179H308.97633Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M232.44095-76.53539H257.95277V-51.02359H232.44095Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M257.95274-76.53539H283.46455V-51.02359H257.95274Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M283.46455-76.53539H308.97636V-51.02359H283.46455Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.97633-76.53539H334.48814V-51.02359H308.97633Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M232.44095-102.04718H257.95277V-76.53538H232.44095Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M257.95274-102.04718H283.46455V-76.53538H257.95274Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M283.46455-102.04718H308.97636V-76.53538H283.46455Z"/>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M308.97633-102.04718H334.48814V-76.53538H308.97633Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="262.663 266.83238">00</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="288.175 292.34437">01</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.197" x="313.687 317.85639">11</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-131.26" x="339.199 343.36839">10</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-112.828" x="242.842 247.01137">00</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-87.317" x="242.842 247.01137">01</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-61.773" x="242.842 247.01137">11</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-36.293" x="242.842 247.01137">10</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M232.44095 0 212.59844 19.84251"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-138.063" x="246.768 252.13887">&#x1d445;&#x1d446;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Math, serif"><tspan y="-131.383" x="231.406 236.7679">&#x1d443;&#x1d444;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-6.959" x="270.548 273.4262 277.65834 282.93058 286.21229 291.28727 296.5864 302.60285 307.53437 312.161 315.93586 318.73338 323.36003 328.61433 331.3401 335.89503">(c)fourvariables</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M.39853-5.30016H4.37363V-.39852H.39853Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="22.632">0</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M25.91032-5.25832H29.88542V-.39852H25.91032Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.0000038146974 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="48.144">1</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M.39853-30.78206H4.37363V-25.91031H.39853Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="22.632">2</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M25.91032-30.81195H29.88542V-25.91031H25.91032Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.0000038146974 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="48.144">3</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M88.27254-5.30016H92.247638V-.39852H88.27254Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 .0000076293949 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="110.506">0</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M113.78433-5.25832H117.75943V-.39852H113.78433Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="136.018">1</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M139.29613-5.30016H143.27123V-.39852H139.29613Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="161.53">3</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M164.80792-5.27026H168.78302V-.39850999H164.80792Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="187.041">2</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M88.27254-30.73424H92.247638V-25.910309H88.27254Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 .0000076293949 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.156" x="110.506">4</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M113.78433-30.81195H117.75943V-25.91031H113.78433Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="136.018">5</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M139.29613-30.8299H143.27123V-25.910332H139.29613Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="161.53">7</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M164.80792-30.81195H168.78302V-25.91031H164.80792Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.114" x="187.041">6</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M232.83946-5.30016H236.81456V-.39852H232.83946Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="255.073">0</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M258.35127-5.25832H262.32637V-.39852H258.35127Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="280.585">1</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M283.86305-5.30016H287.83815V-.39852H283.86305Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="306.097">3</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M309.37486-5.27026H313.34996V-.39850999H309.37486Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-123.632" x="331.608">2</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M232.83946-30.73424H236.81456V-25.910309H232.83946Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.156" x="255.073">4</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M258.35127-30.81195H262.32637V-25.91031H258.35127Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="280.585">5</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M283.86305-30.8299H287.83815V-25.910332H283.86305Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.12" x="306.097">7</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M309.37486-30.81195H313.34996V-25.91031H309.37486Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-98.114" x="331.608">6</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M232.83946-56.29387H239.59413V-51.42212H232.83946Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-72.608" x="255.073 257.85258">12</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M258.35127-56.32375H265.10594V-51.42211H258.35127Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-72.608" x="280.585 283.36457">13</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M283.86305-56.32375H290.6177V-51.42211H283.86305Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-72.608" x="306.097 308.87657">15</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M309.37486-56.28192H316.12953V-51.422124H309.37486Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-72.608" x="331.608 334.38758">14</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M232.83946-81.82956H236.81456V-76.93391H232.83946Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-47.096" x="255.073">8</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M258.35127-81.83556H262.32637V-76.93392H258.35127Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-47.102" x="280.585">9</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M283.86305-81.79372H290.6177V-76.933917H283.86305Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 0 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-47.096" x="306.097 308.87657">11</tspan></text>
+<path transform="matrix(1,0,0,-1,21.636,21.636002)" d="M309.37486-81.83556H316.12953V-76.93392H309.37486Z" fill="#ffffff"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 -.000030517579 149.91)" font-size="5.97758" font-family="Libertinus Sans, sans-serif"><tspan y="-47.096" x="331.608 334.38758">10</tspan></text>
+</svg>
+</div><figcaption><span class="num">Figure B.2</span>Karnaugh-map layouts with the minterm number of each cell (<a href="../chapter-03/#fig:kmap-layouts" class="xref">Figure 3.1</a>). In (c) the minterm number is the row label <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>P</mi><mi>Q</mi></mrow></math> followed by the column label <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>R</mi><mi>S</mi></mrow></math>.</span></figcaption></figure></section>
+<section id="sec:appb-arithmetic">
+<h2><span class="num">B.6</span>Arithmetic condition signals</h2>
+<p>For an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit result <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> of the adder–subtractor (<a href="../chapter-06/#def:nzcv" class="xref">Definition 6.4</a>): N (upright, unlike the width <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>)</span> is the MSB of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math>;</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Z</mi><mo>=</mo><mn>1</mn></mrow></math> when every bit of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> is 0; C is the carry-out <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math>;</span> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> when the result is wrong as a two’s-complement value.</p>
+<ul>
+<li><p>After an addition, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means that the unsigned result is wrong (it has wrapped). <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> exactly when the two operands have the same MSB and the MSB of the result differs from it (<a href="../chapter-06/#thm:overflow-rule" class="xref">Theorem 6.6</a>).</p></li>
+<li><p>After a subtraction <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>+</mo><mover><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means “no borrow”: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math> as unsigned values. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> exactly when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> have different MSBs and the MSB of the result differs from that of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> (<a href="../chapter-06/#sec:overflow-hw" class="xref">Section 6.5.4</a>).</p></li>
+</ul>
+<figure class="table" id="tab:appb-carry"><figcaption><span class="num">Table B.11</span>Carry-out and signed overflow are independent: four 4-bit additions (<a href="../chapter-06/#tab:carry-overflow" class="xref">Table 6.2</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Addition</th>
+<th style="text-align: center;">C</th>
+<th style="text-align: center;">V</th>
+<th style="text-align: left;">Unsigned reading</th>
+<th style="text-align: left;">Two’s-complement reading</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">0011</span> + <span class="sans-serif">0100</span> = <span class="sans-serif">0111</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math>,</span> correct</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3</mn><mo>+</mo><mn>4</mn><mo>=</mo><mn>7</mn></mrow></math>,</span> correct</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">0110</span> + <span class="sans-serif">0101</span> = <span class="sans-serif">1011</span></td>
+<td style="text-align: center;">0</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>6</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>11</mn></mrow></math>,</span> correct</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>6</mn><mo>+</mo><mn>5</mn><mo>=</mo><mn>11</mn></mrow></math>,</span> reads <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>5</mn></mrow></math></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">1100</span> + <span class="sans-serif">0110</span> = <span class="sans-serif">0010</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">0</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>12</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>18</mn></mrow></math>,</span> reads 2</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>4</mn><mo>+</mo><mn>6</mn><mo>=</mo><mn>2</mn></mrow></math>,</span> correct</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">1010</span> + <span class="sans-serif">1101</span> = <span class="sans-serif">0111</span></td>
+<td style="text-align: center;">1</td>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>10</mn><mo>+</mo><mn>13</mn><mo>=</mo><mn>23</mn></mrow></math>,</span> reads 7</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>6</mn><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>−</mi><mn>3</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>−</mi><mn>9</mn></mrow></math>,</span> reads 7</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:appb-compare"><figcaption><span class="num">Table B.12</span>Comparisons from the signals of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>−</mo><mi>b</mi><mo>=</mo><mi>a</mi><mo>+</mo><mover><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math> (<a href="../chapter-06/#thm:compare" class="xref">Theorem 6.8</a>), the ALU outputs that carry them and the conditional branches they decide (<a href="../chapter-06/#tab:branches" class="xref">Table 6.3</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Condition</th>
+<th style="text-align: left;">Signals</th>
+<th style="text-align: left;">ALU output</th>
+<th style="text-align: left;">Branch</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>=</mo><mi>b</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Z</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><code>zero</code></td>
+<td style="text-align: left;">if equal</td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≠</mo><mi>b</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Z</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚣𝚎𝚛𝚘</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;">if not equal</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi></mrow></math>,</span> signed</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>⊕</mo><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><code>lt</code></td>
+<td style="text-align: left;">if less than, signed</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math>,</span> signed</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>⊕</mo><mi>V</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚕𝚝</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;">if greater or equal, signed</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>&lt;</mo><mi>b</mi></mrow></math>,</span> unsigned</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><code>ltu</code></td>
+<td style="text-align: left;">if less than, unsigned</td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math>,</span> unsigned</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚕𝚝𝚞</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;">if greater or equal, unsigned</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-a/"><span>Previous</span>Appendix A. Notation and symbols</a><a class="next" rel="next" href="../appendix-c/"><span>Next</span>Appendix C. SystemVerilog desk reference</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

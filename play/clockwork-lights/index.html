@@ -1,0 +1,1123 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : Clockwork Lights · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.sk .board{--cell:4.75rem;display:grid;gap:.2rem;grid-template-columns:minmax(0,1fr)}.sk-tier{margin:0 0 .4rem;color:var(--muted)}.sk-tier a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:650}.sk-sub .sub{margin:.1rem 0 0}.sk-now{margin:.2rem 0 0;color:var(--ivory);font-weight:650}.sk-label{margin:0 0 .1rem;color:var(--on-dark-muted);font-size:var(--s-1);line-height:1.3}.sk-reg{margin-top:.2rem}.sk-core{flex:none}.sk-wirebox{position:relative;height:2.1rem}.sk-wire{position:absolute;inset:0;width:100%;height:100%;overflow:visible}.sk-wire .w{stroke:var(--ice);stroke-width:3;fill:none}.sk-wire .w.dash{stroke-dasharray:6 5}.sk-wire .w.tap{stroke:var(--gold);stroke-width:3}.sk-wire .w.thin{stroke:var(--ice-line);stroke-width:2;stroke-dasharray:2 4}.sk-badge{position:absolute;left:50%;top:0;transform:translate(-50%,-15%);padding:.05rem .5rem;background:var(--night);border:2px solid var(--ice);color:var(--ivory);font:700 var(--s-1)/1.3 var(--mono);white-space:nowrap}.sk-badge.b-not{border-radius:999px;border-color:var(--ivory)}.sk-badge.b-xor{border-color:var(--gold);color:var(--gold)}.sk-badge.b-ring{border-style:solid}.sk-badge.b-q{border-style:dashed;color:var(--ice)}.sk-badge.b-count,.sk-badge.b-uni{border-color:var(--ice-line);color:var(--ice);font-weight:600}.sk-chain{display:flex;align-items:flex-start;gap:.5rem}.sk-in{flex:none;width:1.75rem;padding-top:calc(var(--cell) / 2 - .7rem);color:var(--gold);font:800 var(--s0)/1 var(--mono);text-align:center}.sk-cells{--n:4;position:relative;display:grid;grid-template-columns:repeat(var(--n),var(--cell));gap:1.5rem}.sk-col{position:relative;display:grid;gap:.2rem;justify-items:center}.sk-col + .sk-col::before{content:"" / "";position:absolute;left:-1.5rem;width:1.5rem;top:calc(var(--cell) / 2);border-top:3px solid var(--ice-line)}.sk-col + .sk-col::after{content:"" / "";position:absolute;left:-.55rem;top:calc(var(--cell) / 2 - .32rem);border:.32rem solid transparent;border-left-color:var(--ice-line)}.sk-ff{position:relative;width:var(--cell);height:var(--cell);padding:0;border:3px solid var(--unlit-line);border-radius:0;background-color:var(--night);background-image:radial-gradient(rgba(115,223,238,.28) 1px,transparent 1.5px);background-size:calc(var(--cell) / 6) calc(var(--cell) / 6);background-position:center;color:var(--ivory);font:800 calc(var(--cell) * .44)/1 var(--mono);cursor:pointer;transition:background-color .12s,border-color .12s,color .12s,transform .08s,box-shadow .08s}.sk-ff:hover{border-color:var(--ice)}.sk-ff.on{background:var(--lit);border-color:var(--lit);color:var(--lit-ink);box-shadow:0 .3125rem 0 var(--night)}.sk-ff.on::after{content:"" / "";position:absolute;left:30%;right:30%;bottom:14%;height:8%;background:var(--lit-ink)}.sk-ff[aria-disabled="true"]{cursor:default;opacity:1;border-style:solid}.sk-ff.watched{outline:3px dashed var(--ivory);outline-offset:4px}.sk-mk{position:absolute;top:-.1rem;right:.25rem;font:800 var(--s0)/1 var(--font)}.sk-mk:empty{display:none}.sk-ff:focus-visible{outline:3px solid var(--ivory);outline-offset:3px;box-shadow:0 0 0 9px var(--night)}.sk-cells.loop .sk-col:first-child::before{content:"" / "";position:absolute;top:-.7rem;left:calc(50% - .45rem);border:.45rem solid transparent;border-top-color:var(--ice)}[data-coach]{position:relative}[data-coach]::before{content:attr(data-coach) / "";position:absolute;z-index:3;top:-.8rem;left:-.8rem;min-width:1.5rem;height:1.5rem;padding:0 .3rem;display:grid;place-items:center;background:var(--ivory);color:var(--navy);border:2px solid var(--navy);font:800 var(--s-1)/1 var(--font);box-shadow:.125rem .125rem 0 var(--gold)}.sk-cells.loop[data-coach] .sk-col:first-child::before{display:none}.howto-l li::marker{font-weight:800}.sk-q{min-height:1.3em;font:700 var(--s-1)/1.3 var(--mono);color:var(--ice)}.sk-info{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem;margin-top:.2rem}.sk-picwrap{display:flex;align-items:center;gap:.6rem}.sk-picwrap .sk-label{margin:0}.sk-pic{display:flex;gap:.3rem}.sk-cell{display:inline-grid;place-items:center;width:2.1rem;height:2.1rem;padding:0;border:2px solid var(--ice-line);border-radius:0;background:transparent;font:700 var(--s0)/1 var(--mono);color:var(--ice)}.sk-cell.on{background:var(--gold);border-color:var(--gold);color:var(--night)}button.sk-cell{width:2.75rem;height:2.75rem;cursor:pointer}.sk-read{flex:1 1 7rem}.sk-info .sk-clock{margin-left:auto}.sk-read .k{color:var(--on-dark-muted);font-size:var(--s-1)}.sk-read .n{font:800 var(--s2)/1.1 var(--mono);color:var(--gold)}.sk-read .x{color:var(--on-dark-muted);font-size:var(--s-1)}.sk-ctrls{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .6rem;margin-top:.5rem}.sk-wiring,.sk-acts{display:flex;flex-wrap:wrap;gap:.4rem}.sk-wire-b,.sk-act{padding-inline:.7rem}.sk .board .btn[aria-pressed="true"]{background:var(--ivory);color:var(--navy);box-shadow:inset 0 -.3rem 0 var(--gold)}.sk-clock{display:inline-flex;align-items:center;gap:.5rem;min-width:8rem;font-size:var(--s0)}.board .btn.primary.sk-clock{background:var(--gold);border-color:var(--gold);color:var(--night)}.sk-tick{width:.75rem;height:.75rem;background:var(--night);box-shadow:.375rem -.375rem 0 var(--night);margin-right:.375rem}.next{outline:3px dashed var(--gold);outline-offset:5px}.side .next{outline-color:var(--accent)}.sk-ctrls .next,.sk-cells.next,.sk-picwrap.next{position:relative}.board .next::after{content:"next" / "";position:absolute;top:-1.55rem;right:-.25rem;padding:0 .3rem;background:var(--gold);color:var(--night);font:700 .75rem/1.4 var(--font)}.sk-cells.next::after{top:-1.4rem;right:0}.sk-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5rem,1fr));gap:.45rem;margin:0 0 .75rem;padding:0;list-style:none}.sk-cards .card{display:block;width:100%;min-height:2.75rem;padding:.4rem .7rem;border:2px solid var(--navy);border-radius:0;background:var(--paper);color:var(--ink);font:inherit;text-align:left;cursor:pointer}.sk-cards .card .t{display:block;font-weight:750}.sk-cards .card .d,.sk-cards .card .st{display:block;font-size:var(--s-1);color:var(--muted);line-height:1.3}.sk-cards .card.fits{box-shadow:.1875rem .1875rem 0 var(--navy)}.sk-cards .card.out{border-style:dashed}.sk-cards .card.out .t{text-decoration:line-through}.sk-cards .card.right{border-width:4px;border-color:var(--accent)}.sk-cardsec h2,.sk-trailbox h2{font-size:var(--s0)}.sk-trail{display:flex;flex-wrap:wrap;gap:.3rem;margin:0;padding:0;list-style:none}.sk-trail li{display:grid;padding:.1rem .4rem;border:2px solid var(--navy);background:var(--paper);font-size:var(--s-1);line-height:1.25}.sk-trail li.now{box-shadow:.1875rem .1875rem 0 var(--navy);font-weight:700}.sk-k{color:var(--muted)}.sk-b{font-family:var(--mono);letter-spacing:.04em}.sk-ringbox{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:.25rem .75rem;margin-top:.5rem}.sk-ringbox:empty{display:none}.sk-ringl{margin:0;color:var(--muted)}.sk-cyc{width:8rem;height:auto;grid-row:1}.sk-cyc .cl{fill:none;stroke:var(--navy);stroke-width:1}.sk-cyc .c{fill:var(--navy)}.sk-cyc .c0{fill:var(--gold);stroke:var(--navy);stroke-width:.8}.sk-cyc .ct{font:600 5px var(--mono);fill:var(--ink)}.sk-cyc .cc{font:700 7px var(--font);fill:var(--muted)}.sk-tools{margin:0 0 .75rem}.sk .stepper .pick-row.levels > li > .pick{min-width:2.75rem}.sk-levels .picker{display:block;margin-bottom:.5rem}.sk-levels .pick-l{margin-bottom:.2rem}@media (prefers-reduced-motion:reduce){.sk-ff{transition:none}}@media (forced-colors:active){.sk-ff,.sk-cell{border-color:ButtonText}.sk-ff.on,.sk-cell.on{border:5px double ButtonText}.sk-ff.watched,.next{outline-color:Highlight}.sk-wire .w{stroke:CanvasText}.sk-wire .w.tap{stroke:Highlight}.sk-cards .card.right{border-color:Highlight}}@media (max-width:30rem){.sk .board{--cell:3.4rem}.sk-cells{gap:.7rem}.sk-col + .sk-col::before{left:-.7rem;width:.7rem}.sk-col + .sk-col::after{display:none}.sk-wirebox{margin:0 1.6rem}.sk-in{width:1.1rem}}@media (min-width:64rem) and (orientation:landscape){.sk .board{--cell:clamp(3rem,7.4vh,5.25rem);padding-block:clamp(.6rem,1.8vh,1.4rem)}.sk .board .goal{font-size:clamp(var(--s2),3.4vh,var(--s3))}.sk-wirebox{height:clamp(1.4rem,3vh,2.4rem)}.sk-cards{gap:.35rem;margin-bottom:.5rem}.sk-cards .card{padding:.25rem .6rem}.sk .side .hint{padding-block:.35rem}.sk-tier{margin-bottom:.2rem}.sk-ctrls{margin-top:clamp(.25rem,.8vh,.6rem)}.layout.sk{grid-template-columns:minmax(0,11fr) minmax(0,8fr)}.sk .side h2{margin-bottom:.2rem}.sk-howto{font-size:var(--s-1)}.sk-levels .stepper{flex-wrap:nowrap}.sk-levels .pick-row.levels{flex-wrap:nowrap;flex:none}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-clockwork-lights" viewBox="0 0 16 16"><path fill="#1F4E79" d="M1 10h6v1h-6zM9 10h6v1h-6zM1 11h5v1h-5zM10 11h5v1h-5zM1 12h6v2h-6zM9 12h6v2h-6zM1 14h14v1h-14z"/><path fill="#FFFBF0" d="M0 6h16v1h-16zM0 7h1v2h-1zM3 7h2v2h-2zM7 7h2v2h-2zM11 7h2v2h-2zM15 7h1v2h-1zM0 9h16v1h-16zM0 10h1v5h-1zM15 10h1v5h-1zM0 15h16v1h-16z"/><path fill="#73DFEE" d="M2 0h12v1h-12zM1 1h14v1h-14zM1 2h2v2h-2zM13 2h2v4h-2zM0 4h4v1h-4zM1 5h2v1h-2z"/><path fill="#FFCE44" d="M5 7h2v2h-2z"/><path fill="#FFFBF0" d="M7 10h2v1h-2zM6 11h4v1h-4zM7 12h2v2h-2z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights"/></svg><span class="mark-t"><span class="mark-sep"> : </span>Clockwork Lights</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">A row of flip-flops and a Clock button. Shift the lights, build counters, and unmask hidden machines.</p><noscript><div class="nojs"><p>This game needs JavaScript. Here is one case: four lights 1000 fed back as a ring show 1000, 0100, 0010, 0001, then 1000 again.</p><ul><li><a href="../../read/chapter-08/#sec:ring-johnson">Section 8.5: ring and Johnson counters</a></li><li><a href="../../read/chapter-08/#sec:shift">Section 8.2: shift registers</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">var ClockworkLightsLogic = (function () {
+'use strict';
+var RESET = { ring: 8, johnson: 0, xor1: 1 };
+var CHOOSE_TAPS = ['xor21', 'xor32', 'xor321'];
+function bit(i, x) { return (x >> i) & 1; }
+function bits(x, n) { n = n || 4; var s = ''; for (var i = n - 1; i >= 0; i--) s += bit(i, x); return s; }
+function tapName(fb) { return fb.slice(3).split('').concat('0').map(function (d) { return 'Q' + d; }).join(' XOR '); }
+function fbBit(fb, x) {
+if (fb === 'ring') return bit(0, x);
+if (fb === 'johnson') return 1 - bit(0, x);
+var v = bit(0, x);
+for (var i = 3; i < fb.length; i++) v ^= bit(+fb.charAt(i), x);
+return v;
+}
+function shift(fb, x) { return (fbBit(fb, x) << 3) | (x >> 1); }
+function run(fb, x, k) { for (var i = 0; i < k; i++) x = shift(fb, x); return x; }
+function orbit(fb, x) { var out = []; while (out.indexOf(x) < 0) { out.push(x); x = shift(fb, x); } return out; }
+var JLOOP = orbit('johnson', 0);
+function onLoop(fb, x) { return fb !== 'johnson' || JLOOP.indexOf(x) >= 0; }
+function startFor(fb, t, k) { for (var s = 0; s < 16; s++) if (run(fb, s, k) === t) return s; return -1; }
+function countStep(sel, x, n) { n = n || 4; return (x & sel) === sel ? 0 : (x + 1) & ((1 << n) - 1); }
+function roundLength(sel, n) { var x = countStep(sel, 0, n), k = 1; while (x !== 0) { x = countStep(sel, x, n); k++; } return k; }
+function loadStep(S, x, n) { var top = (1 << n) - 1; return x === top ? S : x + 1; }
+function loadRound(S, n) { var x = loadStep(S, S, n), k = 1; while (x !== S) { x = loadStep(S, x, n); k++; } return k; }
+function step(m, x) {
+if (m === 'up') return (x + 1) & 15;
+if (m === 'down') return (x + 15) & 15;
+return shift(m, x);
+}
+function seq(m, s, k) { var out = [], x = s; for (var i = 0; i < k; i++) { x = step(m, x); out.push(x); } return out; }
+function misfit(m, s, seen) { var p = seq(m, s, seen.length); for (var i = 0; i < seen.length; i++) if (p[i] !== seen[i]) return i + 1; return 0; }
+function detectPar(cards, secret, s) {
+for (var k = 1; k <= 15; k++) {
+var seen = seq(secret, s, k);
+if (cards.every(function (c) { return c === secret || misfit(c, s, seen) > 0; })) return k;
+}
+return 0;
+}
+var ACTS = ['load', 'r0', 'r1', 'l0', 'l1', 'hold'];
+function uniStep(a, x, n, d) {
+var top = (1 << n) - 1;
+if (a === 'hold') return x;
+if (a === 'load') return d;
+if (a.charAt(0) === 'r') return (+a.charAt(1) << (n - 1)) | (x >> 1);
+return ((x << 1) & top) | +a.charAt(1);
+}
+function uniDist(n, s, acts, d) {
+var dist = [], q = [s], i, size = 1 << n;
+for (i = 0; i < size; i++) dist.push(-1);
+dist[s] = 0;
+while (q.length) {
+var x = q.shift();
+acts.forEach(function (a) { var y = uniStep(a, x, n, d); if (dist[y] < 0) { dist[y] = dist[x] + 1; q.push(y); } });
+}
+return dist;
+}
+function uniBest(n, x, t, acts, d) {
+var here = uniDist(n, x, acts, d)[t];
+if (here <= 0) return null;
+for (var i = 0; i < ACTS.length; i++) {
+var a = ACTS[i];
+if (acts.indexOf(a) < 0) continue;
+if (uniDist(n, uniStep(a, x, n, d), acts, d)[t] === here - 1) return a;
+}
+return null;
+}
+function lockFamily(fb, ks, loopOnly, nonZero) {
+var out = [];
+ks.forEach(function (k) {
+for (var t = 0; t < 16; t++) {
+if ((loopOnly && !onLoop(fb, t)) || (nonZero && t === 0)) continue;
+var s = startFor(fb, t, k);
+if (s === t || (loopOnly && !onLoop(fb, s))) continue;
+out.push({ kind: 'lock', fb: fb, k: k, t: t, s: s });
+}
+});
+return out;
+}
+function chooseFamily(options, starts, ks) {
+var out = [];
+starts.forEach(function (s) {
+ks.forEach(function (k) {
+options.forEach(function (right) {
+var t = run(right, s, k);
+if (t === s) return;
+var n = options.filter(function (o) { return run(o, s, k) === t; }).length;
+if (n === 1) out.push({ kind: 'choose', options: options, fb: right, s: s, k: k, t: t });
+});
+});
+});
+return out;
+}
+function range(a, b) { var r = []; for (var i = a; i < b; i++) r.push(i); return r; }
+function detectFamily(cards, minPar) {
+var out = [];
+cards.forEach(function (secret) {
+for (var s = 0; s < 16; s++) {
+if (cards.indexOf('johnson') >= 0 && !onLoop('johnson', s)) continue;
+var p = detectPar(cards, secret, s);
+if (p >= minPar) out.push({ kind: 'detect', cards: cards, secret: secret, s: s, par: p });
+}
+});
+return out;
+}
+var EXCL_D = [11, 6, 3];
+function uniFamily(acts, withLoad, lo, hi, needLeft) {
+var out = [], n = 4;
+var noLoad = acts.filter(function (a) { return a !== 'load'; });
+for (var s = 0; s < 16; s++) {
+if (s === 6) continue;
+var dNL = uniDist(n, s, noLoad, 0), dR = uniDist(n, s, ['r0', 'r1'], 0);
+for (var t = 0; t < 16; t++) {
+if (t === s) continue;
+if (!withLoad) {
+var p = dNL[t];
+if (p >= lo && p <= hi && (!needLeft || dR[t] > p)) out.push({ kind: 'uni', n: n, acts: acts, s: s, t: t, d: 0, par: p });
+continue;
+}
+for (var d = 0; d < 16; d++) {
+if (EXCL_D.indexOf(d) >= 0 || d === t || d === s) continue;
+var pl = uniDist(n, s, acts, d)[t];
+if (pl >= lo && pl <= hi && pl < dNL[t]) out.push({ kind: 'uni', n: n, acts: acts, s: s, t: t, d: d, par: pl });
+}
+}
+}
+return out;
+}
+var ALLU = ['load', 'r0', 'r1', 'l0', 'l1', 'hold'];
+var LEVELS = [
+{ key: 'R1', mode: 'shift', tier: 'first', why: 'ring', name: 'Round, one press', make: function () { return lockFamily('ring', [1]); } },
+{ key: 'R2', mode: 'shift', tier: 'first', why: 'ring', name: 'Round, more presses', make: function () { return lockFamily('ring', [2, 3]); } },
+{ key: 'J1', mode: 'shift', tier: 'first', why: 'ring', name: 'Flip-back', make: function () { return lockFamily('johnson', [1, 2, 3], true); } },
+{ key: 'W1', mode: 'shift', tier: 'after', why: 'ring', name: 'Ring or Johnson?', make: function () { return chooseFamily(['ring', 'johnson'], JLOOP, [1, 2, 3]); } },
+{ key: 'N1', mode: 'shift', tier: 'after', why: 'ring', name: 'Never reached', make: function () {
+return [{ kind: 'never', fb: 'ring', s: RESET.ring }, { kind: 'never', fb: 'johnson', s: RESET.johnson }]; } },
+{ key: 'X1', mode: 'shift', tier: 'after', why: 'lfsr', name: 'XOR feedback', make: function () { return lockFamily('xor1', [1, 2, 3], false, true); } },
+{ key: 'X2', mode: 'shift', tier: 'after', why: 'lfsr', name: 'Choose the taps', make: function () { return chooseFamily(CHOOSE_TAPS, range(1, 16), [1, 2, 3]); } },
+{ key: 'N2', mode: 'shift', tier: 'after', why: 'lfsr', name: 'Never shown', make: function () { return range(1, 16).map(function (s) { return { kind: 'never', fb: 'xor1', s: s }; }); } },
+{ key: 'C1', mode: 'count', tier: 'first', why: 'mod', name: 'Back to zero', make: function () { return [4, 8].map(function (m) { return { kind: 'mod', n: 4, m: m }; }); } },
+{ key: 'C2', mode: 'count', tier: 'after', why: 'mod', name: 'Modulo-M', make: function () { return [6, 10, 14].map(function (m) { return { kind: 'mod', n: 4, m: m }; }); } },
+{ key: 'C3', mode: 'count', tier: 'after', why: 'mod', name: 'Six flip-flops', make: function () { return [20, 36, 48].map(function (m) { return { kind: 'mod', n: 6, m: m }; }); } },
+{ key: 'C4', mode: 'count', tier: 'after', why: 'mod', name: 'Load instead', make: function () { return [5, 7, 9, 11, 13].map(function (m) { return { kind: 'load', n: 4, m: m }; }); } },
+{ key: 'D1', mode: 'detect', tier: 'first', why: 'ring', name: 'Two machines', make: function () { return detectFamily(['ring', 'johnson'], 1); } },
+{ key: 'D2', mode: 'detect', tier: 'first', why: 'count', name: 'Three machines', make: function () { return detectFamily(['ring', 'up', 'down'], 1); } },
+{ key: 'D3', mode: 'detect', tier: 'after', why: 'lfsr', name: 'Four machines', make: function () { return detectFamily(['ring', 'johnson', 'xor1', 'up'], 2); } },
+{ key: 'D4', mode: 'detect', tier: 'after', why: 'count', name: 'Five machines', make: function () { return detectFamily(['ring', 'johnson', 'xor1', 'up', 'down'], 2); } },
+{ key: 'D5', mode: 'detect', tier: 'after', why: 'count', name: 'Hard to tell', make: function () { return detectFamily(['ring', 'johnson', 'xor1', 'up', 'down'], 3); } },
+{ key: 'U1', mode: 'uni', tier: 'first', why: 'uni', name: 'Shift right', make: function () { return uniFamily(['r0', 'r1'], false, 2, 3); } },
+{ key: 'U2', mode: 'uni', tier: 'first', why: 'uni', name: 'Right or left', make: function () { return uniFamily(['r0', 'r1', 'l0', 'l1'], false, 2, 3, true); } },
+{ key: 'U3', mode: 'uni', tier: 'after', why: 'uni', name: 'All four modes', make: function () { return uniFamily(ALLU, true, 2, 3); } }
+];
+var MODES = [
+{ id: 'shift', name: 'Shift', sub: 'Set the start. Watch it move.' },
+{ id: 'count', name: 'Counter lab', sub: 'Make a round of the right length.' },
+{ id: 'detect', name: 'Detective', sub: 'Which machine is it?' },
+{ id: 'uni', name: 'Four modes', sub: 'Hold, right, left or load.', tag: 'extra' }
+];
+var CACHE = {};
+function family(i) { if (!CACHE[i]) CACHE[i] = LEVELS[i].make(); return CACHE[i]; }
+function levelsOf(mode) { var r = []; LEVELS.forEach(function (l, i) { if (l.mode === mode) r.push(i); }); return r; }
+function xorshift32(seed) { var s = seed >>> 0; return function () { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s; }; }
+function pick(i, seed, prng) {
+prng = prng || function (s) { return xorshift32(s)(); };
+var c = family(i), s = prng(prng(seed + 1));
+var lv = c[s % c.length], out = {};
+Object.keys(lv).forEach(function (k) { out[k] = lv[k]; });
+out.index = i; out.key = LEVELS[i].key; out.tier = LEVELS[i].tier; out.why = LEVELS[i].why; out.mode = LEVELS[i].mode;
+return out;
+}
+function nextSeed(seed, prng) { prng = prng || function (s) { return xorshift32(s)(); }; return prng(seed + 1) % 1024; }
+var WORDS = ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine', 'ten'];
+function presses(k) { return k === 1 ? 'one press' : (k < WORDS.length ? WORDS[k] : String(k)) + ' presses'; }
+function pressesN(k) { return k === 1 ? '1 press' : k + ' presses'; }
+function clocks(k) { return k === 1 ? 'one clock' : (k < WORDS.length ? WORDS[k] : String(k)) + ' clocks'; }
+function after(lv) { return lv.tier === 'after'; }
+function optName(fb, lv) {
+if (fb === 'ring') return after(lv) ? 'Ring: Q0 fed back' : 'Round';
+if (fb === 'johnson') return after(lv) ? 'Johnson: NOT Q0 fed back' : 'Flip-back';
+return tapName(fb);
+}
+function ruleLine(fb, lv) {
+if (fb === 'ring') return after(lv) ? 'Ring counter: Q0 is fed back to Q3.'
+: 'The right light comes round to the left as it is.';
+if (fb === 'johnson') return after(lv) ? 'Johnson counter: the inverse of Q0 is fed back to Q3.'
+: 'The right light comes back to the left flipped: on becomes off, off becomes on.';
+if (fb.length === 4) return 'The new Q3 is ' + tapName(fb) + ': on when exactly one of them is on.';
+return 'The new Q3 is ' + tapName(fb) + '. It is on when an odd number are on.';
+}
+var MOVE = 'At each press every light moves one place to the right.';
+var CARD = {
+ring: { first: ['Round', 'The right light comes round to the left.'], after: ['Ring counter', 'Q0 is fed back to Q3.'] },
+johnson: { first: ['Flip-back', 'The right light comes back flipped.'], after: ['Johnson counter', 'NOT Q0 is fed back to Q3.'] },
+xor1: { first: ['XOR feedback', 'Q1 XOR Q0 enters at the left.'], after: ['LFSR', 'Q1 XOR Q0 is fed back to Q3.'] },
+up: { first: ['Count up', 'The number goes up by one.'], after: ['Up counter', 'Adds one at each edge.'] },
+down: { first: ['Count down', 'The number goes down by one.'], after: ['Down counter', 'Subtracts one at each edge.'] }
+};
+function cardName(m, lv) { return CARD[m][after(lv) ? 'after' : 'first'][0]; }
+function cardLine(m, lv) { return CARD[m][after(lv) ? 'after' : 'first'][1]; }
+var ACT_NAME = { hold: 'Hold', r0: 'Right, 0 enters', r1: 'Right, 1 enters', l0: 'Left, 0 enters', l1: 'Left, 1 enters', load: 'Load' };
+function goal(lv) {
+if (lv.kind === 'lock') return 'Match the picture after ' + presses(lv.k);
+if (lv.kind === 'choose') return 'Choose the wiring that matches after ' + presses(lv.k);
+if (lv.kind === 'never') return 'Find a pattern it never shows';
+if (lv.kind === 'mod' || lv.kind === 'load') return 'Make a round of ' + lv.m + ' presses';
+if (lv.kind === 'detect') return 'Which machine is it?';
+return 'Reach the target';
+}
+function sub(lv) {
+if (lv.kind === 'lock') return ['Set the lights, then press Clock ' + (lv.k === 1 ? 'once.' : lv.k + ' times.'), MOVE, ruleLine(lv.fb, lv)];
+if (lv.kind === 'choose') return ['The start is fixed. Choose a wiring, then press Clock.', MOVE];
+if (lv.kind === 'never') return [(lv.fb === 'xor1' ? 'This machine starts at ' + bits(lv.s) + '.' :
+'This ' + (lv.fb === 'ring' ? 'ring' : 'Johnson') + ' counter starts at ' + bits(lv.s) + ', its reset pattern.'),
+'Press Clock to watch it. Set the lights to a pattern it never shows.', ruleLine(lv.fb, lv)];
+if (lv.kind === 'mod') return ['The count goes up by one at each press.',
+'Choose the lights the detector watches. When all of them are on, the next press sends the count to 0.'];
+if (lv.kind === 'load') return ['The counter starts at your load value and counts up to 1111.',
+'From 1111 the next press loads your value again.'];
+if (lv.kind === 'detect') return ['A hidden machine starts at ' + bits(lv.s) + '. Press Clock to see its next pattern.',
+'A card drops out when it would have shown something else.'];
+return ['Before each Clock, choose what the register does.', 'Fewest possible: ' + clocks(lv.par) + '.'];
+}
+function lockResult(lv, x) {
+if (x === lv.t) return { ok: true, lines: ['Done. After ' + presses(lv.k) + ' the lights match the picture.', takeaway(lv)] };
+var lines = ['Not yet: after ' + presses(lv.k) + ' the lights show ' + bits(x) + '. The picture is ' + bits(lv.t) + '.'];
+if (x === 0 && lv.fb === 'xor1') lines.push('All off stays all off here: 0 XOR 0 is 0.');
+else lines.push('Press Start again and try another start.');
+return { ok: false, lines: lines };
+}
+function takeaway(lv) {
+var fb = lv.fb;
+if (lv.kind === 'choose') return fb === 'ring' ? 'Right: the ring. The right light came back unchanged.'
+: fb === 'johnson' ? 'Right: the Johnson counter. The right light came back flipped.'
+: 'Right: ' + tapName(fb) + ' is fed back.';
+if (fb === 'ring') return after(lv) ? 'A ring counter of 4 flip-flops repeats every 4 presses.'
+: 'Four presses bring any start back: four lights, four steps.';
+if (fb === 'johnson') return after(lv) ? 'A Johnson counter of 4 flip-flops has 8 states, not 16.'
+: 'From 0000 this machine shows 8 patterns, then repeats: twice 4, not 16.';
+return 'From any start but 0000 it visits all 15 patterns that are not all off.';
+}
+function chooseResult(lv, fb, x) {
+if (x === lv.t) return { ok: true, lines: ['Done. After ' + presses(lv.k) + ' the lights match the picture.', takeaway({ kind: 'choose', fb: fb })] };
+return { ok: false, lines: ['Not yet: with this wiring the lights show ' + bits(x) + '. The picture is ' + bits(lv.t) + '.',
+'Press Start again and try another wiring.'] };
+}
+function neverResult(lv, g) {
+var o = orbit(lv.fb, lv.s), j = o.indexOf(g);
+if (j >= 0) return { ok: false, lines: [j === 0 ? 'Not yet: ' + bits(g) + ' is where it starts.'
+: 'Not yet: it shows ' + bits(g) + ' after ' + presses(j) + '.'] };
+var lines = ['Right: it never shows ' + bits(g) + '. It shows ' + o.length + ' of the 16 patterns.'];
+if (lv.fb === 'ring') lines.push('A ring counter of n flip-flops has n states.');
+else if (lv.fb === 'johnson') lines.push('A Johnson counter of n flip-flops has 2n states, not 2 to the power n.');
+else lines.push('All off feeds back 0, so all off would never change.');
+return { ok: true, lines: lines };
+}
+function modResult(lv, sel) {
+var r = roundLength(sel, lv.n), n = lv.n;
+if (r === lv.m) return { ok: true, r: r, lines: ['Done. Back to 0 after ' + r + ' presses: a round of ' + r + '.',
+'The detector fired at ' + (r - 1) + ', and the next press cleared the count.'] };
+return { ok: false, r: r, lines: ['Not yet: back to 0 after ' + pressesN(r) + '. The goal is ' + lv.m + '.',
+'The detector fired at ' + (r - 1) + ' (' + bits(r - 1, n) + '), ' + (r < lv.m ? 'too early.' : 'too late.')] };
+}
+function loadResult(lv, S) {
+var r = loadRound(S, lv.n), top = bits((1 << lv.n) - 1, lv.n);
+if (r === lv.m) return { ok: true, r: r, lines: ['Done. Back to ' + bits(S, lv.n) + ' after ' + r + ' presses: a round of ' + r + '.',
+'It counted ' + S + ' up to ' + ((1 << lv.n) - 1) + ': ' + r + ' patterns.'] };
+return { ok: false, r: r, lines: ['Not yet: back to ' + bits(S, lv.n) + ' after ' + pressesN(r) + '. The goal is ' + lv.m + '.',
+'From ' + bits(S, lv.n) + ' up to ' + top + ' is ' + r + (r === 1 ? ' pattern.' : ' patterns.') + (r < lv.m ? ' Start lower.' : ' Start higher.')] };
+}
+function detectFits(lv, seen) { return lv.cards.filter(function (c) { return misfit(c, lv.s, seen) === 0; }); }
+function ruledOut(lv, c, seen) {
+var j = misfit(c, lv.s, seen);
+return j ? 'Ruled out: it would show ' + bits(seq(c, lv.s, j)[j - 1]) + ' after ' + clocks(j) + '.' : '';
+}
+function detectResult(lv, c, seen) {
+var fits = detectFits(lv, seen);
+if (misfit(c, lv.s, seen)) return { ok: false, lines: ['Not this one. ' + ruledOut(lv, c, seen)] };
+if (fits.length > 1) {
+var other = fits.filter(function (f) { return f !== c; })[0];
+return { ok: false, lines: ['Maybe, but what you have seen also fits ' + cardName(other, lv) + '.', 'Press Clock to see more.'] };
+}
+var ck = clocks(seen.length);
+return { ok: true, lines: ['Done. It is ' + cardName(c, lv) + '. ' + ck.charAt(0).toUpperCase() + ck.slice(1) +
+' told them apart.', 'Fewest possible: ' + clocks(lv.par) + '.'] };
+}
+function uniResult(lv, k) {
+return { ok: true, lines: ['Done in ' + clocks(k) + '. Fewest possible: ' + clocks(lv.par) + '.',
+k === lv.par ? 'That is the fewest.' : 'It can be done in ' + clocks(lv.par) + '. Press Start again to try.'] };
+}
+var REFUSE = {
+locked: 'The start is set once the clock runs. Press Start again to change it.',
+fixed: 'In this puzzle the start is fixed. Choose a wiring, then press Clock.',
+noWiring: 'Choose a wiring first, then press Clock.',
+wiringLocked: 'Press Start again to change the wiring.',
+detector: 'Change the detector when the count is back at 0. Or press Start again.',
+noWatch: 'Choose at least one light for the detector to watch.',
+loadLocked: 'Change the load value when the count is back at it. Or press Start again.',
+readOnly: 'These lights show the machine. Press Clock to see its next pattern.',
+uniLights: 'These lights show the register. Choose a mode, then press Clock.',
+noAct: 'Choose what the register does, then press Clock.',
+detectMax: 'That is enough clocks. Choose the card that still fits.'
+};
+function offLoop(x) { return 'From 0000 this machine never shows ' + bits(x) + '. Choose another start.'; }
+function finished(k) { return 'All ' + presses(k) + ' done. Press Start again to try another start.'; }
+function hint(lv, step, st) {
+st = st || {};
+if (lv.kind === 'lock') {
+if (step === 1) return 'Work backwards. Before the last press, where was each light?';
+if (step === 2) return MOVE + ' ' + ruleLine(lv.fb, lv);
+var s = st.start === undefined ? 0 : st.start;
+for (var i = 3; i >= 0; i--) {
+if (bit(i, s) !== bit(i, lv.s)) return 'Light ' + (4 - i) + ' from the left should start ' + (bit(i, lv.s) ? 'on.' : 'off.');
+}
+return 'Your start is right. Press Clock ' + (lv.k === 1 ? 'once.' : lv.k + ' times.');
+}
+if (lv.kind === 'choose') {
+if (step === 1) return 'Each wiring gives a different new left light. Watch the left light.';
+if (step === 2) return lv.options.map(function (o) { return ruleLine(o, lv); }).join(' ');
+var wrong = lv.options.filter(function (o) { return o !== lv.fb; })[0];
+return 'Not ' + optName(wrong, lv) + ': after ' + presses(lv.k) + ' it shows ' + bits(run(wrong, lv.s, lv.k)) + '.';
+}
+if (lv.kind === 'never') {
+if (step === 1) return 'Press Clock again and again. List every pattern you see.';
+if (step === 2) return lv.fb === 'ring' ? 'A ring counter of 4 flip-flops shows 4 patterns. Four lights have 16.'
+: lv.fb === 'johnson' ? 'A Johnson counter of 4 flip-flops shows 8 patterns. Four lights have 16.'
+: 'From any start but 0000 it shows 15 patterns. Four lights have 16.';
+return lv.fb === 'ring' ? 'Every pattern it shows has exactly one light on.'
+: lv.fb === 'johnson' ? 'In every pattern it shows, the lit lights form one block at an end.'
+: 'Which pattern would never change at a press?';
+}
+if (lv.kind === 'mod') {
+if (step === 1) return 'Press Clock and count the presses until the count is back at 0.';
+if (step === 2) return 'The press after the detector fires sends the count to 0. So it must fire at ' + (lv.m - 1) + '.';
+return (lv.m - 1) + ' is ' + bits(lv.m - 1, lv.n) + '. Watch the lights that are on in ' + bits(lv.m - 1, lv.n) + '.';
+}
+if (lv.kind === 'load') {
+var top = (1 << lv.n) - 1;
+if (step === 1) return 'A lower load value makes a longer round.';
+if (step === 2) return 'From S up to ' + top + ' there are ' + (1 << lv.n) + ' − S patterns.';
+return 'Load ' + ((1 << lv.n) - lv.m) + ', which is ' + bits((1 << lv.n) - lv.m, lv.n) + '.';
+}
+if (lv.kind === 'detect') {
+var seen = st.seen || [];
+if (step === 1) return 'Press Clock. Each new pattern can rule out a card.';
+if (step === 2) return lv.cards.map(function (c) { return cardName(c, lv) + ': ' + cardLine(c, lv); }).join(' ');
+var fits = detectFits(lv, seen);
+if (fits.length === 1) return 'Only ' + cardName(fits[0], lv) + ' still fits. Choose it.';
+return 'Press Clock ' + (lv.par - seen.length > 0 ? (lv.par - seen.length === 1 ? 'once more.' : (lv.par - seen.length) + ' more times.') : 'again.');
+}
+var x = st.x === undefined ? lv.s : st.x;
+if (step === 1) return 'Compare the register with the target. Which bits are already there, one place over?';
+if (step === 2) return 'Right: every light moves right and your bit enters at the left. Left: the other way.' +
+(lv.acts.indexOf('load') >= 0 ? ' Load: the register takes the load word.' : '');
+var b = uniBest(lv.n, x, lv.t, lv.acts, lv.d);
+return b ? 'Try ' + ACT_NAME[b] + ': the register becomes ' + bits(uniStep(b, x, lv.n, lv.d), lv.n) + '.' : 'You are there.';
+}
+function initialStart(lv) {
+if (lv.kind === 'lock') return lv.s === 0 ? 15 : 0;
+if (lv.kind === 'choose' || lv.kind === 'never' || lv.kind === 'detect' || lv.kind === 'uni') return lv.s;
+if (lv.kind === 'load') return (1 << lv.n) - 1;
+return 0;
+}
+return {
+RESET: RESET, LEVELS: LEVELS, MODES: MODES, JLOOP: JLOOP, CHOOSE_TAPS: CHOOSE_TAPS, ACTS: ACTS, ACT_NAME: ACT_NAME,
+bits: bits, bit: bit, shift: shift, run: run, orbit: orbit, tapName: tapName, onLoop: onLoop, startFor: startFor,
+countStep: countStep, roundLength: roundLength, loadStep: loadStep, loadRound: loadRound, step: step, seq: seq,
+misfit: misfit, detectPar: detectPar, uniStep: uniStep, uniDist: uniDist, uniBest: uniBest,
+family: family, levelsOf: levelsOf, pick: pick, nextSeed: nextSeed, xorshift32: xorshift32,
+goal: goal, sub: sub, optName: optName, ruleLine: ruleLine, cardName: cardName, cardLine: cardLine,
+lockResult: lockResult, chooseResult: chooseResult, neverResult: neverResult, modResult: modResult, loadResult: loadResult,
+detectFits: detectFits, ruledOut: ruledOut, detectResult: detectResult, uniResult: uniResult,
+REFUSE: REFUSE, offLoop: offLoop, finished: finished, hint: hint, initialStart: initialStart, presses: presses, clocks: clocks
+};
+}());
+if (typeof module === 'object' && module.exports) { module.exports = ClockworkLightsLogic; }
+var ClockworkLights = (function () {
+'use strict';
+var G = ClockworkLightsLogic;
+var SVGNS = 'http://www.w3.org/2000/svg';
+var PREFIX = 'SK', VERSION = 2, NLEV = G.LEVELS.length;
+var CH8 = 'read/chapter-08/#';
+var WHY = {
+shift: { label: 'sec:shift', line: 'At each clock edge every bit moves one place.', link: 'Section 8.2: shift registers' },
+ring: { label: 'def:ring', line: 'Feed the right bit back to the left: a ring counter.', link: 'Section 8.5: the ring counter' },
+johnson: { label: 'def:johnson', line: 'Feed it back inverted: a Johnson counter, 2n states.', link: 'Section 8.5: the Johnson counter' },
+seq: { label: 'wex:johnson5', line: 'A Johnson counter that runs ten steps.', link: 'Section 8.5: a ten-step sequencer' },
+lfsr: { label: 'sec:lfsr', line: 'Feed back an XOR of two or more bits.', link: 'Section 8.5.1: linear-feedback shift registers' },
+mod: { label: 'def:modn', line: 'Clear on the edge after the terminal count.', link: 'Section 8.4: modulo-M counters' },
+modl: { label: 'lst:modn', line: 'The same counter in SystemVerilog.', link: 'Section 8.4: a counter with synchronous clear' },
+count: { label: 'sec:counters', line: 'Up and down counters add or subtract one.', link: 'Section 8.3: binary counters' },
+uni: { label: 'sec:ushreg', line: 'Hold, shift right, shift left or load: one multiplexer per stage.', link: 'Section 8.2.1: the universal shift register' }
+};
+var TIER = { ring: ['sec:ring-johnson', 'Read section 8.5 first?'], lfsr: ['sec:lfsr', 'Read section 8.5.1 first?'],
+mod: ['sec:modulus', 'Read section 8.4 first?'], count: ['sec:counters', 'Read section 8.3 first?'],
+uni: ['sec:ushreg', 'Read section 8.2.1 first?'] };
+var HOWTO = {
+shift: ['Tap the lights to set the start.', 'Press Clock: every light moves one place right.', 'Match the picture.'],
+count: ['Tap lights: the detector watches them.', 'Press Clock, or Run one round.', 'Back at the start after the right number of presses?'],
+detect: ['Press Clock to see the next pattern.', 'Cards that would show something else drop out.', 'Tap the one card left.'],
+uni: ['Choose what the register does.', 'Press Clock.', 'Reach the target in as few clocks as you can.']
+};
+var S, R, shell, W, say, root;
+function el(t, p, c) { return shell.el(t, p, c); }
+function svg(tag, attrs, kids) {
+var n = document.createElementNS(SVGNS, tag);
+Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+(kids || []).forEach(function (c) { n.appendChild(c); });
+return n;
+}
+function href(label) { return root.getAttribute('data-root') + CH8 + label; }
+function lv() { return S.p.lv; }
+function goalSay() { var g = G.goal(lv()); return g + (/[?.]$/.test(g) ? ' ' : '. '); }
+function isAfter() { return lv().tier === 'after'; }
+function width() { var L = lv(); return L.n || 4; }
+function show(node, on) { if (on) node.removeAttribute('hidden'); else node.setAttribute('hidden', ''); }
+function puzzleFor(i, seed) {
+return { family: i, seed: seed, lv: G.pick(i, seed, shell.prng), code: shell.encode(PREFIX, VERSION, i, seed) };
+}
+function load(p) {
+var L = p.lv;
+S.p = p; S.solved = false; S.hintStep = 0; S.presses = 0; S.act = null; S.runs = 0;
+S.mode = L.mode; S.famOf[L.mode] = p.family;
+S.x = G.initialStart(L); S.start = S.x;
+S.fb = L.kind === 'lock' || L.kind === 'never' ? L.fb : null;
+S.sel = 0; S.m = (L.kind === 'never' || L.kind === 'detect') ? L.s : 0;
+S.count = L.kind === 'load' ? S.x : 0;
+S.seen = [];
+S.trail = [L.kind === 'mod' ? 0 : L.kind === 'load' ? S.x : (L.kind === 'never' || L.kind === 'detect') ? L.s : S.x];
+render(true);
+}
+function skeleton() {
+R = {};
+R.modePick = shell.picker(W.mode, 'modes', G.MODES.map(function (m) {
+return { text: m.name, sub: m.sub, tag: m.tag, on: function () { setMode(m.id); } };
+}));
+R.level = el('p', { class: 'level' });
+R.code = el('p', { class: 'code' });
+R.goal = el('h2', { class: 'goal', id: 'sk-goal' });
+R.tier = el('p', { class: 'sub sk-tier' });
+R.sub = el('div', { class: 'sk-sub' });
+R.now = el('p', { class: 'sk-now' });
+R.wire = svg('svg', { class: 'sk-wire', viewBox: '0 0 100 24', preserveAspectRatio: 'none', 'aria-hidden': 'true', focusable: 'false' });
+R.badge = el('span', { class: 'sk-badge', 'aria-hidden': 'true' });
+R.inL = el('span', { class: 'sk-in sk-in-l', 'aria-hidden': 'true' });
+R.inR = el('span', { class: 'sk-in sk-in-r', 'aria-hidden': 'true' });
+R.cells = el('div', { class: 'sk-cells', role: 'group', 'aria-labelledby': 'sk-cells-l' });
+R.cellsL = el('p', { class: 'sk-label', id: 'sk-cells-l' });
+R.reg = el('div', { class: 'sk-reg' }, [R.cellsL, el('div', { class: 'sk-chain' }, [R.inL,
+el('div', { class: 'sk-core' }, [el('div', { class: 'sk-wirebox' }, [R.wire, R.badge]), R.cells]), R.inR])]);
+R.picture = el('div', { class: 'sk-pic', role: 'img' });
+R.picLabel = el('span', { class: 'sk-label' });
+R.picWrap = el('div', { class: 'sk-picwrap' }, [R.picLabel, R.picture]);
+R.readK = el('span', { class: 'k' });
+R.readN = el('span', { class: 'n' });
+R.readX = el('span', { class: 'x' });
+R.readout = el('div', { class: 'readout sk-read' }, [R.readK, R.readN, R.readX]);
+R.info = el('div', { class: 'sk-info' }, [R.picWrap, R.readout]);
+R.wiring = el('div', { class: 'sk-wiring', role: 'group', 'aria-label': 'Wiring' });
+R.acts = el('div', { class: 'sk-acts', role: 'group', 'aria-label': 'What the register does' });
+R.clock = el('button', { type: 'button', class: 'btn primary sk-clock', on: { click: onClock } },
+[el('span', { class: 'sk-tick', 'aria-hidden': 'true' }), el('span', { text: 'Clock' })]);
+R.runBtn = el('button', { type: 'button', class: 'btn sk-run', text: 'Run one round', on: { click: onRun } });
+R.never = el('button', { type: 'button', class: 'btn sk-never', text: 'It never shows this', on: { click: onNever } });
+[R.runBtn, R.never, R.clock].forEach(function (b) { R.info.appendChild(b); });
+R.ctrls = el('div', { class: 'sk-ctrls' }, [R.wiring, R.acts]);
+R.status = el('p', { class: 'status' });
+R.board = el('section', { class: 'board px', 'aria-labelledby': 'sk-goal' }, [
+el('div', { class: 'level-row' }, [R.level, R.code]), R.goal, R.sub, R.now, R.reg, R.info, R.ctrls, R.status]);
+R.levelBox = el('div', { class: 'sk-levels' });
+R.cardsH = el('h2', { id: 'sk-cards-h', text: 'Which machine?' });
+R.cards = el('ul', { class: 'cards sk-cards', 'aria-labelledby': 'sk-cards-h' });
+R.cardsSec = el('section', { class: 'sk-cardsec' }, [R.cardsH, R.cards]);
+R.trailH = el('h2', { id: 'sk-trail-h' });
+R.trail = el('ol', { class: 'sk-trail', 'aria-labelledby': 'sk-trail-h' });
+R.ring = el('div', { class: 'sk-ringbox' });
+R.trailSec = el('section', { class: 'sk-trailbox' }, [R.trailH, R.trail, R.ring]);
+R.hint = el('div', { class: 'hint', hidden: true });
+R.hintBtn = el('button', { type: 'button', class: 'btn', text: W.hint, on: { click: onHint } });
+R.againBtn = el('button', { type: 'button', class: 'btn', text: W.startAgain, on: { click: onAgain } });
+R.newBtn = el('button', { type: 'button', class: 'btn', text: W.newPuzzle, on: { click: onNew } });
+R.nextBtn = el('button', { type: 'button', class: 'btn', text: W.nextPuzzle, on: { click: onNext } });
+R.tools = el('div', { class: 'tools sk-tools' }, [R.hintBtn, R.againBtn, R.newBtn, R.nextBtn]);
+R.howto = el('section', { class: 'howto sk-howto' });
+R.why = el('section', { class: 'why', 'aria-labelledby': 'sk-why-h' });
+R.tier.className = 'sk-tier';
+R.side = el('div', { class: 'side' }, [R.levelBox, R.tier, R.cardsSec, R.trailSec, R.hint, R.tools, R.howto, R.why]);
+shell.clear(root);
+root.appendChild(R.modePick.node);
+root.appendChild(el('div', { class: 'layout sk' }, [R.board, R.side]));
+say = shell.live(R.status);
+R.cellSync = shell.roving(R.cells, 'button.sk-ff');
+R.cardSync = shell.roving(R.cards, 'button.card');
+}
+function setMode(id) {
+var ids = G.MODES.map(function (m) { return m.id; });
+R.modePick.set(ids.indexOf(id));
+var list = G.levelsOf(id);
+var i = S.famOf[id] !== undefined ? S.famOf[id] : list[0];
+load(puzzleFor(i, S.seeds[i] || 0));
+say(goalSay() + G.sub(lv())[0]);
+}
+function buildLevels() {
+var list = G.levelsOf(S.mode), cur = list.indexOf(S.p.family);
+shell.clear(R.levelBox);
+var pick = shell.picker(W.level, 'levels', list.map(function (fi, k) {
+return { text: String(k + 1), label: shell.levelText(k + 1, list.length) + ': ' + G.LEVELS[fi].name,
+on: function () { load(puzzleFor(fi, S.seeds[fi] || 0)); say(G.goal(lv()) + '.'); } };
+}));
+var prev = el('button', { type: 'button', class: 'btn', 'aria-label': 'Previous level', text: '‹', on: { click: function () { stepTo(-1); } } });
+var next = el('button', { type: 'button', class: 'btn', 'aria-label': 'Next level', text: '›', on: { click: function () { stepTo(1); } } });
+var stp = el('div', { class: 'stepper' });
+pick.node.replaceChild(stp, pick.list);
+[prev, pick.list, next].forEach(function (x) { stp.appendChild(x); });
+pick.set(cur);
+shell.enable(prev, cur > 0); shell.enable(next, cur < list.length - 1);
+R.levelBox.appendChild(pick.node);
+}
+function stepTo(d) {
+var list = G.levelsOf(S.mode), k = list.indexOf(S.p.family) + d;
+if (k < 0 || k >= list.length) return;
+load(puzzleFor(list[k], S.seeds[list[k]] || 0)); say(G.goal(lv()) + '.');
+}
+function cellsInto(node, x, n, cls) {
+shell.clear(node);
+for (var i = n - 1; i >= 0; i--) node.appendChild(el('span', { class: cls + (G.bit(i, x) ? ' on' : ''), text: String(G.bit(i, x)) }));
+}
+function render(rebuild) {
+var L = lv(), kind = L.kind, after = isAfter(), n = width();
+var list = G.levelsOf(S.mode), k = list.indexOf(S.p.family);
+if (rebuild) { R.modePick.set(G.MODES.map(function (m) { return m.id; }).indexOf(S.mode)); buildLevels(); }
+R.level.textContent = shell.levelText(k + 1, list.length) + ' · ' + G.LEVELS[S.p.family].name;
+R.code.textContent = shell.codeText(S.p.code);
+R.goal.textContent = G.goal(L);
+shell.clear(R.tier);
+if (after) {
+var t = TIER[L.why];
+R.tier.appendChild(el('a', { href: href(t[0]), text: t[1] }));
+R.tier.appendChild(document.createTextNode(' These puzzles use the book’s words.'));
+}
+show(R.tier, after);
+if (rebuild) {
+shell.clear(R.sub);
+G.sub(L).forEach(function (s) { R.sub.appendChild(el('p', { class: 'sub', text: s })); });
+}
+renderCells(rebuild, n);
+renderWire(n);
+var hasPic = kind === 'lock' || kind === 'choose' || kind === 'uni';
+show(R.picWrap, hasPic || kind === 'load');
+if (hasPic) {
+R.picLabel.textContent = kind === 'uni' ? 'Target' : 'Picture';
+cellsInto(R.picture, L.t, n, 'sk-cell');
+R.picture.setAttribute('role', 'img');
+R.picture.setAttribute('aria-label', R.picLabel.textContent + ': ' + G.bits(L.t, n));
+} else if (kind === 'load') {
+R.picLabel.textContent = 'Load value';
+R.picture.removeAttribute('role');
+R.picture.setAttribute('aria-label', 'Load value');
+if (rebuild || !R.picture.querySelector('button')) {
+shell.clear(R.picture);
+for (var j = 0; j < n; j++) {
+(function (i) { R.picture.appendChild(el('button', { type: 'button', class: 'sk-cell sk-ld', on: { click: function () { onLoadBit(i); } } })); }(n - 1 - j));
+}
+}
+Array.prototype.forEach.call(R.picture.children, function (b, j) {
+var i = n - 1 - j, on = G.bit(i, S.x) === 1;
+b.textContent = on ? '1' : '0';
+b.className = 'sk-cell sk-ld' + (on ? ' on' : '');
+b.setAttribute('aria-pressed', on ? 'true' : 'false');
+b.setAttribute('aria-label', 'Load value bit Q' + i + ', worth ' + (1 << i));
+shell.enable(b, !S.solved && !S.presses);
+});
+}
+renderReadout(n);
+renderControls(rebuild);
+R.status.className = 'status' + (S.solved ? ' done' : S.missed ? ' miss' : '');
+renderNow();
+renderSide(rebuild);
+}
+function lightName(j, n) { var i = n - 1 - j; return isAfter() || lv().kind === 'uni' ? 'Q' + i : 'Light ' + (j + 1) + ' of ' + n; }
+function renderCells(rebuild, n) {
+var L = lv(), kind = L.kind;
+if (rebuild || R.cells.children.length !== n) {
+shell.clear(R.cells);
+R.cells.style.setProperty('--n', n);
+for (var j = 0; j < n; j++) {
+(function (j) {
+R.cells.appendChild(el('div', { class: 'sk-col' }, [
+el('button', { type: 'button', class: 'sk-ff', on: { click: function () { onLight(j); } } },
+[el('span', { class: 'sk-d' }), el('span', { class: 'sk-mk', 'aria-hidden': 'true' })]),
+el('span', { class: 'sk-q', 'aria-hidden': 'true' })]));
+}(j));
+}
+R.cellSync();
+}
+var shown = kind === 'never' || kind === 'detect' ? (kind === 'detect' ? S.m : S.x) : kind === 'mod' || kind === 'load' ? (kind === 'load' ? S.count : S.x) : S.x;
+show(R.cellsL, kind !== 'load');
+R.cellsL.textContent = kind === 'never' ? 'Your pattern' : kind === 'mod' ? 'The count: tap a light to watch it'
+: kind === 'load' ? 'The count' : kind === 'detect' ? 'The hidden machine' : kind === 'uni' ? 'The register'
+: kind === 'choose' ? 'Lights (start fixed)' : S.presses ? 'Lights' : 'Lights: set the start';
+var cols = R.cells.children;
+for (var j = 0; j < n; j++) {
+var i = n - 1 - j, on = G.bit(i, shown) === 1, b = cols[j].firstChild, watched = kind === 'mod' && G.bit(i, S.sel);
+b.querySelector('.sk-d').textContent = on ? '1' : '0';
+b.className = 'sk-ff' + (on ? ' on' : '') + (watched ? ' watched' : '');
+b.querySelector('.sk-mk').textContent = watched ? '✓' : '';
+var w = kind === 'mod' || kind === 'load' ? String(1 << i) : (isAfter() || kind === 'uni') ? 'Q' + i : '';
+cols[j].lastChild.textContent = w;
+if (kind === 'mod') {
+b.setAttribute('aria-pressed', watched ? 'true' : 'false');
+b.setAttribute('aria-label', 'Q' + i + ', worth ' + (1 << i) + ', now ' + (on ? 'on' : 'off') + ', watched by the detector');
+} else {
+b.setAttribute('aria-pressed', on ? 'true' : 'false');
+b.setAttribute('aria-label', lightName(j, n));
+}
+var locked = kind === 'choose' || kind === 'detect' || kind === 'uni' || kind === 'load' || (kind === 'lock' && S.presses > 0) ||
+(kind === 'mod' && (S.x !== 0 || S.presses)) || S.solved;
+shell.enable(b, !locked);
+}
+}
+function line(x1, y1, x2, y2, cls) {
+return svg('line', { x1: x1, y1: y1, x2: x2, y2: y2, class: cls || 'w', 'vector-effect': 'non-scaling-stroke' });
+}
+function renderWire(n) {
+var L = lv(), kind = L.kind, fb = S.fb || (kind === 'detect' ? (S.solved && /^(ring|johnson|xor)/.test(L.secret) ? L.secret : null) : L.fb), W0 = R.cells.offsetWidth, cols = R.cells.children;
+var cx = function (j) { return W0 && cols[j] ? (cols[j].offsetLeft + cols[j].offsetWidth / 2) * 100 / W0 : (j + 0.5) * 100 / n; };
+while (R.wire.firstChild) R.wire.removeChild(R.wire.firstChild);
+R.badge.className = 'sk-badge';
+R.inL.textContent = ''; R.inR.textContent = ''; R.cells.classList.remove('loop');
+var loopKinds = kind === 'lock' || kind === 'choose' || kind === 'never' || kind === 'detect';
+if (loopKinds) {
+var dashed = !fb ? ' dash' : '';
+R.wire.appendChild(line(cx(n - 1), 24, cx(n - 1), 4, 'w' + dashed));
+R.wire.appendChild(line(cx(n - 1), 4, cx(0), 4, 'w' + dashed));
+R.wire.appendChild(line(cx(0), 4, cx(0), 22, 'w' + dashed));
+if (fb && fb.indexOf('xor') === 0) {
+fb.slice(3).split('').forEach(function (d) { var j = n - 1 - +d; R.wire.appendChild(line(cx(j), 24, cx(j), 4, 'w tap')); });
+}
+if (kind === 'detect' && S.solved && !fb) { R.badge.textContent = L.secret === 'up' ? '+1' : '−1'; R.badge.className = 'sk-badge b-count'; R.cells.classList.add('loop'); return; }
+R.badge.textContent = !fb ? '?' : fb === 'ring' ? 'as it is' : fb === 'johnson' ? 'NOT' : 'XOR';
+R.badge.className = 'sk-badge ' + (!fb ? 'b-q' : fb === 'ring' ? 'b-ring' : fb === 'johnson' ? 'b-not' : 'b-xor');
+R.cells.classList.add('loop');
+} else if (kind === 'mod' || kind === 'load') {
+R.wire.appendChild(line(0, 12, 100, 12, 'w thin'));
+R.badge.textContent = kind === 'mod' ? '+1 · clear when every ✓ is on' : '+1 · at ' + G.bits((1 << n) - 1, n) + ' load';
+R.badge.className = 'sk-badge b-count';
+} else if (kind === 'uni') {
+var a = S.act;
+R.badge.textContent = !a ? 'choose a mode' : a === 'hold' ? 'hold' : a === 'load' ? 'load ' + G.bits(L.d, n) : a.charAt(0) === 'r' ? 'right →' : '← left';
+R.badge.className = 'sk-badge b-uni';
+if (a && a.charAt(0) === 'r') R.inL.textContent = a.charAt(1) + ' →';
+if (a && a.charAt(0) === 'l') R.inR.textContent = '← ' + a.charAt(1);
+R.wire.appendChild(line(0, 12, 100, 12, 'w thin'));
+}
+}
+function renderReadout(n) {
+var L = lv(), kind = L.kind;
+R.readX.textContent = '';
+if (kind === 'lock' || kind === 'choose') { R.readK.textContent = 'Press'; R.readN.textContent = S.presses + ' of ' + L.k; }
+else if (kind === 'never') { R.readK.textContent = 'Machine shows'; R.readN.textContent = G.bits(S.m); R.readX.textContent = 'after ' + G.presses(S.presses); }
+else if (kind === 'mod') { R.readK.textContent = 'Count'; R.readN.textContent = String(S.x); R.readX.textContent = 'presses this round ' + S.presses; }
+else if (kind === 'load') { R.readK.textContent = 'Count'; R.readN.textContent = String(S.count); R.readX.textContent = 'load ' + S.x + ' · presses ' + S.presses; }
+else if (kind === 'detect') { R.readK.textContent = 'Clocks'; R.readN.textContent = String(S.seen.length); R.readX.textContent = 'start ' + G.bits(L.s); }
+else { R.readK.textContent = 'Clocks'; R.readN.textContent = String(S.presses); R.readX.textContent = 'fewest possible ' + L.par +
+(S.act ? ' · after Clock: ' + G.bits(G.uniStep(S.act, S.x, n, L.d), n) : ''); }
+}
+function renderControls(rebuild) {
+var L = lv(), kind = L.kind;
+show(R.wiring, kind === 'choose');
+if (kind === 'choose' && rebuild) {
+shell.clear(R.wiring);
+L.options.forEach(function (o) {
+R.wiring.appendChild(el('button', { type: 'button', class: 'btn sk-wire-b', 'data-fb': o, text: G.optName(o, L), on: { click: function () { onWire(o); } } }));
+});
+}
+Array.prototype.forEach.call(R.wiring.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-fb') === S.fb ? 'true' : 'false'); });
+show(R.acts, kind === 'uni');
+if (kind === 'uni' && rebuild) {
+shell.clear(R.acts);
+G.ACTS.forEach(function (a) {
+if (L.acts.indexOf(a) < 0) return;
+R.acts.appendChild(el('button', { type: 'button', class: 'btn sk-act', 'data-a': a, text: G.ACT_NAME[a], on: { click: function () { onAct(a); } } }));
+});
+}
+Array.prototype.forEach.call(R.acts.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-a') === S.act ? 'true' : 'false'); });
+show(R.never, kind === 'never');
+show(R.ctrls, (kind === 'choose' || kind === 'uni') && !S.solved);
+show(R.runBtn, kind === 'mod' || kind === 'load');
+var full = (kind === 'lock' || kind === 'choose') && S.presses >= L.k;
+shell.enable(R.clock, !(full || S.solved));
+shell.enable(R.never, !S.solved);
+shell.enable(R.runBtn, !S.solved);
+}
+function renderNow() {
+var L = lv(), kind = L.kind, tgt = null, txt;
+if (S.solved) { txt = 'Solved. Press ' + W.nextPuzzle + ', or ' + W.newPuzzle + ' for another of this level.'; tgt = R.nextBtn; }
+else if (kind === 'lock') { if (!S.presses) { txt = 'Tap the lights to set a start, then press Clock.'; tgt = R.cells; } else { txt = 'Press Clock until press ' + L.k + '.'; tgt = R.clock; } }
+else if (kind === 'choose') { if (!S.fb) { txt = 'Choose a wiring.'; tgt = R.wiring; } else { txt = 'Press Clock ' + (L.k - S.presses) + ' more.'; tgt = R.clock; } }
+else if (kind === 'never') { if (S.presses < 3) { txt = 'Press Clock to watch the machine.'; tgt = R.clock; } else { txt = 'Set the lights to a pattern it never showed. Then press It never shows this.'; tgt = R.never; } }
+else if (kind === 'mod') { if (!S.sel) { txt = 'Tap the lights the detector should watch.'; tgt = R.cells; } else { txt = 'Press Run one round, or Clock.'; tgt = R.runBtn; } }
+else if (kind === 'load') { txt = 'Tap the load value lights. Then press Run one round.'; tgt = S.presses ? R.runBtn : R.picWrap; }
+else if (kind === 'detect') { var f = G.detectFits(L, S.seen).length; if (f > 1) { txt = 'Press Clock. ' + f + ' cards still fit.'; tgt = R.clock; } else { txt = 'One card fits. Tap it.'; tgt = R.cards; } }
+else { if (!S.act) { txt = 'Choose a mode for the next clock.'; tgt = R.acts; } else { txt = 'Press Clock.'; tgt = R.clock; } }
+R.now.textContent = 'What to do now: ' + txt;
+var coach = { shift: [R.cells, R.clock, R.picWrap], count: [R.cells, R.runBtn, R.readout], detect: [R.clock, R.cards, R.cards],
+uni: [R.acts, R.clock, R.picWrap] };
+[R.cells, R.clock, R.picWrap, R.runBtn, R.readout, R.cardsSec, R.cards, R.acts].forEach(function (x) { x.removeAttribute('data-coach'); });
+if (G.levelsOf(S.mode).indexOf(S.p.family) === 0 && !S.solved) {
+coach[S.mode].forEach(function (x, i) { if (!x.getAttribute('data-coach')) x.setAttribute('data-coach', String(i + 1)); else x.setAttribute('data-coach', x.getAttribute('data-coach') + ' ' + (i + 1)); });
+}
+[R.cells, R.clock, R.wiring, R.never, R.runBtn, R.picWrap, R.cards, R.acts, R.nextBtn].forEach(function (x) { x.classList.remove('next'); });
+if (tgt) tgt.classList.add('next');
+}
+function renderSide(rebuild) {
+var L = lv(), kind = L.kind;
+show(R.cardsSec, kind === 'detect');
+if (kind === 'detect') renderCards(rebuild);
+renderTrail();
+renderHint();
+shell.enable(R.hintBtn, !S.solved && S.hintStep < 3);
+shell.enable(R.nextBtn, S.solved);
+R.nextBtn.className = S.solved ? 'btn primary' : 'btn';
+if (rebuild) { renderHowto(); renderWhy(); }
+show(R.howto, G.levelsOf(S.mode).indexOf(S.p.family) === 0 && !S.solved);
+}
+function renderCards(rebuild) {
+var L = lv();
+if (rebuild) {
+shell.clear(R.cards);
+L.cards.forEach(function (c) {
+R.cards.appendChild(el('li', {}, [el('button', { type: 'button', class: 'card', 'data-c': c, title: G.cardLine(c, L), on: { click: function () { onCard(c); } } },
+[el('span', { class: 't', text: G.cardName(c, L) }), el('span', { class: 'st', 'aria-hidden': 'true' })])]));
+});
+R.cardSync();
+}
+Array.prototype.forEach.call(R.cards.querySelectorAll('button.card'), function (b) {
+var c = b.getAttribute('data-c'), why = G.ruledOut(L, c, S.seen), right = S.solved && c === L.secret;
+b.className = 'card' + (why ? ' out' : ' fits') + (right ? ' right' : '');
+var j = G.misfit(c, L.s, S.seen);
+b.querySelector('.st').textContent = right ? '✓ This one' : j ? '✗ would show ' + G.bits(G.seq(c, L.s, j)[j - 1]) : '✓ fits so far';
+b.setAttribute('aria-label', G.cardName(c, L) + ': ' + G.cardLine(c, L) + ' ' + (why || 'Fits so far.'));
+shell.enable(b, !S.solved);
+});
+}
+function renderTrail() {
+var L = lv(), kind = L.kind, n = width();
+R.trailH.textContent = kind === 'never' || kind === 'detect' ? 'What the machine showed' : kind === 'mod' || kind === 'load' ? 'Counts this round' : 'What the register showed';
+shell.clear(R.trail);
+var tr = S.trail.slice(-12), off = S.trail.length - tr.length;
+tr.forEach(function (x, k) {
+var last = k === tr.length - 1, idx = k + off;
+R.trail.appendChild(el('li', { class: last ? 'now' : null, 'aria-current': last ? 'true' : null }, [
+el('span', { class: 'sk-k', text: idx === 0 ? 'start' : String(idx) }),
+el('span', { class: 'sk-b', text: (kind === 'mod' || kind === 'load') ? G.bits(x, n) + ' = ' + x : G.bits(x, n) })]));
+});
+shell.clear(R.ring);
+show(R.trail, !(S.solved && (kind === 'detect' || kind === 'never')));
+if (S.solved && (kind === 'detect' || kind === 'never')) drawRing(kind === 'detect' ? orbitOf(L.secret, L.s) : G.orbit(L.fb, L.s));
+}
+function orbitOf(m, s) { var out = [], x = s; while (out.indexOf(x) < 0) { out.push(x); x = G.step(m, x); } return out; }
+function drawRing(o) {
+var N = o.length, r = 38, g = svg('svg', { class: 'sk-cyc', viewBox: '0 0 120 100', role: 'img',
+'aria-label': 'Its cycle: ' + o.map(function (x) { return G.bits(x); }).join(', ') + ', then again.' });
+for (var k = 0; k < N; k++) {
+var a = 2 * Math.PI * k / N - Math.PI / 2, x = 60 + r * Math.cos(a), y = 50 + r * Math.sin(a);
+g.appendChild(svg('circle', { cx: x, cy: y, r: N > 10 ? 2.2 : 3, class: k === 0 ? 'c0' : 'c' }));
+var tx = svg('text', { x: 60 + (r + 9) * Math.cos(a), y: 51.5 + (r + 7) * Math.sin(a), 'text-anchor': 'middle', class: 'ct' });
+tx.textContent = G.bits(o[k]);
+if (N <= 10 || k % 2 === 0) g.appendChild(tx);
+}
+g.appendChild(svg('circle', { cx: 60, cy: 50, r: r, class: 'cl' }));
+var cap = svg('text', { x: 60, y: 53, 'text-anchor': 'middle', class: 'cc' });
+cap.textContent = N + (N === 1 ? ' pattern' : ' patterns');
+g.appendChild(cap);
+R.ring.appendChild(el('p', { class: 'sk-label sk-ringl', text: 'Its cycle: ' + N + ' of 16 patterns, then it repeats.' }));
+R.ring.appendChild(g);
+}
+function renderHint() {
+shell.clear(R.hint);
+show(R.hint, !!S.hintStep && !S.solved);
+if (!S.hintStep || S.solved) return;
+R.hint.appendChild(el('p', { class: 'step', text: 'Hint ' + S.hintStep + ' of 3' }));
+R.hint.appendChild(el('p', { text: hintText() }));
+}
+function hintText() { return G.hint(lv(), S.hintStep, { start: S.start, x: S.x, seen: S.seen }); }
+function renderHowto() {
+shell.clear(R.howto);
+R.howto.appendChild(el('h2', { text: 'How to play' }));
+var ol = el('ol', { class: 'howto-l' });
+HOWTO[S.mode].forEach(function (t) { ol.appendChild(el('li', { text: t })); });
+R.howto.appendChild(ol);
+}
+function whyKeys() {
+var w = lv().why;
+if (w === 'ring') return ['shift', 'ring', 'johnson', 'seq'];
+if (w === 'lfsr') return ['shift', 'ring', 'lfsr'];
+if (w === 'count') return ['count', 'shift', 'ring'];
+if (w === 'uni') return ['uni', 'shift'];
+return ['mod', 'modl', 'count'];
+}
+function renderWhy() {
+var slot = shell.whySlot();
+if (slot) slot.appendChild(R.why);
+shell.clear(R.why);
+R.why.appendChild(el('h2', { id: 'sk-why-h', text: W.why }));
+whyKeys().forEach(function (k) {
+R.why.appendChild(el('p', {}, [WHY[k].line + ' ', el('a', { href: href(WHY[k].label), text: WHY[k].link })]));
+});
+}
+function report(res) {
+S.solved = res.ok; S.missed = !res.ok;
+if (res.ok) S.hintStep = 0;
+render(false);
+say(res.lines.join(' '), 'status' + (res.ok ? ' done' : ' miss'));
+}
+function note(text) { S.missed = false; render(false); say(text, 'status'); }
+function onLight(j) {
+var L = lv(), n = width(), i = n - 1 - j;
+if (S.solved) return;
+if (L.kind === 'choose') { say(G.REFUSE.fixed, 'status'); return; }
+if (L.kind === 'detect') { say(G.REFUSE.readOnly, 'status'); return; }
+if (L.kind === 'uni') { say(G.REFUSE.uniLights, 'status'); return; }
+if (L.kind === 'load') { say('Set the load value with the Load value lights.', 'status'); return; }
+if (L.kind === 'mod') {
+if (S.x !== 0 || S.presses) { say(G.REFUSE.detector, 'status'); return; }
+S.sel ^= 1 << i;
+var w = []; for (var k = n - 1; k >= 0; k--) if (G.bit(k, S.sel)) w.push(isAfter() ? 'Q' + k : 'light ' + (n - k));
+note('The detector watches ' + (w.length ? w.join(', ') : 'no lights') + '.');
+return;
+}
+if (L.kind === 'lock' && S.presses) { say(G.REFUSE.locked, 'status'); return; }
+S.x ^= 1 << i;
+if (L.kind === 'lock') { S.start = S.x; S.trail = [S.x]; }
+note((L.kind === 'never' ? 'Your pattern: ' : 'Start: ') + G.bits(S.x) + '.');
+}
+function onLoadBit(i) {
+var L = lv(), n = width();
+if (S.solved) return;
+if (S.presses) { say(G.REFUSE.loadLocked, 'status'); return; }
+S.x ^= 1 << i; S.count = S.x; S.trail = [S.x];
+note('Load value: ' + G.bits(S.x, n) + ', which is ' + S.x + '.');
+}
+function onWire(fb) {
+if (S.solved) return;
+if (S.presses) { say(G.REFUSE.wiringLocked, 'status'); return; }
+S.fb = fb; note('Wiring: ' + G.optName(fb, lv()) + '.');
+}
+function onAct(a) {
+if (S.solved) return;
+S.act = a; var L = lv();
+note(G.ACT_NAME[a] + '. After Clock: ' + G.bits(G.uniStep(a, S.x, L.n, L.d), L.n) + '.');
+}
+function onClock() {
+var L = lv(), n = width();
+if (S.solved) return;
+if (L.kind === 'lock' || L.kind === 'choose') {
+if (S.presses >= L.k) { say(G.finished(L.k), 'status'); return; }
+if (L.kind === 'choose' && !S.fb) { say(G.REFUSE.noWiring, 'status'); return; }
+if (S.presses === 0 && !G.onLoop(S.fb, S.x)) { say(G.offLoop(S.x), 'status'); return; }
+S.x = G.shift(S.fb, S.x); S.presses++; S.trail.push(S.x);
+if (S.presses === L.k) { report(L.kind === 'lock' ? G.lockResult(L, S.x) : G.chooseResult(L, S.fb, S.x)); return; }
+note('Press ' + S.presses + ' of ' + L.k + ': ' + G.bits(S.x) + '.'); return;
+}
+if (L.kind === 'never') {
+S.m = G.shift(L.fb, S.m); S.presses++; S.trail.push(S.m);
+note('Press ' + S.presses + ': it shows ' + G.bits(S.m) + '.'); return;
+}
+if (L.kind === 'detect') {
+if (S.seen.length >= 15) { say(G.REFUSE.detectMax, 'status'); return; }
+S.m = G.step(L.secret, S.m); S.seen.push(S.m); S.trail.push(S.m);
+var f = G.detectFits(L, S.seen).length;
+note('Clock ' + S.seen.length + ': it shows ' + G.bits(S.m) + '. ' + (f === 1 ? 'One card still fits.' : f + ' cards still fit.')); return;
+}
+if (L.kind === 'uni') {
+if (!S.act) { say(G.REFUSE.noAct, 'status'); return; }
+S.x = G.uniStep(S.act, S.x, n, L.d); S.presses++; S.trail.push(S.x);
+if (S.x === L.t) { report(G.uniResult(L, S.presses)); return; }
+note('Clock ' + S.presses + ' (' + G.ACT_NAME[S.act] + '): ' + G.bits(S.x, n) + '.'); return;
+}
+if (L.kind === 'load') { tickLoad(); return; }
+if (!S.sel) { say(G.REFUSE.noWatch, 'status'); return; }
+S.x = G.countStep(S.sel, S.x, n); S.presses++; S.trail.push(S.x);
+if (S.trail.length > 64) S.trail.splice(1, S.trail.length - 64);
+if (S.x === 0) { endModRound(); return; }
+note('Press ' + S.presses + ': the count is ' + S.x + ' (' + G.bits(S.x, n) + ').');
+}
+function endModRound() {
+var res = G.modResult(lv(), S.sel);
+if (!res.ok) { S.presses = 0; S.trail = [0]; }
+report(res);
+}
+function tickLoad() {
+var L = lv(), n = width();
+S.count = G.loadStep(S.x, S.count, n); S.presses++; S.trail.push(S.count);
+if (S.count === S.x) {
+var res = G.loadResult(L, S.x);
+if (!res.ok) { S.presses = 0; S.trail = [S.x]; }
+report(res); return;
+}
+note('Press ' + S.presses + ': the count is ' + S.count + ' (' + G.bits(S.count, n) + ').');
+}
+function onRun() {
+var L = lv();
+if (S.solved) return;
+if (L.kind === 'mod') {
+if (!S.sel) { say(G.REFUSE.noWatch, 'status'); return; }
+do { S.x = G.countStep(S.sel, S.x, L.n); S.presses++; S.trail.push(S.x); } while (S.x !== 0);
+if (S.trail.length > 64) S.trail.splice(1, S.trail.length - 64);
+endModRound(); return;
+}
+do { tickLoadQuiet(); } while (S.count !== S.x);
+var res = G.loadResult(L, S.x);
+if (!res.ok) { S.presses = 0; S.trail = [S.x]; }
+report(res);
+}
+function tickLoadQuiet() { S.count = G.loadStep(S.x, S.count, width()); S.presses++; S.trail.push(S.count); }
+function onNever() { if (S.solved) return; report(G.neverResult(lv(), S.x)); }
+function onCard(c) { if (S.solved) return; report(G.detectResult(lv(), c, S.seen)); }
+function onHint() {
+if (S.hintStep >= 3 || S.solved) return;
+S.hintStep++; renderHint(); shell.enable(R.hintBtn, S.hintStep < 3);
+say('Hint ' + S.hintStep + ' of 3. ' + hintText(), 'status');
+}
+function onAgain() {
+var L = lv();
+S.solved = false; S.missed = false; S.presses = 0; S.act = null;
+if (L.kind === 'lock') { S.x = S.start; S.trail = [S.x]; }
+else if (L.kind === 'choose' || L.kind === 'uni') { S.x = L.s; S.trail = [S.x]; }
+else if (L.kind === 'never') { S.m = L.s; S.trail = [L.s]; }
+else if (L.kind === 'detect') { S.m = L.s; S.seen = []; S.trail = [L.s]; }
+else if (L.kind === 'load') { S.count = S.x; S.trail = [S.x]; }
+else { S.x = 0; S.trail = [0]; }
+render(true);
+say(W.startAgain + '. ' + G.goal(L) + '.', 'status');
+}
+function onNew() {
+var i = S.p.family;
+S.seeds[i] = G.nextSeed(S.p.seed, shell.prng);
+load(puzzleFor(i, S.seeds[i]));
+say(goalSay() + G.sub(lv())[0], 'status');
+}
+function onNext() {
+if (!S.solved) return;
+var list = G.levelsOf(S.mode), k = list.indexOf(S.p.family);
+if (k + 1 < list.length) load(puzzleFor(list[k + 1], S.seeds[list[k + 1]] || 0));
+else { var i = S.p.family; S.seeds[i] = G.nextSeed(S.p.seed, shell.prng); load(puzzleFor(i, S.seeds[i])); }
+say(shell.levelText(G.levelsOf(S.mode).indexOf(S.p.family) + 1, list.length) + ': ' + G.goal(lv()) + '.', 'status');
+}
+function init(rootEl, api) {
+root = rootEl; shell = api; W = shell.WORDS;
+S = { seeds: {}, famOf: {} };
+skeleton();
+var d = shell.decode(PREFIX, shell.fragment(), VERSION, NLEV);
+if (d && d.ok) { S.seeds[d.family] = d.seed; load(puzzleFor(d.family, d.seed)); say(goalSay() + G.sub(lv())[0], 'status'); return; }
+load(puzzleFor(d && d.family >= 0 ? d.family : 0, 0));
+if (d) say('This code is from an earlier version. Here is a new puzzle of the same kind.', 'status');
+else say('Tap the lights to set the start, then press Clock.', 'status');
+}
+return { init: init };
+}());
+PlayShell.boot(ClockworkLights);</script></body></html>

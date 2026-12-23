@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix H. Glossary — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-h/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/" aria-current="page">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-h/" aria-current="page"><span class="num">H</span><span class="sn-t">Glossary</span></a><ol class="sn-secs"><li><a href="#glossary-a"><span class="sn-t">A</span></a></li><li><a href="#glossary-b"><span class="sn-t">B</span></a></li><li><a href="#glossary-c"><span class="sn-t">C</span></a></li><li><a href="#glossary-d"><span class="sn-t">D</span></a></li><li><a href="#glossary-e"><span class="sn-t">E</span></a></li><li><a href="#glossary-f"><span class="sn-t">F</span></a></li><li><a href="#glossary-g"><span class="sn-t">G</span></a></li><li><a href="#glossary-h"><span class="sn-t">H</span></a></li><li><a href="#glossary-i"><span class="sn-t">I</span></a></li><li><a href="#glossary-j"><span class="sn-t">J</span></a></li><li><a href="#glossary-l"><span class="sn-t">L</span></a></li><li><a href="#glossary-m"><span class="sn-t">M</span></a></li><li><a href="#glossary-n"><span class="sn-t">N</span></a></li><li><a href="#glossary-o"><span class="sn-t">O</span></a></li><li><a href="#glossary-p"><span class="sn-t">P</span></a></li><li><a href="#glossary-r"><span class="sn-t">R</span></a></li><li><a href="#glossary-s"><span class="sn-t">S</span></a></li><li><a href="#glossary-t"><span class="sn-t">T</span></a></li><li><a href="#glossary-u"><span class="sn-t">U</span></a></li><li><a href="#glossary-v"><span class="sn-t">V</span></a></li><li><a href="#glossary-z"><span class="sn-t">Z</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix H</p>
+<h1>Glossary</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#glossary-a">A</a></li><li><a href="#glossary-b">B</a></li><li><a href="#glossary-c">C</a></li><li><a href="#glossary-d">D</a></li><li><a href="#glossary-e">E</a></li><li><a href="#glossary-f">F</a></li><li><a href="#glossary-g">G</a></li><li><a href="#glossary-h">H</a></li><li><a href="#glossary-i">I</a></li><li><a href="#glossary-j">J</a></li><li><a href="#glossary-l">L</a></li><li><a href="#glossary-m">M</a></li><li><a href="#glossary-n">N</a></li><li><a href="#glossary-o">O</a></li><li><a href="#glossary-p">P</a></li><li><a href="#glossary-r">R</a></li><li><a href="#glossary-s">S</a></li><li><a href="#glossary-t">T</a></li><li><a href="#glossary-u">U</a></li><li><a href="#glossary-v">V</a></li><li><a href="#glossary-z">Z</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:glossary">
+<p>This glossary collects the terms that the chapters define in definition boxes. Each entry restates the definition briefly and names the box that introduces the term; the boxed definition, with its context and conditions, is the one to rely on. Terms are sorted letter by letter, ignoring spaces, hyphens and apostrophes. An entry marked <em>see</em> points to the name under which the term is listed.</p>
+<h2 id="glossary-a" class="gl-letter">A</h2><dl class="glossary"><dt>address</dt>
+<dd>
+<p>The number, from 0 to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mo>−</mo><mn>1</mn></mrow></math>,</span> that identifies a location of a memory; the word held there is the location’s contents (<a href="../chapter-10/#def:mem-org" class="xref">Definition 10.1</a>).</p>
+</dd>
+<dt>ALU</dt>
+<dd>
+<p><em>see</em> arithmetic logic unit (ALU).</p>
+</dd>
+<dt><code>always_comb</code> block</dt>
+<dd>
+<p>A procedural block, re-evaluated whenever a value it reads changes, that computes its outputs from its inputs. It describes combinational hardware only if every output is assigned on every path (<a href="../chapter-04/#def:always-comb" class="xref">Definition 4.9</a>).</p>
+</dd>
+<dt><code>always_ff</code> block</dt>
+<dd>
+<p>A block whose event list names the active clock edge, such as <code>@(posedge clk)</code> for the rising edge of <code>clk</code>, or <code>@(posedge clk or negedge rst_n)</code> with an asynchronous reset. Every variable assigned in it is the output of a flip-flop, loaded at each active edge with the value the block computes for it (<a href="../chapter-07/#def:always-ff" class="xref">Definition 7.14</a>).</p>
+</dd>
+<dt>AND</dt>
+<dd>
+<p>The operation <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow></math>,</span> also written <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi></mrow></math>,</span> which is <span class="sans-serif">1</span> only when both operands are <span class="sans-serif">1</span> (<a href="../chapter-02/#def:not-and-or" class="xref">Definition 2.2</a>).</p>
+</dd>
+<dt>arithmetic logic unit (ALU)</dt>
+<dd>
+<p>A combinational block that applies one operation, chosen by a control code, to two operands and gives the result, and possibly signals that describe it, such as whether it is zero (<a href="../chapter-06/#def:alu" class="xref">Definition 6.1</a>).</p>
+</dd>
+<dt>arithmetic right shift</dt>
+<dd>
+<p>A right shift that fills the vacated positions with copies of the MSB (<a href="../chapter-06/#def:shifts" class="xref">Definition 6.11</a>).</p>
+</dd>
+<dt>asynchronous reset</dt>
+<dd>
+<p>A reset, also called an asynchronous clear, that acts on the storage loop itself: it forces the state at once, with or without a clock, and holds it while active (<a href="../chapter-07/#def:resets" class="xref">Definition 7.6</a>).</p>
+</dd>
+</dl><h2 id="glossary-b" class="gl-letter">B</h2><dl class="glossary"><dt>base</dt>
+<dd>
+<p><em>see</em> radix.</p>
+</dd>
+<dt>BCD</dt>
+<dd>
+<p><em>see</em> binary-coded decimal (BCD).</p>
+</dd>
+<dt>binary-coded decimal (BCD)</dt>
+<dd>
+<p>A code in which each decimal digit is held separately as its 4-bit unsigned value, <span class="sans-serif">0000</span> to <span class="sans-serif">1001</span>, most significant digit first; the patterns <span class="sans-serif">1010</span> to <span class="sans-serif">1111</span> are invalid (<a href="../chapter-01/#def:bcd" class="xref">Definition 1.12</a>).</p>
+</dd>
+<dt>bistable</dt>
+<dd>
+<p>A circuit with two stable states that remains in either until it is driven into the other; the simplest is a ring of two inverters (<a href="../chapter-07/#def:bistable" class="xref">Definition 7.2</a>).</p>
+</dd>
+<dt>bit</dt>
+<dd>
+<p>A binary digit: a quantity that takes exactly one of the two values <span class="sans-serif">0</span> and <span class="sans-serif">1</span>, normally a low and a high voltage respectively (<a href="../chapter-01/#def:bit" class="xref">Definition 1.2</a>).</p>
+</dd>
+<dt>bit pattern</dt>
+<dd>
+<p>An ordered string of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> bits <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>b</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>⋯</mi><msub><mi>b</mi><mn>0</mn></msub></mrow></math> that is stored or transmitted as a unit; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> is its width (<a href="../chapter-01/#def:bit-pattern" class="xref">Definition 1.5</a>).</p>
+</dd>
+<dt>bit-select</dt>
+<dd>
+<p>The expression <code>w[i]</code>, which names one bit of a vector (<a href="../chapter-04/#def:vector" class="xref">Definition 4.3</a>).</p>
+</dd>
+<dt>blocking assignment</dt>
+<dd>
+<p>The assignment <code>=</code> used in <code>always_comb</code> blocks; it takes effect before the next statement is read (<a href="../chapter-04/#def:always-comb" class="xref">Definition 4.9</a>).</p>
+</dd>
+</dl><h2 id="glossary-c" class="gl-letter">C</h2><dl class="glossary"><dt>carry-out</dt>
+<dd>
+<p>The carry <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math> produced by the most significant column when two <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit patterns are added (<a href="../chapter-06/#def:unsigned-overflow" class="xref">Definition 6.3</a>).</p>
+</dd>
+<dt>characteristic equation</dt>
+<dd>
+<p>The characteristic table written as a Boolean expression for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mi>Q</mi><mo>+</mo></msup></math> (<a href="../chapter-07/#def:char-eq" class="xref">Definition 7.8</a>).</p>
+</dd>
+<dt>characteristic table</dt>
+<dd>
+<p>A table giving the next state <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mi>Q</mi><mo>+</mo></msup></math> of a storage element for every combination of its inputs and its present state <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> (<a href="../chapter-07/#def:char-eq" class="xref">Definition 7.8</a>).</p>
+</dd>
+<dt>clear</dt>
+<dd>
+<p>A control that sets stored bits to zero. A synchronous clear acts at the active clock edge; an asynchronous clear acts as soon as it is asserted. <a href="../chapter-08/#lst:ldreg" class="xref">Listing 8.1</a> shows a synchronous clear beside an asynchronous reset (<a href="../chapter-07/#def:resets" class="xref">Definition 7.6</a>).</p>
+</dd>
+<dt>clock-to-Q contamination delay</dt>
+<dd>
+<p>The shortest time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">q</mi></mrow></msub></math> after the active clock edge before <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> may begin to change (<a href="../chapter-07/#def:clock-to-q" class="xref">Definition 7.10</a>).</p>
+</dd>
+<dt>clock-to-Q propagation delay</dt>
+<dd>
+<p>The longest time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">q</mi></mrow></msub></math> after the active clock edge before <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> has its new value (<a href="../chapter-07/#def:clock-to-q" class="xref">Definition 7.10</a>).</p>
+</dd>
+<dt>complement (NOT)</dt>
+<dd>
+<p>The value <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math>,</span> which is <span class="sans-serif">1</span> when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>=</mo><mn>𝟢</mn></mrow></math> and <span class="sans-serif">0</span> when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>=</mo><mn>𝟣</mn></mrow></math> (<a href="../chapter-02/#def:not-and-or" class="xref">Definition 2.2</a>).</p>
+</dd>
+<dt>cost of a gate circuit</dt>
+<dd>
+<p>The number of gates plus the total number of gate inputs, counting complemented inputs as free and no gate for a single-literal term or for the output of a single-term expression (<a href="../chapter-03/#def:cost" class="xref">Definition 3.1</a>).</p>
+</dd>
+<dt>cover</dt>
+<dd>
+<p>A set of implicants whose OR equals the function (<a href="../chapter-03/#def:implicants" class="xref">Definition 3.4</a>).</p>
+</dd>
+</dl><h2 id="glossary-d" class="gl-letter">D</h2><dl class="glossary"><dt>data port</dt>
+<dd>
+<p>A port that carries the information a block moves (<a href="../chapter-05/#def:ports" class="xref">Definition 5.1</a>).</p>
+</dd>
+<dt>decoder</dt>
+<dd>
+<p>An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math>-to-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>n</mi></msup></math> block that, when enabled, makes exactly one output active, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>y</mi><mi>k</mi></msub></math> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> equal to its input, and when disabled makes none active (<a href="../chapter-05/#def:decoder" class="xref">Definition 5.3</a>).</p>
+</dd>
+<dt>D flip-flop</dt>
+<dd>
+<p>A storage element in which <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> takes, at each active clock edge (the rising edge for a positive-edge-triggered flip-flop, the falling edge for a negative-edge-triggered one), the value <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> had just before the edge, and holds it at all other times: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mi>Q</mi><mo>+</mo></msup><mo>=</mo><mi>D</mi></mrow></math> (<a href="../chapter-07/#def:dff" class="xref">Definition 7.5</a>).</p>
+</dd>
+<dt>D latch</dt>
+<dd>
+<p>A latch with data input <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> and enable <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>𝐸</mi><mi>𝑁</mi></mrow></math>.</span> While <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>1</mn></mrow></math> it is transparent and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> follows <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math>;</span> while <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>0</mn></mrow></math> it is opaque and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> holds the value <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> had when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>𝐸</mi><mi>𝑁</mi></mrow></math> fell (<a href="../chapter-07/#def:d-latch" class="xref">Definition 7.4</a>).</p>
+</dd>
+<dt>don’t-care</dt>
+<dd>
+<p>An input combination for which the specification does not define the output; marked <span class="sans-serif">D</span> in a table or map and listed as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>∑</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> (<a href="../chapter-03/#def:dont-care" class="xref">Definition 3.5</a>).</p>
+</dd>
+</dl><h2 id="glossary-e" class="gl-letter">E</h2><dl class="glossary"><dt>enable port</dt>
+<dd>
+<p>A port that switches a whole block on or off. A disabled block drives every output to its inactive level or releases its tristate outputs (<a href="../chapter-05/#def:ports" class="xref">Definition 5.1</a>).</p>
+</dd>
+<dt>equality operators</dt>
+<dd>
+<p>The operators <code>==</code> and <code>!=</code>, which compare two vectors and give one bit. For the case equality operators <code>===</code> and <code>!==</code>, which compare <span class="sans-serif">X</span> and <span class="sans-serif">Z</span> literally, see <a href="../chapter-04/#sec:xz" class="xref">Section 4.8</a> (<a href="../chapter-04/#def:operators" class="xref">Definition 4.5</a>).</p>
+</dd>
+<dt>equivalent states</dt>
+<dd>
+<p>Two states <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><mo>≈</mo><mi>T</mi></mrow></math> for which every experiment gives the same output sequence from <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>S</mi></math> as from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>T</mi></math>.</span> Otherwise the states are distinguishable, and an input sequence that separates them is a witness (<a href="../chapter-09/#def:equiv-states" class="xref">Definition 9.4</a>).</p>
+</dd>
+<dt>essential prime implicant</dt>
+<dd>
+<p>A prime implicant that covers at least one 1-cell that no other prime implicant covers (<a href="../chapter-03/#def:implicants" class="xref">Definition 3.4</a>).</p>
+</dd>
+</dl><h2 id="glossary-f" class="gl-letter">F</h2><dl class="glossary"><dt>finite-state machine (FSM)</dt>
+<dd>
+<p>A synchronous sequential circuit made of a state register, next-state logic that computes the next state from the present state and the inputs, and output logic. The register loads the next state at each active clock edge; a reset puts it in the reset state (<a href="../chapter-09/#def:fsm" class="xref">Definition 9.1</a>).</p>
+</dd>
+<dt>four-valued logic</dt>
+<dd>
+<p>The four values of a <code>logic</code> signal in simulation: 0, 1, <span class="sans-serif">X</span> (unknown) and <span class="sans-serif">Z</span> (high impedance: nothing drives the signal) (<a href="../chapter-04/#def:four-valued" class="xref">Definition 4.12</a>).</p>
+</dd>
+<dt>FSM</dt>
+<dd>
+<p><em>see</em> finite-state machine (FSM).</p>
+</dd>
+<dt>full adder</dt>
+<dd>
+<p>A circuit that adds three bits <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub></math> and gives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>s</mi></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></msub></math>,</span> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>+</mo><msub><mi>c</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>=</mo><mn>2</mn><msub><mi>c</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></msub><mo>+</mo><mi>s</mi></mrow></math> (<a href="../chapter-06/#def:half-full-adder" class="xref">Definition 6.2</a>).</p>
+</dd>
+</dl><h2 id="glossary-g" class="gl-letter">G</h2><dl class="glossary"><dt>gate-delay model</dt>
+<dd>
+<p>A timing model in which every gate has the same propagation delay <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math>.</span> The delay of a path is the sum of its gate delays, and a circuit has settled when its slowest path has (<a href="../chapter-06/#def:gate-delay" class="xref">Definition 6.9</a>).</p>
+</dd>
+<dt>generate signal</dt>
+<dd>
+<p>For column <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> of an adder, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>b</mi><mi>i</mi></msub></mrow></math>;</span> with the propagate signal it gives the carries by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>c</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>g</mi><mi>i</mi></msub><mo>+</mo><msub><mi>p</mi><mi>i</mi></msub><msub><mi>c</mi><mi>i</mi></msub></mrow></math> (<a href="../chapter-06/#def:gp" class="xref">Definition 6.10</a>).</p>
+</dd>
+<dt>Gray code</dt>
+<dd>
+<p>An ordering of all <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>N</mi></msup></math> patterns of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> bits in which consecutive patterns differ in exactly one bit. In a cyclic Gray code the last and the first pattern also differ in one bit (<a href="../chapter-01/#def:gray" class="xref">Definition 1.13</a>).</p>
+</dd>
+</dl><h2 id="glossary-h" class="gl-letter">H</h2><dl class="glossary"><dt>half adder</dt>
+<dd>
+<p>A circuit that adds two bits <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> and gives the sum <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>s</mi></math> and the carry <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>c</mi></math>,</span> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>+</mo><mi>b</mi><mo>=</mo><mn>2</mn><mi>c</mi><mo>+</mo><mi>s</mi></mrow></math> (<a href="../chapter-06/#def:half-full-adder" class="xref">Definition 6.2</a>).</p>
+</dd>
+<dt>hold time</dt>
+<dd>
+<p>The time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">d</mi></mrow></msub></math> for which <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> must remain stable after the active clock edge (<a href="../chapter-07/#def:setup-hold" class="xref">Definition 7.9</a>).</p>
+</dd>
+</dl><h2 id="glossary-i" class="gl-letter">I</h2><dl class="glossary"><dt>implicant</dt>
+<dd>
+<p>A product term that is 1 only where the function is 1; on a Karnaugh map, a valid group of 1s (<a href="../chapter-03/#def:implicants" class="xref">Definition 3.4</a>).</p>
+</dd>
+<dt>inferred latch</dt>
+<dd>
+<p>The storage element implied when an output of a block is not assigned on every path, so that the hardware must remember the previous value; the description is then no longer combinational (<a href="../chapter-04/#def:latch" class="xref">Definition 4.10</a>).</p>
+</dd>
+<dt>instance</dt>
+<dd>
+<p>One copy of a module inside another, written with the module name, an instance name and a list of connections (<a href="../chapter-04/#def:instance" class="xref">Definition 4.7</a>).</p>
+</dd>
+<dt>interpretation</dt>
+<dd>
+<p>A rule that maps each <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern to a quantity or a symbol, or marks it invalid. The rule is agreed outside the pattern; it is not stored in it (<a href="../chapter-01/#def:interpretation" class="xref">Definition 1.6</a>).</p>
+</dd>
+</dl><h2 id="glossary-j" class="gl-letter">J</h2><dl class="glossary"><dt>Johnson counter</dt>
+<dd>
+<p>A shift register, also called a twisted-ring counter, whose serial input is the inverse of its serial output <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>Q</mi><mn>0</mn></msub></math>.</span> Reset to all zeros, it fills with 1s and then with 0s, and has <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>2</mn><mi>N</mi></mrow></math> states (<a href="../chapter-08/#def:johnson" class="xref">Definition 8.6</a>).</p>
+</dd>
+</dl><h2 id="glossary-l" class="gl-letter">L</h2><dl class="glossary"><dt>least significant bit (LSB)</dt>
+<dd>
+<p>The rightmost bit of a binary numeral or bit pattern, the one with the smallest weight (<a href="../chapter-01/#def:positional" class="xref">Definition 1.3</a>).</p>
+</dd>
+<dt>literal</dt>
+<dd>
+<p>A variable or its complement, such as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> or <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math> (<a href="../chapter-02/#def:minterm" class="xref">Definition 2.7</a>).</p>
+</dd>
+<dt>logical operators</dt>
+<dd>
+<p>The operators <code>!</code>, <code>&amp;&amp;</code> and <code>||</code>, which treat a whole vector as one truth value (true if any bit is 1) and give a one-bit result (<a href="../chapter-04/#def:operators" class="xref">Definition 4.5</a>).</p>
+</dd>
+<dt>logical shift</dt>
+<dd>
+<p>A shift of a pattern by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> places, to the left or to the right, that fills the vacated positions with 0 (<a href="../chapter-06/#def:shifts" class="xref">Definition 6.11</a>).</p>
+</dd>
+<dt>logic function</dt>
+<dd>
+<p>A rule that gives an output, <span class="sans-serif">0</span> or <span class="sans-serif">1</span>, for each of the <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>n</mi></msup></math> combinations of values of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> logic variables (<a href="../chapter-02/#def:logic-function" class="xref">Definition 2.1</a>).</p>
+</dd>
+<dt>logic levels</dt>
+<dd>
+<p>The two voltage ranges that a digital input recognises: at or below <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub></math> the input is read as low and at or above <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math> as high. Strictly between the two thresholds, neither value is guaranteed (<a href="../chapter-01/#def:logic-levels" class="xref">Definition 1.1</a>).</p>
+</dd>
+<dt>LSB</dt>
+<dd>
+<p><em>see</em> least significant bit (LSB).</p>
+</dd>
+</dl><h2 id="glossary-m" class="gl-letter">M</h2><dl class="glossary"><dt>Mealy machine</dt>
+<dd>
+<p>An FSM in which at least one output is a function of the present state and the present inputs (<a href="../chapter-09/#def:moore-mealy" class="xref">Definition 9.3</a>).</p>
+</dd>
+<dt>memory organisation</dt>
+<dd>
+<p>A <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mo>×</mo><mi>n</mi></mrow></math> memory holds <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> words of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> bits: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> is its depth, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> its width and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mo>⋅</mo><mi>n</mi></mrow></math> bits its capacity. With <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> address bits it has at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>k</mi></msup></math> locations (<a href="../chapter-10/#def:mem-org" class="xref">Definition 10.1</a>).</p>
+</dd>
+<dt>metastability</dt>
+<dd>
+<p>The condition of a flip-flop whose input changed inside its setup-and-hold window and whose output is left near the balanced point of its loop, neither a valid 0 nor a valid 1. It settles to 0 or 1 after a time that cannot be predicted (<a href="../chapter-07/#def:metastability" class="xref">Definition 7.12</a>).</p>
+</dd>
+<dt>minterm</dt>
+<dd>
+<p>A product term that contains each of the <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> variables exactly once, complemented or not. Minterm <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>m</mi><mi>k</mi></msub></math> belongs to row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> of the truth table: a variable is uncomplemented where that row has 1 and complemented where it has 0 (<a href="../chapter-02/#def:minterm" class="xref">Definition 2.7</a>).</p>
+</dd>
+<dt>modulo-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> counter</dt>
+<dd>
+<p>A counter that steps through <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> states and then returns to the first. One that counts from 0 to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>−</mo><mn>1</mn></mrow></math> needs <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">⌈</mo><msub><mo>log</mo><mn>2</mn></msub><mi>M</mi><mo stretchy="false" form="postfix">⌉</mo></mrow></math> flip-flops (<a href="../chapter-08/#def:modn" class="xref">Definition 8.3</a>).</p>
+</dd>
+<dt>Moore machine</dt>
+<dd>
+<p>An FSM in which every output is a function of the present state only (<a href="../chapter-09/#def:moore-mealy" class="xref">Definition 9.3</a>).</p>
+</dd>
+<dt>MOSFET switch model</dt>
+<dd>
+<p>An nMOS transistor conducts when its gate–source voltage exceeds its threshold voltage, a pMOS transistor when its gate is below its source by more than its threshold. With nMOS sources near ground and pMOS sources near <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math>,</span> they are switches closed by a gate at 1 and at 0 respectively (<a href="../chapter-11/#def:mos-switch" class="xref">Definition 11.1</a>).</p>
+</dd>
+<dt>most significant bit (MSB)</dt>
+<dd>
+<p>The leftmost bit of a binary numeral or bit pattern, the one with the largest weight (<a href="../chapter-01/#def:positional" class="xref">Definition 1.3</a>).</p>
+</dd>
+<dt>MSB</dt>
+<dd>
+<p><em>see</em> most significant bit (MSB).</p>
+</dd>
+<dt>multiplexer</dt>
+<dd>
+<p>A block with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>k</mi></msup></math> data inputs, a <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math>-bit select <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>s</mi></math> and one output, which it connects to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>d</mi><mi>j</mi></msub></math> when <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>s</mi></math>,</span> read as an unsigned number, equals <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>j</mi></math> (<a href="../chapter-05/#def:mux" class="xref">Definition 5.2</a>).</p>
+</dd>
+<dt>mutant</dt>
+<dd>
+<p>A deliberately broken copy of a design, made by one small, plausible change. A testbench kills the mutant if it reports at least one <code>CHECK FAIL</code> for it (<a href="../chapter-04/#def:mutant" class="xref">Definition 4.14</a>).</p>
+</dd>
+</dl><h2 id="glossary-n" class="gl-letter">N</h2><dl class="glossary"><dt>named port connection</dt>
+<dd>
+<p>A connection written <code>.port(signal)</code>, which joins a port of an instance explicitly to a signal of the enclosing module (<a href="../chapter-04/#def:instance" class="xref">Definition 4.7</a>).</p>
+</dd>
+<dt>netlist</dt>
+<dd>
+<p>A circuit made of the primitives of the target chip, such as the logic cells of an FPGA; the output of synthesis (<a href="../chapter-04/#def:sim-synth" class="xref">Definition 4.1</a>).</p>
+</dd>
+<dt>next state</dt>
+<dd>
+<p>The value <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mi>Q</mi><mo>+</mo></msup></math> that a storage element with present state <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> holds after its next update (<a href="../chapter-07/#def:state" class="xref">Definition 7.1</a>).</p>
+</dd>
+<dt>nMOS transistor</dt>
+<dd>
+<p><em>see</em> MOSFET switch model.</p>
+</dd>
+<dt>noise margins</dt>
+<dd>
+<p>For a connection from a driver to a receiver, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">L</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">H</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></mrow></math>,</span> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub></math> taken from the driver and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math> from the receiver (<a href="../chapter-11/#def:noise-margins" class="xref">Definition 11.3</a>).</p>
+</dd>
+<dt>nonblocking assignment</dt>
+<dd>
+<p>The assignment <code>&lt;=</code> used in <code>always_ff</code> blocks. Every right-hand side is read at the clock edge before any variable changes, so each flip-flop takes the value its input had at the edge; a blocking assignment <code>=</code> changes its variable at once, and a later statement reads the new value (<a href="../chapter-07/#def:always-ff" class="xref">Definition 7.14</a>).</p>
+</dd>
+<dt>NOT</dt>
+<dd>
+<p><em>see</em> complement (NOT).</p>
+</dd>
+<dt>N, Z, C and V signals</dt>
+<dd>
+<p>Four signals that describe an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit result <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math>:</span> N (negative) is its MSB, Z (zero) is 1 when every bit is 0, C (carry) is the adder’s carry-out <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math>,</span> and V (overflow) is 1 when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> is wrong as a two’s-complement value. After an unsigned addition, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> indicates overflow; after a subtraction in the adder–subtractor, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means no borrow (<a href="../appendix-b/#sec:appb-arithmetic" class="xref">Section B.6</a>) (<a href="../chapter-06/#def:nzcv" class="xref">Definition 6.4</a>).</p>
+</dd>
+</dl><h2 id="glossary-o" class="gl-letter">O</h2><dl class="glossary"><dt>one-hot</dt>
+<dd>
+<p>Said of a code or a set of signals with a single active bit. In a valid one-hot state code exactly one bit is 1 (<a href="../chapter-09/#sec:assignment" class="xref">Section 9.7</a>). For a set of enables, such as the outputs of a decoder, the book also uses the term when at most one is active, so that none active is allowed (<a href="../chapter-05/#def:decoder" class="xref">Definition 5.3</a>).</p>
+</dd>
+<dt>OR</dt>
+<dd>
+<p>The operation <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow></math>,</span> which is <span class="sans-serif">1</span> when at least one operand is <span class="sans-serif">1</span> (<a href="../chapter-02/#def:not-and-or" class="xref">Definition 2.2</a>).</p>
+</dd>
+</dl><h2 id="glossary-p" class="gl-letter">P</h2><dl class="glossary"><dt>parameter</dt>
+<dd>
+<p>A constant of a module, declared before the ports with a default value, which each instance may override to change the module’s widths and structure. A <code>localparam</code> cannot be overridden (<a href="../chapter-04/#def:parameter" class="xref">Definition 4.8</a>).</p>
+</dd>
+<dt>part-select</dt>
+<dd>
+<p>An expression such as <code>w[6:3]</code>, which names a contiguous group of bits of a vector (<a href="../chapter-04/#def:vector" class="xref">Definition 4.3</a>).</p>
+</dd>
+<dt>PC</dt>
+<dd>
+<p><em>see</em> program counter (PC).</p>
+</dd>
+<dt>pMOS transistor</dt>
+<dd>
+<p><em>see</em> MOSFET switch model.</p>
+</dd>
+<dt>positional representation</dt>
+<dd>
+<p>Writing an integer as a string of digits <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>d</mi><mrow><mi>n</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>⋯</mi><msub><mi>d</mi><mn>0</mn></msub></mrow></math>,</span> each from 0 to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>−</mo><mn>1</mn></mrow></math>,</span> in which digit <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>d</mi><mi>i</mi></msub></math> contributes <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>d</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mi>r</mi><mi>i</mi></msup></mrow></math>;</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mi>r</mi><mi>i</mi></msup></math> is the weight of position <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> (<a href="../chapter-01/#def:positional" class="xref">Definition 1.3</a>).</p>
+</dd>
+<dt>prescaler</dt>
+<dd>
+<p>An always-enabled modulo-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> counter clocked by the system clock. Logic that must act at the slower rate is enabled by its tick but still clocked by the system clock (<a href="../chapter-08/#def:prescaler" class="xref">Definition 8.7</a>).</p>
+</dd>
+<dt>prime implicant</dt>
+<dd>
+<p>An implicant that no larger implicant contains: a group that cannot be enlarged (<a href="../chapter-03/#def:implicants" class="xref">Definition 3.4</a>).</p>
+</dd>
+<dt>priority encoder</dt>
+<dd>
+<p>A block that outputs the number of its highest-priority active input and a valid output <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>v</mi></math>,</span> 1 when at least one input is active; the number does not matter when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>v</mi><mo>=</mo><mn>0</mn></mrow></math> (<a href="../chapter-05/#def:priority-encoder" class="xref">Definition 5.5</a>).</p>
+</dd>
+<dt>product term</dt>
+<dd>
+<p>An AND of literals (<a href="../chapter-02/#def:minterm" class="xref">Definition 2.7</a>).</p>
+</dd>
+<dt>program counter (PC)</dt>
+<dd>
+<p>The register of a stored-program computer that holds the address of the next instruction (<a href="../chapter-12/#def:stored-program" class="xref">Definition 12.1</a>).</p>
+</dd>
+<dt>propagate signal</dt>
+<dd>
+<p>For column <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> of an adder, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><mo>⊕</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></math>;</span> see also generate signal (<a href="../chapter-06/#def:gp" class="xref">Definition 6.10</a>).</p>
+</dd>
+<dt>propagation delay</dt>
+<dd>
+<p>The time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math> from a change at an input of a gate to the resulting change at its output (<a href="../chapter-06/#def:gate-delay" class="xref">Definition 6.9</a>).</p>
+</dd>
+</dl><h2 id="glossary-r" class="gl-letter">R</h2><dl class="glossary"><dt>radix</dt>
+<dd>
+<p>The integer <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>≥</mo><mn>2</mn></mrow></math> whose powers give the weights of the digit positions of a positional representation; also called the base (<a href="../chapter-01/#def:positional" class="xref">Definition 1.3</a>).</p>
+</dd>
+<dt>reduction operators</dt>
+<dd>
+<p>The operators <code>&amp;</code>, <code>|</code> and <code>^</code> written before one vector, which combine all its bits into one bit: their AND, OR or exclusive OR respectively. <code>~&amp;</code>, <code>~|</code> and <code>~^</code> give the complements (<a href="../chapter-04/#def:operators" class="xref">Definition 4.5</a>).</p>
+</dd>
+<dt>register</dt>
+<dd>
+<p><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> D flip-flops that share a clock, and usually an enable and a reset, and together store one <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit word (<a href="../chapter-07/#def:register" class="xref">Definition 7.7</a>).</p>
+</dd>
+<dt>relational operators</dt>
+<dd>
+<p>The operators <code>&lt;</code>, <code>&lt;=</code>, <code>&gt;</code> and <code>&gt;=</code>, which compare two vectors and give one bit; in Chapter 4 the vectors are unsigned (<a href="../chapter-04/#def:operators" class="xref">Definition 4.5</a>).</p>
+</dd>
+<dt>ring counter</dt>
+<dd>
+<p>A shift register whose serial output <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>Q</mi><mn>0</mn></msub></math> is fed back to its serial input. Reset to a single 1, it moves the 1 one place per edge and has <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> states (<a href="../chapter-08/#def:ring" class="xref">Definition 8.5</a>).</p>
+</dd>
+<dt>rotation</dt>
+<dd>
+<p>A shift that fills the vacated positions with the bits shifted out at the other end (<a href="../chapter-06/#def:shifts" class="xref">Definition 6.11</a>).</p>
+</dd>
+</dl><h2 id="glossary-s" class="gl-letter">S</h2><dl class="glossary"><dt>select port</dt>
+<dd>
+<p>A port, also called an address port, that chooses which data path is used (<a href="../chapter-05/#def:ports" class="xref">Definition 5.1</a>).</p>
+</dd>
+<dt>self-checking testbench</dt>
+<dd>
+<p>A module without ports that drives the design under test, waits for its outputs to settle, compares them with an independent reference model, counts the mismatches and prints one verdict (<a href="../chapter-04/#def:self-checking" class="xref">Definition 4.6</a>).</p>
+</dd>
+<dt>setup time</dt>
+<dd>
+<p>The time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">p</mi></mrow></msub></math> for which <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> must already be stable before the active clock edge (<a href="../chapter-07/#def:setup-hold" class="xref">Definition 7.9</a>).</p>
+</dd>
+<dt>shift registers (SISO, SIPO, PISO, PIPO)</dt>
+<dd>
+<p>Serial-in, serial-out (SISO) delays a bit stream by as many edges as it has stages; serial-in, parallel-out (SIPO) collects <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> serial bits into a word; parallel-in, serial-out (PISO) sends a loaded word out one bit per edge; parallel-in, parallel-out (PIPO) loads and presents whole words (<a href="../chapter-08/#def:shift-forms" class="xref">Definition 8.1</a>).</p>
+</dd>
+<dt>signed overflow</dt>
+<dd>
+<p>The case in which the true sum of two two’s-complement operands lies outside the range <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>≤</mo><mi>x</mi><mo>≤</mo><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup><mo>−</mo><mn>1</mn></mrow></math> of the <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit result (<a href="../chapter-06/#def:signed-overflow" class="xref">Definition 6.5</a>).</p>
+</dd>
+<dt>sign extension</dt>
+<dd>
+<p>Widening an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>&gt;</mo><mi>N</mi></mrow></math> bits by filling the new most significant positions with copies of its MSB <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>b</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub></math> (<a href="../chapter-06/#def:extension" class="xref">Definition 6.7</a>).</p>
+</dd>
+<dt>sign-magnitude interpretation</dt>
+<dd>
+<p>The interpretation in which the MSB gives the sign (<span class="sans-serif">1</span> for negative) and the other <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></math> bits give the magnitude as an unsigned number (<a href="../chapter-01/#def:sign-magnitude" class="xref">Definition 1.8</a>).</p>
+</dd>
+<dt>simulation-only construct</dt>
+<dd>
+<p>A construct without hardware meaning that belongs in testbenches, such as <code>initial</code> blocks that apply stimulus, delays and system tasks such as <code>$display</code> (<a href="../chapter-04/#def:synthesisable" class="xref">Definition 4.2</a>).</p>
+</dd>
+<dt>simulator</dt>
+<dd>
+<p>A tool that reads a description and a testbench and computes, step by step in simulated time, the values that the described hardware would carry (<a href="../chapter-04/#def:sim-synth" class="xref">Definition 4.1</a>).</p>
+</dd>
+<dt>SR latch</dt>
+<dd>
+<p>A bistable with a set input <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>S</mi></math>,</span> which makes <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Q</mi><mo>=</mo><mn>1</mn></mrow></math>,</span> and a reset input <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>R</mi></math>,</span> which makes <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Q</mi><mo>=</mo><mn>0</mn></mrow></math>.</span> With both inactive it holds its state; both active at once is not allowed (<a href="../chapter-07/#def:sr-latch" class="xref">Definition 7.3</a>).</p>
+</dd>
+<dt>state</dt>
+<dd>
+<p>The information a sequential circuit stores about its past inputs; together with the present inputs it determines the outputs and the next state (<a href="../chapter-07/#def:state" class="xref">Definition 7.1</a>).</p>
+</dd>
+<dt>stored-program computer</dt>
+<dd>
+<p>A computer that holds its instructions in memory, in the same form as its data, and carries them out one after another (<a href="../chapter-12/#def:stored-program" class="xref">Definition 12.1</a>).</p>
+</dd>
+<dt>synchroniser (two-flip-flop)</dt>
+<dd>
+<p>Two D flip-flops in a row, both clocked by the receiving clock, through which an asynchronous signal passes. The first may become metastable and has almost a whole clock period to settle before the second samples it (<a href="../chapter-07/#def:synchroniser" class="xref">Definition 7.13</a>).</p>
+</dd>
+<dt>synchronous counter</dt>
+<dd>
+<p>A counter whose flip-flops all share one clock and whose next value is computed by combinational logic from the present value, so that all flip-flops sample their next values on the same active clock edge (<a href="../chapter-08/#def:sync-counter" class="xref">Definition 8.2</a>).</p>
+</dd>
+<dt>synchronous reset</dt>
+<dd>
+<p>A reset that is part of the logic in front of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math>,</span> so that it acts only at an active clock edge (<a href="../chapter-07/#def:resets" class="xref">Definition 7.6</a>).</p>
+</dd>
+<dt>synthesis</dt>
+<dd>
+<p>The translation, by a tool, of a hardware description alone into a netlist with the described behaviour (<a href="../chapter-04/#def:sim-synth" class="xref">Definition 4.1</a>).</p>
+</dd>
+<dt>synthesisable construct</dt>
+<dd>
+<p>A construct that a synthesis tool can turn into hardware, for example modules, ports, <code>logic</code> signals, <code>assign</code>, <code>always_comb</code>, <code>if</code> and <code>case</code> (<a href="../chapter-04/#def:synthesisable" class="xref">Definition 4.2</a>).</p>
+</dd>
+</dl><h2 id="glossary-t" class="gl-letter">T</h2><dl class="glossary"><dt>threshold voltage</dt>
+<dd>
+<p>The voltage <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mi mathvariant="normal">T</mi></msub></math> that the gate–source voltage <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">G</mi><mi mathvariant="normal">S</mi></mrow></msub></math> of an nMOS transistor must exceed for it to conduct (<a href="../chapter-11/#def:mos-switch" class="xref">Definition 11.1</a>).</p>
+</dd>
+<dt>tick</dt>
+<dd>
+<p>The terminal count of a prescaler: 1 in one clock cycle out of every <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> (<a href="../chapter-08/#def:prescaler" class="xref">Definition 8.7</a>).</p>
+</dd>
+<dt>transistor as a switch</dt>
+<dd>
+<p>The first form of the MOSFET switch model, used for the memory cells: a gate at 1 closes an nMOS switch, a gate at 0 a pMOS switch; <em>see</em> MOSFET switch model (<a href="../chapter-10/#def:transistor-switch" class="xref">Definition 10.2</a>).</p>
+</dd>
+<dt>truth table</dt>
+<dd>
+<p>A table of a logic function with one row for each input combination and the output for that row (<a href="../chapter-02/#def:logic-function" class="xref">Definition 2.1</a>).</p>
+</dd>
+<dt>twisted-ring counter</dt>
+<dd>
+<p><em>see</em> Johnson counter.</p>
+</dd>
+<dt>two’s-complement interpretation</dt>
+<dd>
+<p>The interpretation of an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern in which the MSB has the weight <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><msup><mn>2</mn><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msup></mrow></math> and every other bit <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>b</mi><mi>i</mi></msub></math> its usual weight <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>i</mi></msup></math> (<a href="../chapter-01/#def:twos-complement" class="xref">Definition 1.9</a>).</p>
+</dd>
+</dl><h2 id="glossary-u" class="gl-letter">U</h2><dl class="glossary"><dt>unsigned interpretation</dt>
+<dd>
+<p>The interpretation that reads the <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>b</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>⋯</mi><msub><mi>b</mi><mn>0</mn></msub></mrow></math> as the integer <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msubsup><mo>∑</mo><mrow><mi>i</mi><mo>=</mo><mn>0</mn></mrow><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msubsup><msub><mi>b</mi><mi>i</mi></msub><mspace width="0.167em"></mspace><msup><mn>2</mn><mi>i</mi></msup></mrow></math> (<a href="../chapter-01/#def:unsigned" class="xref">Definition 1.7</a>).</p>
+</dd>
+<dt>unsigned overflow</dt>
+<dd>
+<p>The case in which the true sum of two unsigned <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit operands exceeds <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mi>N</mi></msup><mo>−</mo><mn>1</mn></mrow></math>.</span> The <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> stored bits always hold the sum modulo <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>N</mi></msup></math> (<a href="../chapter-06/#def:unsigned-overflow" class="xref">Definition 6.3</a>).</p>
+</dd>
+</dl><h2 id="glossary-v" class="gl-letter">V</h2><dl class="glossary"><dt>vector</dt>
+<dd>
+<p>A signal of several bits, declared with a range <code>[msb:lsb]</code>, as in <code>logic [7:0] w;</code> (<a href="../chapter-04/#def:vector" class="xref">Definition 4.3</a>).</p>
+</dd>
+</dl><h2 id="glossary-z" class="gl-letter">Z</h2><dl class="glossary"><dt>zero extension</dt>
+<dd>
+<p>Widening an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>&gt;</mo><mi>N</mi></mrow></math> bits by filling the new most significant positions with <span class="sans-serif">0</span> (<a href="../chapter-06/#def:extension" class="xref">Definition 6.7</a>).</p>
+</dd>
+</dl></section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-g/"><span>Previous</span>Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a><a class="next" rel="next" href="../appendix-i/"><span>Next</span>Appendix I. Further topics: memory and physical implementation</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

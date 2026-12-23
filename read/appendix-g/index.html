@@ -1,0 +1,542 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix G. Logic-family data: 74-series inverters and the CD4007UB — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-g/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/" aria-current="page">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-g/" aria-current="page"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a><ol class="sn-secs"><li><a href="#sec:appg-reading"><span class="num">G.1</span><span class="sn-t">Reading the tables</span></a></li><li><a href="#sec:appg-static"><span class="num">G.2</span><span class="sn-t">Static levels and currents</span></a></li><li><a href="#sec:appg-derived"><span class="num">G.3</span><span class="sn-t">Noise margins and DC fan-out</span></a></li><li><a href="#sec:appg-delay"><span class="num">G.4</span><span class="sn-t">Capacitive loading and propagation delay</span></a></li><li><a href="#sec:appg-limits"><span class="num">G.5</span><span class="sn-t">Handling limits</span></a></li><li><a href="#sec:appg-cd4007"><span class="num">G.6</span><span class="sn-t">CD4007UB pinout and transistor connections</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix G</p>
+<h1>Logic-family data: 74-series inverters and the CD4007UB</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:appg-reading"><span class="num">G.1</span>Reading the tables</a></li><li><a href="#sec:appg-static"><span class="num">G.2</span>Static levels and currents</a></li><li><a href="#sec:appg-derived"><span class="num">G.3</span>Noise margins and DC fan-out</a></li><li><a href="#sec:appg-delay"><span class="num">G.4</span>Capacitive loading and propagation delay</a></li><li><a href="#sec:appg-limits"><span class="num">G.5</span>Handling limits</a></li><li><a href="#sec:appg-cd4007"><span class="num">G.6</span>CD4007UB pinout and transistor connections</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:logic-families">
+<p>This appendix gathers the datasheet values of the parts that Chapter 11 names: one hex inverter from each of the four logic families of <a href="../chapter-11/#tab:families" class="xref">Table 11.2</a>, and the CD4007UB of the optional bench track (<a href="../appendix-l/#sec:lab-phys" class="xref">Section L.11</a>). It adds to the levels of the chapter the input and output currents, the supply ranges, the propagation delays and the handling limits, and it derives noise margins and fan-out from them. The explanation of levels, margins and level translation stays in <a href="../chapter-11/#sec:logic-levels" class="xref">Sections 11.5</a> and <a href="../chapter-11/#sec:level-conversion" class="xref">11.6</a>. Every value was read on the datasheet revision cited beside it; a later revision may differ.</p>
+<section id="sec:appg-reading">
+<h2><span class="num">G.1</span>Reading the tables</h2>
+<p>A datasheet guarantees a value only under stated conditions: a supply voltage, an output current or a load, and a temperature range. A value quoted without them cannot be compared with another. The tables therefore carry the conditions with each value, and the following rules apply throughout.</p>
+<ul>
+<li><p><em>Guaranteed values</em> are minima or maxima that the manufacturer promises for every part over the stated conditions. Designs and the derived values of this appendix use only these.</p></li>
+<li><p><em>Typical values</em> describe an average part, usually at 25 °C and the nominal supply. They are printed only where a table says “typ.” and are never used as a guarantee.</p></li>
+<li><p>Output levels hold at a stated output current. A high output <em>sources</em> current, which datasheets write as a negative <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>O</mi><mi>H</mi></mrow></msub></math>;</span> a low output <em>sinks</em> it. The tables give magnitudes.</p></li>
+<li><p>The 5 V parts are guaranteed at the lowest supply of their nominal 5 V range (4.5 V; 4.75 V for the 74LS04), as in <a href="../chapter-11/#tab:families" class="xref">Table 11.2</a>; a value printed only at another supply is not moved to this one: it is given with its supply in a note, as the 74HCT04’s <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math> at 4 mA, or marked “Not stated”.</p></li>
+<li><p>“Not stated” means that the cited revision gives no value under those conditions.</p></li>
+</ul>
+</section>
+<section id="sec:appg-static">
+<h2><span class="num">G.2</span>Static levels and currents</h2>
+<p><a href="#tab:appg-inputs" class="xref">Table G.1</a> gives the supply range and the input side of each part and <a href="#tab:appg-outputs" class="xref">Table G.2</a> the output side. Their levels at the currents of <a href="../chapter-11/#tab:families" class="xref">Table 11.2</a> are the values used in the chapter; the light-load rows of 74HC and 74HCT show how much closer to the rails an output stays when it drives only CMOS inputs.</p>
+<figure class="table" id="tab:appg-inputs"><figcaption><span class="num">Table G.1</span>Supply range, input levels and input currents of the four hex inverters (guaranteed values). The input levels apply over the supply range in the third column; the input currents are the largest magnitudes, guaranteed at the supply in the eighth column.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;">Part</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math> range</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math> of levels</td>
+<td style="text-align: left;"><span><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math> min</span></td>
+<td style="text-align: right;"><span><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub></math> max</span></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>I</mi><mi>H</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow></math></td>
+<td style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>I</mi><mi>L</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow></math></td>
+<td style="text-align: right;">at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math></td>
+<td style="text-align: right;">Source</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: center;">(V)</td>
+<td style="text-align: center;">(V)</td>
+<td style="text-align: left;"><span>(V)</span></td>
+<td style="text-align: right;"><span>(V)</span></td>
+<td style="text-align: left;">(µA)</td>
+<td style="text-align: right;">(µA)</td>
+<td style="text-align: right;">(V)</td>
+<td style="text-align: right;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HC04</td>
+<td style="text-align: center;">2 – 6</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">3.15</td>
+<td style="text-align: right;">1.35</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">[<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>, pp. 4–5]</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HCT04</td>
+<td style="text-align: center;">4.5 – 5.5</td>
+<td style="text-align: center;">4.5 – 5.5</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: left;">1<sup>a</sup></td>
+<td style="text-align: right;">1<sup>a</sup></td>
+<td style="text-align: right;">5.5</td>
+<td style="text-align: right;">[<a href="../references/#ref-ti2022sn74hct04" class="cite">39</a>, pp. 4–5]</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LS04</td>
+<td style="text-align: center;">4.75 – 5.25</td>
+<td style="text-align: center;">4.75 – 5.25</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: left;">20</td>
+<td style="text-align: right;">400<sup>b</sup></td>
+<td style="text-align: right;">5.25</td>
+<td style="text-align: right;">[<a href="../references/#ref-ti2004sn74ls04" class="cite">35</a>, p. 6]</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LVC04A</td>
+<td style="text-align: center;">1.65 – 3.6</td>
+<td style="text-align: center;">2.7 – 3.6</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: right;">0.8</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">3.6</td>
+<td style="text-align: right;">[<a href="../references/#ref-ti2016sn74lvc04a" class="cite">40</a>, pp. 5, 7]</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><sup>a</sup> Printed as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>1000 nA. <sup>b</sup> Printed as <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>I</mi><mrow><mi>I</mi><mi>L</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">−0.4 mA</mtext></mrow></math>:</span> the current flows out of the input. The CMOS parts give one leakage limit for both states, over −40 – 85 °C; the SN74LS04 values hold over 0 – 70 °C.</p>
+</figure><figure class="table" id="tab:appg-outputs"><figcaption><span class="num">Table G.2</span>Guaranteed output levels of the four hex inverters at their test currents (magnitudes; a high output sources the current, a low output sinks it). For the SN74LS04 the test currents are its largest recommended output currents.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;">Part</td>
+<td style="text-align: left;">Test current</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math></td>
+<td style="text-align: left;"><span><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub></math> min</span></td>
+<td style="text-align: left;"><span><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math> max</span></td>
+<td style="text-align: center;">Temperature</td>
+<td style="text-align: left;">Source</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>O</mi><mi>H</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>O</mi><mi>L</mi></mrow></msub></math></td>
+<td style="text-align: center;">(V)</td>
+<td style="text-align: left;">(V)</td>
+<td style="text-align: left;">(V)</td>
+<td style="text-align: center;">(°C)</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HC04</td>
+<td style="text-align: left;">20 µA</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">4.4</td>
+<td style="text-align: left;">0.1</td>
+<td style="text-align: center;">−40 – 85</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>, p. 5]</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">4 mA</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">3.84</td>
+<td style="text-align: left;">0.33</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HCT04</td>
+<td style="text-align: left;">20 µA</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">4.4</td>
+<td style="text-align: left;"><span>—</span><sup>a</sup></td>
+<td style="text-align: center;">−40 – 85</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2022sn74hct04" class="cite">39</a>, p. 5]</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: left;">4 mA</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">3.84</td>
+<td style="text-align: left;">0.33<sup>b</sup></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LS04</td>
+<td style="text-align: left;">0.4 / 8 mA</td>
+<td style="text-align: center;">4.75</td>
+<td style="text-align: left;">2.7</td>
+<td style="text-align: left;">0.5</td>
+<td style="text-align: center;">0 – 70</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2004sn74ls04" class="cite">35</a>, p. 6]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LVC04A</td>
+<td style="text-align: left;">100 µA</td>
+<td style="text-align: center;">3.0</td>
+<td style="text-align: left;">2.7<sup>c</sup></td>
+<td style="text-align: left;">0.3</td>
+<td style="text-align: center;">−40 – 125</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2016sn74lvc04a" class="cite">40</a>, p. 7]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><sup>a</sup> Not stated at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">4.5 V</mtext></mrow></math>:</span> this revision of the datasheet prints the SN74HCT04’s <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math> only at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">5.5 V</mtext></mrow></math>.</span><br>
+<sup>b</sup> At <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">5.5 V</mtext></mrow></math>,</span> the only supply at which the datasheet gives it.<br>
+<sup>c</sup> Printed as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>−</mo><mtext mathvariant="normal">0.3 V</mtext></mrow></math> for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math> from 1.65 – 3.6 V; the value at 3.0 V is calculated.</p>
+</figure><p>Two remarks belong to particular parts. The 74LVC04A accepts inputs up to 5.5 V at any supply in its recommended operating conditions and its feature list; its descriptive sections give 3.6 V instead [<a href="../references/#ref-ti2016sn74lvc04a" class="cite">40</a>, pp. 1, 5, 11–12]. As in <a href="../chapter-11/#sec:level-conversion" class="xref">Section 11.6</a>, the table of guaranteed values is used here, and a designer confirms such a contradiction with the manufacturer. The 74LS04 is specified by a separate set of input currents, high and low, because a TTL input sources up to 0.4 mA when it is driven low [<a href="../references/#ref-ti2004sn74ls04" class="cite">35</a>, p. 6]; the CMOS parts give a single leakage limit for either state.</p>
+</section>
+<section id="sec:appg-derived">
+<h2><span class="num">G.3</span>Noise margins and DC fan-out</h2>
+<p>The noise margins follow from <a href="../chapter-11/#eq:noise-margins" class="xref">Equation (11.1)</a>, with the output levels of the driver and the input levels of the receiver: <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">H</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">driver</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">receiver</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mspace width="2.0em"></mspace><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">L</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">receiver</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub><mrow><mo stretchy="true" form="prefix">(</mo><mtext mathvariant="normal">driver</mtext><mo stretchy="true" form="postfix">)</mo></mrow><mi>.</mi></mrow></math> The DC fan-out is the number of receiver inputs that one output can supply at the current for which its levels are guaranteed, in each state, as in <a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>: <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><mi>N</mi><mo>=</mo><mo>min</mo><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mo stretchy="true" form="prefix">⌊</mo><mfrac><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>O</mi><mi>H</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>I</mi><mi>H</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow></mfrac><mo stretchy="true" form="postfix">⌋</mo></mrow><mo>,</mo><mspace width="0.278em"></mspace><mrow><mo stretchy="true" form="prefix">⌊</mo><mfrac><msub><mi>I</mi><mrow><mi>O</mi><mi>L</mi></mrow></msub><mrow><mo stretchy="false" form="prefix">|</mo><msub><mi>I</mi><mrow><mi>I</mi><mi>L</mi></mrow></msub><mo stretchy="false" form="postfix">|</mo></mrow></mfrac><mo stretchy="true" form="postfix">⌋</mo></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo></mrow></math> where a CMOS input’s leakage limit stands for both <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>I</mi><mi>H</mi></mrow></msub></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>I</mi><mi>L</mi></mrow></msub></math>.</span> <a href="#tab:appg-derived" class="xref">Table G.3</a> applies both formulas to each family driving itself and to the two mixed pairs of <a href="../chapter-11/#wex:datasheet-margins" class="xref">Worked Example 11.5</a>; the other mixed pairs are the subject of <a href="../chapter-11/#exr:compat" class="xref">Exercise 11.6</a>. A margin below zero means the connection fails the static discipline, and no fan-out is given for it.</p>
+<figure class="table" id="tab:appg-derived"><figcaption><span class="num">Table G.3</span>Noise margins and DC fan-out, calculated from <a href="#tab:appg-inputs" class="xref">Tables G.1</a> and <a href="#tab:appg-outputs" class="xref">G.2</a> (driver <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> receiver). Output levels at 4 mA (HC, HCT), at the recommended currents (LS) and at 100 µA with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">3.0 V</mtext></mrow></math> (LVC); the 5 V parts at the lowest supply of their range.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Driver <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> receiver</th>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">H</mi></msub></math> (V)</th>
+<th style="text-align: right;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">L</mi></msub></math> (V)</th>
+<th style="text-align: right;">DC fan-out</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">HC <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> HC</td>
+<td style="text-align: right;">0.69</td>
+<td style="text-align: right;">1.02</td>
+<td style="text-align: right;">4000</td>
+</tr>
+<tr>
+<td style="text-align: left;">HCT <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> HCT</td>
+<td style="text-align: right;">1.84</td>
+<td style="text-align: right;">0.47<sup>a</sup></td>
+<td style="text-align: right;">4000<sup>a</sup></td>
+</tr>
+<tr>
+<td style="text-align: left;">LS <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> LS</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td style="text-align: left;">LVC <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> LVC</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">0.5</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td style="text-align: left;">LS <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> HC</td>
+<td style="text-align: right;">−0.45<sup>b</sup></td>
+<td style="text-align: right;">0.85</td>
+<td style="text-align: right;">—<sup>b</sup></td>
+</tr>
+<tr>
+<td style="text-align: left;">LS <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>→</mo></math> HCT</td>
+<td style="text-align: right;">0.7</td>
+<td style="text-align: right;">0.3</td>
+<td style="text-align: right;">400</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><sup>a</sup> With the SN74HCT04’s <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>O</mi><mi>L</mi></mrow></msub></math> guaranteed at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub><mo>=</mo><mtext mathvariant="normal">5.5 V</mtext></mrow></math> (<a href="#tab:appg-outputs" class="xref">Table G.2</a>). <sup>b</sup> Fails: the high output is not guaranteed to reach <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math>.</span></p>
+</figure><p>The CMOS fan-outs are large because the input leakage limits are small: 4000 for the 74HC04 is the arithmetic of 4 mA over 1 µA, not a practical number of inputs. What limits a CMOS output in practice is the capacitance of the inputs it drives, the subject of the next section.</p>
+<figure class="table" id="tab:appg-delay"><figcaption><span class="num">Table G.4</span>Propagation delay from input A to output Y at the datasheet’s test load, and the number of inputs whose capacitance equals that load (calculated, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>C</mi><mi>L</mi></msub><mi>/</mi><msub><mi>C</mi><mi>i</mi></msub></mrow></math>).</span> Typical values are not guaranteed.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<tbody>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+<td colspan="3" style="text-align: center;">Delay <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math> (ns)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">Part</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math></td>
+<td style="text-align: left;">Test load</td>
+<td style="text-align: center;">Typ.</td>
+<td style="text-align: center;">Max</td>
+<td style="text-align: center;">Max</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>i</mi></msub></math> max</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>C</mi><mi>L</mi></msub><mi>/</mi><msub><mi>C</mi><mi>i</mi></msub></mrow></math></td>
+<td style="text-align: left;">Source</td>
+</tr>
+<tr>
+<td style="text-align: left;"></td>
+<td style="text-align: center;">(V)</td>
+<td style="text-align: left;"></td>
+<td colspan="2" style="text-align: center;">at 25 °C</td>
+<td style="text-align: center;">−40 – 85 °C</td>
+<td style="text-align: center;">(pF)</td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HC04</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">50 pF</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">19</td>
+<td style="text-align: center;">24</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>, pp. 5, 6, 8]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HCT04</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: left;">50 pF</td>
+<td style="text-align: center;">14</td>
+<td style="text-align: center;">20</td>
+<td style="text-align: center;">25</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2022sn74hct04" class="cite">39</a>, p. 5]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LS04 (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">L</mi><mi mathvariant="normal">H</mi></mrow></msub></math>)</span></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">15 pF, 2 kΩ</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">Not stated</td>
+<td style="text-align: center;">Not stated</td>
+<td style="text-align: center;"><span>—</span></td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2004sn74ls04" class="cite">35</a>, p. 6]</td>
+</tr>
+<tr>
+<td style="text-align: left;">  (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">H</mi><mi mathvariant="normal">L</mi></mrow></msub></math>)</span></td>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;">15 pF, 2 kΩ</td>
+<td style="text-align: center;">10</td>
+<td style="text-align: center;">15</td>
+<td style="text-align: center;">Not stated</td>
+<td style="text-align: center;"></td>
+<td style="text-align: center;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LVC04A</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3.3</mn><mo>±</mo><mn>0.3</mn></mrow></math></td>
+<td style="text-align: left;">50 pF, 500 Ω</td>
+<td style="text-align: center;">2.5</td>
+<td style="text-align: center;">4.3</td>
+<td style="text-align: center;">4.5</td>
+<td style="text-align: center;">5<sup>a</sup></td>
+<td style="text-align: center;">10<sup>a</sup></td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2016sn74lvc04a" class="cite">40</a>, pp. 8, 10]</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Typical and maximum at 25 °C; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math> is the larger of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">L</mi><mi mathvariant="normal">H</mi></mrow></msub></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">H</mi><mi mathvariant="normal">L</mi></mrow></msub></math>.</span> The SN74LVC04A’s maximum over −40 – 125 °C is 6 ns, and its minimum is 1 ns. <sup>a</sup> Typical <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>i</mi></msub></math>;</span> no maximum is printed.</p>
+</figure></section>
+<section id="sec:appg-delay">
+<h2><span class="num">G.4</span>Capacitive loading and propagation delay</h2>
+<p><a href="#tab:appg-delay" class="xref">Table G.4</a> gives the propagation delay of each part at the load with which its datasheet measures it. The loads differ between families (50 pF for the CMOS parts, 15 pF with 2 kΩ for the 74LS04), so the delays compare the parts only roughly. The last two numeric columns relate the test load to fan-out: a 50 pF load is the capacitance of five 74HC inputs at their maximum 10 pF each. Driving more inputs, or a long wire, increases the delay, as <a href="../chapter-11/#sec:speed" class="xref">Section 11.7</a> explains with the RC model; the datasheet delays hold only up to the test load.</p>
+</section>
+<section id="sec:appg-limits">
+<h2><span class="num">G.5</span>Handling limits</h2>
+<p><a href="#tab:appg-limits" class="xref">Table G.5</a> collects the ratings behind the handling rules of <a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>. The clamp-current rating limits the current into the input protection diodes when an input is driven beyond the rails; where that can happen, a series resistor keeps the current below it. The ESD rating is the human-body-model discharge voltage for which the part is rated; parts are still handled on grounded surfaces. The 74LS04 datasheet gives an input-voltage rating but no clamp-current or ESD rating, and the 74HCT04 revision cited gives an ESD handling caution but no rating [<a href="../references/#ref-ti2022sn74hct04" class="cite">39</a>, p. 9].</p>
+<figure class="table" id="tab:appg-limits"><figcaption><span class="num">Table G.5</span>Absolute maximum ratings, input clamp current <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>I</mi><mi>K</mi></mrow></msub></math> and ESD rating (human-body model). The ratings are limits never to be exceeded, not operating conditions.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Part</th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi>C</mi><mi>C</mi></mrow></msub></math> (V)</th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mi>I</mi></msub></math> (V)</th>
+<th style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi>I</mi><mi>K</mi></mrow></msub></math> (mA)</th>
+<th style="text-align: left;">ESD (V)</th>
+<th style="text-align: left;">Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">SN74HC04</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>0.5</mn></mrow></math> to 7</td>
+<td style="text-align: center;">Not stated</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>20</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>2000</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>, p. 4]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74HCT04</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>0.5</mn></mrow></math> to 7</td>
+<td style="text-align: center;">Not stated</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>20</td>
+<td style="text-align: left;">Not stated</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2022sn74hct04" class="cite">39</a>, p. 4]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LS04</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: left;">Not stated</td>
+<td style="text-align: left;">Not stated</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2004sn74ls04" class="cite">35</a>, p. 5]</td>
+</tr>
+<tr>
+<td style="text-align: left;">SN74LVC04A</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>0.5</mn></mrow></math> to 6.5</td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>0.5</mn></mrow></math> to 6.5</td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>−</mi><mn>50</mn></mrow></math> (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mi>I</mi></msub><mo>&lt;</mo><mn>0</mn></mrow></math>)</span></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>±</mi></math>2000</td>
+<td style="text-align: left;">[<a href="../references/#ref-ti2016sn74lvc04a" class="cite">40</a>, p. 5]</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:appg-cd4007"><figcaption><span class="num">Table G.6</span>Terminals of the CD4007UB (14-pin package), with the names printed in the terminal diagram of its datasheet [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>, p. 1]. Recommended supply <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">S</mi></mrow></msub></mrow></math> from 3 – 18 V over the full package temperature range [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>, p. 1].</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:72%;">
+<thead>
+<tr>
+<th style="text-align: right;">Pin</th>
+<th style="text-align: left;">Name</th>
+<th style="text-align: right;">Pin</th>
+<th style="text-align: left;">Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">Q2 (P) drain</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">Q1 (N) drain</td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">Q2 (P) source</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">Q3 (N) source</td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">Q2 gates</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">Q3 gates</td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">Q2 (N) source</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">Q3 (P) drain</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">Q2 (N) drain</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">Q3 (N) drain, Q3 (P) source</td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">Q1 gates</td>
+<td style="text-align: right;">13</td>
+<td style="text-align: left;">Q1 (P) source</td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> Q1 &amp; Q2 &amp; Q3 (N) substrates, Q1 (N) source</td>
+<td style="text-align: right;">14</td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math>,</span> Q1 &amp; Q2 &amp; Q3 (P) substrates, Q1 (P) drain</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:appg-cd4007">
+<h2><span class="num">G.6</span>CD4007UB pinout and transistor connections</h2>
+<p>The CD4007UB of the bench track contains three n-channel and three p-channel enhancement MOS transistors whose terminals reach the package pins, so that inverters and simple gates can be wired from discrete transistors [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>, p. 1]. <a href="#tab:appg-cd4007" class="xref">Table G.6</a> lists its terminals with the names that the datasheet prints, Q1 to Q3 being the three transistor pairs and (P) and (N) the p- and n-channel devices of a pair. Terminal 14 is the positive supply <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math> and terminal 7 the negative supply <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">S</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> which also carry the substrates of the p-channel and the n-channel devices. The datasheet also names some pins by the transistor terminals connected to them, the supply pins included: terminal 14 is also labelled “Q1 (P) drain” and terminal 7 “Q1 (N) source”. Check the wiring against the terminal diagram before power is applied. Tie every unused input of these gates as the unused-inputs rule of <a href="../appendix-j/#app:lab-practice" class="xref">Appendix J</a> describes.</p>
+</section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-f/"><span>Previous</span>Appendix F. FPGA boards: generic tops and the Nexys A7</a><a class="next" rel="next" href="../appendix-h/"><span>Next</span>Appendix H. Glossary</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

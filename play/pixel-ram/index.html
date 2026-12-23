@@ -1,0 +1,879 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : Pixel RAM · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.pr [hidden]{display:none !important}.pr .board{container-type:inline-size}.pr-stage{--row:2.75rem;--gap:4px;--cell:calc(var(--row) - var(--gap))}.pr-stage{display:flex;flex-wrap:wrap;align-items:flex-start;gap:1rem 1.5rem;margin-top:.75rem}.pr-pics{display:flex;flex-wrap:wrap;align-items:flex-start;gap:1rem 1.5rem}.pr-arrow{display:none}.pr-pic{border-collapse:separate;border-spacing:var(--gap);font-variant-numeric:tabular-nums}.pr-pic caption{caption-side:top;text-align:left;font-weight:750;font-size:var(--s0);color:var(--ivory);padding-bottom:.15rem;white-space:nowrap}.pr-pic th{padding:0 .5rem 0 0;text-align:right;white-space:nowrap;font:600 var(--s0)/1 var(--mono);color:var(--on-dark-muted)}.pr-pic td{padding:0}.pr-px{position:relative;width:var(--cell);height:var(--cell);border:3px solid var(--unlit-line);background-color:var(--night);background-image:radial-gradient(rgba(115,223,238,.3) 1px,transparent 1.5px);background-size:calc(var(--cell) / 4) calc(var(--cell) / 4);background-position:center}.pr-px.is-on{background:var(--lit);border-color:var(--lit);box-shadow:0 .2rem 0 var(--night)}.pr-px.is-on::after{content:"";position:absolute;left:30%;right:30%;bottom:16%;height:9%;background:var(--lit-ink)}.pr-px.is-q{border-style:dashed;background-image:none}.pr-b{padding-left:.6rem !important;font:600 var(--s0)/1 var(--mono);color:var(--ivory);letter-spacing:.04em}.pr-m{min-width:1.6rem;padding-left:.5rem !important;white-space:nowrap;font-weight:800;font-size:var(--s1);color:var(--ice)}.pr-ne{margin-right:.3rem}.pr-link{color:var(--gold)}.pr-yours{display:inline-flex;vertical-align:middle}.pr-pic.target th{color:var(--on-dark-muted)}.pr-rowb{min-width:2.75rem;min-height:2.75rem;height:max(2.75rem,var(--cell));padding:0 .6rem;border:2px solid var(--on-dark-line);border-radius:0;background:transparent;color:var(--ivory);font:650 var(--s0)/1 var(--mono);cursor:pointer}.pr-rowb[aria-pressed="true"]{background:var(--ivory);color:var(--navy);border-color:var(--ivory);box-shadow:inset .35rem 0 0 var(--gold)}.pr-pic.hero td.pr-px{cursor:pointer}.pr-pic tr.is-cur td.pr-px:not(.is-on){border-color:var(--ivory)}.pr-strip{display:inline-flex;gap:2px;vertical-align:middle}.pr-sq{width:.8rem;height:.8rem;border:2px solid var(--unlit-line);background:var(--night)}.pr-sq.on{background:var(--lit);border-color:var(--lit)}.side .pr-sq{border-color:var(--path);background:var(--paper)}.side .pr-sq.on{background:var(--navy);border-color:var(--navy)}.pr-ctl{display:grid;gap:.6rem;align-content:start}.pr-ctl-h{margin:0;font-weight:700;color:var(--ivory)}.pr-group{display:grid;gap:.25rem}.pr-gl{display:flex;align-items:baseline;gap:.6rem;margin:0;color:var(--on-dark-muted);font-weight:650}.pr-num{color:var(--gold);font:800 var(--s2)/1 var(--mono)}.pr-bits{display:flex;flex-wrap:wrap;gap:.35rem}.pr-bit{min-width:3rem;min-height:3rem;display:inline-grid;justify-items:center;align-content:center;gap:.1rem;padding:.2rem .4rem;border:3px solid var(--unlit-line);border-radius:0;background:var(--night);color:var(--ivory);font:800 var(--s1)/1 var(--mono);cursor:pointer}.pr-bit-l{font:600 var(--s-1)/1 var(--mono);color:var(--on-dark-muted)}.pr-bit[aria-pressed="true"]{background:var(--ivory);border-color:var(--ivory);color:var(--navy);box-shadow:0 .25rem 0 var(--night)}.pr-bit[aria-pressed="true"] .pr-bit-l{color:var(--navy)}.pr-pixel{width:3rem;height:3rem;background-image:radial-gradient(rgba(115,223,238,.3) 1px,transparent 1.5px);background-size:.75rem .75rem}.pr-pixel[aria-pressed="true"]{background:var(--lit);border-color:var(--lit);color:var(--lit-ink)}.pr-pixel[aria-pressed="true"] .pr-bit-l{color:var(--lit-ink)}.t1 .pr-pixel .pr-bit-v{display:none}.pr-wegrp{display:grid;gap:.25rem}.pr-we{display:grid;gap:.25rem;justify-items:start;padding:0;border:0;background:none;color:var(--ivory);font:inherit;cursor:pointer;text-align:left}.pr-we-t{color:var(--on-dark-muted);font-weight:650}.pr-we-track{position:relative;display:grid;grid-template-columns:1fr 1fr;width:13rem;height:3rem;border:3px solid var(--ivory);background:var(--night)}.pr-we-0,.pr-we-1{position:relative;z-index:1;display:grid;place-items:center;font:750 var(--s0)/1 var(--mono)}.pr-we-knob{position:absolute;top:0;bottom:0;left:0;width:50%;background:var(--ivory);transition:left .12s ease}.pr-we[aria-pressed="true"] .pr-we-knob{left:50%;background:var(--lit)}.pr-we[aria-pressed="false"] .pr-we-0,.pr-we[aria-pressed="true"] .pr-we-1{color:var(--navy)}.pr-we:focus-visible{outline:none}.pr-we:focus-visible .pr-we-track{outline:3px solid var(--ivory);outline-offset:3px}.pr-note{margin:0;color:var(--ivory);font-weight:650}.pr-acts{display:flex;flex-wrap:wrap;gap:.5rem}.pr-go{min-width:7rem;font-size:var(--s0)}.pr-out{margin:0}.pr-out-l{color:var(--on-dark-muted);font-weight:650}.pr-out-v{color:var(--gold);font:800 var(--s2)/1.1 var(--mono)}.pr-steps{display:grid;gap:.5rem;align-content:start;min-width:0}.pr-cap{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.pr-table{border-collapse:collapse;font:600 var(--s0)/1.2 var(--mono);color:var(--ivory)}.pr-table caption{caption-side:top;text-align:left;font:750 var(--s0)/1.3 var(--font);padding-bottom:.1rem}.pr-table th,.pr-table td{padding:.35rem .55rem;text-align:left;border-bottom:1px solid var(--on-dark-line);white-space:nowrap}.pr-table thead th{font:650 var(--s-1)/1.2 var(--font);color:var(--on-dark-muted)}.pr-table td.q{color:var(--gold);font-weight:800;font-size:var(--s1)}.pr-table tr.is-hidden{background:rgba(255,206,68,.1);outline:2px dashed var(--gold);outline-offset:-2px}.pr-say .msg{margin:0 0 .75rem;padding:.6rem 1rem .6rem 2.4rem;background:var(--paper);border-left:6px solid var(--accent)}.pr-say .msg p{margin:0 0 .3rem}.pr-say .msg .pr-lead{font-size:var(--s1);font-weight:750}.pr-say .msg:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.pr-say .status{margin:0 0 .75rem;color:var(--ivory)}.pr-ans{display:grid;gap:.4rem;align-content:start;min-width:12rem;flex:1 1 12rem}.pr-cards-h{margin:0;font-weight:750;color:var(--ivory)}.pr-cards{display:grid;gap:.5rem;margin:0 0 .75rem;padding:0;list-style:none}.pr-card{width:100%;min-height:2.75rem;text-align:left;padding:.5rem .9rem;border:2px solid var(--navy);border-radius:0;background:var(--paper);color:var(--ink);font:650 var(--s0)/1.25 var(--font);cursor:pointer;box-shadow:var(--raise) var(--navy)}.pr-card.is-tried{border-style:dashed;box-shadow:none;color:var(--muted);text-decoration:line-through}.pr-card.is-right{border-width:4px;background:var(--navy);color:var(--ivory)}.pr-tools{margin:0 0 .75rem}.pr-tier a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.pr-tier{margin:.4rem 0 0}.pr .hint{margin-bottom:.75rem}@media (prefers-reduced-motion:reduce){.pr *,.pr *::after{transition:none !important;transform:none !important}}@media (prefers-reduced-motion:no-preference){.pr-bit:active,.pr-rowb:active{transform:translateY(2px)}.pr-px{transition:background-color .12s ease}}@media (forced-colors:active){.pr-px,.pr-bit,.pr-sq,.pr-rowb{border-color:CanvasText}.pr-px.is-on,.pr-sq.on{background:CanvasText}.pr-px.is-on::after{background:Canvas}.pr-bit[aria-pressed="true"],.pr-rowb[aria-pressed="true"]{border:5px double Highlight}.pr-we-track{border-color:ButtonText}.pr-we-knob{background:Highlight}.pr-table tr.is-hidden{outline-color:CanvasText}.pr-card.is-right{border:5px double Highlight}}@media (max-width:30rem){.pr-pic th{padding-right:.3rem}.pr-stage{gap:1rem}.pr-table th,.pr-table td{padding:.3rem .35rem}}@media (min-width:64rem) and (orientation:landscape){.pr-pickers{display:flex;align-items:center;gap:1.5rem;margin-top:clamp(.35rem,1.2vh,.9rem)}.pr-pickers .picker{margin:0 !important}.pr-pickers > .picker{flex:1 1 auto;min-width:0}.pr-levels{flex:none}.pr-levels .picker{flex-wrap:nowrap}.layout.pr{grid-template-columns:minmax(0,1fr) 18rem;gap:1rem 1.5rem;padding-block:clamp(.4rem,1.2vh,1rem)}.pr .board{padding:clamp(.6rem,1.6vh,1.2rem) clamp(1rem,1.6vw,1.6rem)}.pr-stage{flex-wrap:nowrap;gap:1.25rem;margin-top:clamp(.3rem,.9vh,.7rem)}.pr .goal{font-size:clamp(var(--s1),3.3vh,var(--s3))}.pr-build .pr-pics,.pr-ignored .pr-pics{flex-wrap:nowrap}.pr-build .pr-pic.target .pr-b{display:none}.pr-build:not(.tall) .pr-stage{flex-wrap:wrap;--row:clamp(2.75rem,min(6.8vh,(100cqw - 12rem) / 8),6rem)}.pr-build:not(.tall) .pr-ctl{flex:1 0 100%;display:flex;flex-wrap:wrap;align-items:flex-end;gap:.75rem 1.25rem}.pr-wegrp{max-width:13rem}.pr-stage > .pr-pic,.pr-pics > .pr-pic{flex:none}.pr-build.tall .pr-stage{--row:clamp(2.75rem,min(5.5vh,(100cqw - 37rem) / 7),5rem)}.tall .pr-we-track{width:10rem}.pr-pics{flex:none}.pr-build.tall .pr-pic.target{--cell:calc(var(--row) * .75 - var(--gap))}.pr-ignored .pr-stage{--row:clamp(2.75rem,min(5.5vh,(100cqw - 48rem) / 4),5rem)}.pr-field .pr-stage,.pr-before .pr-stage{--row:clamp(2.25rem,min(8.5vh,(100cqw - 37rem) / 8),6rem)}.t1.pr-field .pr-stage,.t1.pr-before .pr-stage{--row:clamp(2.25rem,min(8vh,(100cqw - 31rem) / 8),6rem)}.pr-field.tall .pr-stage,.pr-before.tall .pr-stage{--row:clamp(2.25rem,min(5.5vh,(100cqw - 33rem) / 8),5rem)}.tall .pr-arrow{display:none !important}.pr-steps .pr-we-track{width:10rem}.pr-table th,.pr-table td{padding:.3rem .45rem}.pr-after .pr-m{min-width:4.6rem}.pr-pic.start .pr-b{display:none}.pr-arrow{display:block;align-self:center;color:var(--ice);font-size:var(--s3);font-weight:800}.side .howto{font-size:var(--s0)}}@media not ((min-width:64rem) and (orientation:landscape)){.pr-stage{--row:clamp(2.25rem,(100vw - 14rem) / 4,3.5rem)}.pr-pic.hero{--row:clamp(2rem,(100vw - 15rem) / 4,3.5rem)}.tall .pr-b{display:none}}@media (min-width:64rem) and (orientation:landscape){.tall .pr-stage{--gap:2px;margin-top:.25rem}.pr.layout .tall .goal,.tall.board .goal{font-size:var(--s1)}.t1.pr-field .pr-stage,.t1.pr-before .pr-stage{--row:clamp(2.25rem,min(7.5vh,(100cqw - 31rem) / 8),6rem)}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-pixel-ram" viewBox="0 0 16 16"><path fill="#FFFBF0" d="M9 1h7v1h-7zM9 2h1v2h-1zM12 2h1v2h-1zM15 2h1v2h-1zM0 4h4v1h-4zM9 4h7v1h-7zM0 5h1v2h-1zM3 5h1v2h-1zM9 5h1v2h-1zM12 5h1v2h-1zM15 5h1v2h-1zM0 7h4v1h-4zM9 7h7v1h-7zM0 8h1v2h-1zM3 8h1v2h-1zM9 8h1v2h-1zM12 8h1v2h-1zM15 8h1v2h-1zM0 10h4v1h-4zM9 10h7v1h-7zM9 11h1v2h-1zM12 11h1v2h-1zM15 11h1v2h-1zM9 13h7v1h-7z"/><path fill="#73DFEE" d="M4 5h1v1h-1zM4 6h2v1h-2zM4 7h3v1h-3zM4 8h2v1h-2zM4 9h1v1h-1z"/><path fill="#FFCE44" d="M10 2h2v2h-2zM13 2h2v2h-2zM1 5h2v2h-2zM13 5h2v2h-2zM10 8h2v2h-2zM10 11h2v2h-2zM13 11h2v2h-2z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram"/></svg><span class="mark-t"><span class="mark-sep"> : </span>Pixel RAM</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">A tiny memory draws a picture, one row at a time. Work out which writes made it.</p><noscript><div class="nojs"><p>This game needs JavaScript. Here is one case. A memory that ignores address bit a2 has aliases. Writing address 1 also changes what address 5 shows.</p><ul><li><a href="../../read/chapter-10/#sec:mem-what">Section 10.1: what a memory is</a></li><li><a href="../../read/chapter-10/#sec:mem-interface">Section 10.2: the memory interface</a></li><li><a href="../../read/chapter-10/#sec:mem-maps">Section 10.7: larger memories and memory maps</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">var PixelRamLogic = (function () {
+'use strict';
+var N = 4;
+function xorshift32(seed) {
+var s = (seed >>> 0) || 1;
+return function () { s = (s ^ (s << 13)) >>> 0; s = (s ^ (s >>> 17)) >>> 0; s = (s ^ (s << 5)) >>> 0; return s; };
+}
+function depth(sp) { return sp.ign < 0 ? 1 << sp.k : 1 << (sp.k - 1); }
+function loc(sp, a) {
+if (sp.ign < 0) return a;
+return ((a >> (sp.ign + 1)) << sp.ign) | (a & ((1 << sp.ign) - 1));
+}
+function view(sp, mem) { var v = []; for (var a = 0; a < (1 << sp.k); a++) v.push(mem[loc(sp, a)]); return v; }
+function step(sp, mem, st) { if (st.we) { mem[loc(sp, st.a)] = st.d; return null; } return mem[loc(sp, st.a)]; }
+function run(sp, start, steps) {
+var m = start.slice(), outs = steps.map(function (st) { return step(sp, m, st); });
+return { mem: m, end: view(sp, m), outs: outs };
+}
+function same(x, y) { if (x.length !== y.length) return false; for (var i = 0; i < x.length; i++) if (x[i] !== y[i]) return false; return true; }
+function partner(sp, a) { return sp.ign < 0 ? -1 : a ^ (1 << sp.ign); }
+function possible(sp, target) {
+for (var a = 0; a < target.length; a++) { var b = partner(sp, a); if (b >= 0 && target[a] !== target[b]) return false; }
+return true;
+}
+function conflict(sp, target) {
+for (var a = 0; a < target.length; a++) { var b = partner(sp, a); if (b > a && target[a] !== target[b]) return [a, b]; }
+return null;
+}
+function bits(w, n) { var s = ''; for (var i = (n || N) - 1; i >= 0; i--) s += (w >> i) & 1; return s; }
+function A(lv, a) { return (lv.tier === 1 ? 'row ' : 'address ') + a; }
+function W(lv) { return lv.tier === 1 ? 'pixels' : 'word'; }
+function Acap(lv, a) { var s = A(lv, a); return s.charAt(0).toUpperCase() + s.slice(1); }
+function val(lv, field, v) {
+if (field === 'a') return A(lv, v);
+if (field === 'd') return (lv.tier === 1 ? 'pixels ' : 'data ') + bits(v);
+return 'write enable ' + v;
+}
+function withValue(lv, v) {
+return lv.steps.map(function (st, i) {
+var c = { a: st.a, d: st.d, we: st.we };
+if (i === lv.hide.step) c[lv.hide.field] = v;
+return c;
+});
+}
+function evidence(lv) { return run(lv.spec, lv.start, lv.steps); }
+function domain(lv) { return lv.hide.field === 'a' ? 1 << lv.spec.k : lv.hide.field === 'd' ? 1 << N : 2; }
+function mismatch(ev, r, skip) {
+for (var i = 0; i < ev.outs.length; i++) {
+if (i === skip || ev.outs[i] === null) continue;
+if (r.outs[i] !== ev.outs[i]) return { kind: 'out', step: i, got: r.outs[i], want: ev.outs[i] };
+}
+for (var a = 0; a < ev.end.length; a++) if (r.end[a] !== ev.end[a]) return { kind: 'end', a: a, got: r.end[a], want: ev.end[a] };
+return null;
+}
+function fieldRun(lv, v) { return run(lv.spec, lv.start, withValue(lv, v)); }
+function fieldAnswers(lv) {
+var ev = evidence(lv), out = [];
+for (var v = 0; v < domain(lv); v++) if (!mismatch(ev, fieldRun(lv, v), lv.hide.step)) out.push(v);
+return out;
+}
+function missText(lv, m) {
+if (lv.tier === 1) return A(lv, m.a) + ' would end up different.';
+if (m.kind === 'out') return 'step ' + (m.step + 1) + ' would read ' + bits(m.got) + ', not ' + bits(m.want) + '.';
+return A(lv, m.a) + ' would end as ' + bits(m.got) + ', not ' + bits(m.want) + '.';
+}
+function fieldReason(lv) {
+var h = lv.hide.step, st = lv.steps[h], sp = lv.spec, ev = evidence(lv), i;
+if (lv.hide.field === 'we' && !st.we) {
+for (i = h + 1; i < lv.steps.length; i++) if (!lv.steps[i].we && loc(sp, lv.steps[i].a) === loc(sp, st.a)) return 'Step ' + (i + 1) + ' read ' + bits(ev.outs[i]) + ': the old ' + W(lv) + ' ' + (lv.tier === 1 ? 'were' : 'was') + ' still there.';
+return Acap(lv, st.a) + ' kept its old ' + W(lv) + ' to the end.';
+}
+for (i = h + 1; i < lv.steps.length; i++) {
+var s2 = lv.steps[i];
+if (loc(sp, s2.a) !== loc(sp, st.a)) continue;
+if (!s2.we) return 'Step ' + (i + 1) + ' read it back: ' + bits(ev.outs[i]) + '.';
+return 'Step ' + (i + 1) + ' wrote over it, so the end picture hides it.';
+}
+return lv.tier === 1 ? 'Its pixels still show at the end.' : 'Its word ' + bits(st.d) + ' still shows at the end.';
+}
+function checkField(lv, v) {
+var ans = fieldAnswers(lv), f = lv.hide.field;
+if (ans.indexOf(v) >= 0) {
+var lines = ['Yes: ' + val(lv, f, v) + '.'];
+if (f === 'we') lines[0] = 'Yes: write enable ' + v + ', so step ' + (lv.hide.step + 1) + (v ? ' wrote ' + bits(lv.steps[lv.hide.step].d) + '.' : ' only read.');
+lines.push(fieldReason(lv));
+if (ans.length > 1) {
+var o = ans[0] === v ? ans[1] : ans[0];
+lines.push('Address ' + o + ' works too: the decoder ignores a' + lv.spec.ign + ', so both reach one location.');
+}
+return { ok: true, lines: lines };
+}
+var m = mismatch(evidence(lv), fieldRun(lv, v), lv.hide.step);
+var again = f === 'a' ? (lv.tier === 1 ? 'row' : 'address') : f === 'd' ? 'word' : 'value';
+return { ok: false, miss: m, lines: ['Not yet: with ' + val(lv, f, v) + ', ' + missText(lv, m), 'Try another ' + again + ', then run the steps again.'] };
+}
+function startWith(lv, w) { var s = lv.start.slice(); s[loc(lv.spec, lv.ask)] = w; return s; }
+function beforeAnswers(lv) {
+var ev = evidence(lv), out = [];
+for (var w = 0; w < (1 << N); w++) if (!mismatch(ev, run(lv.spec, startWith(lv, w), lv.steps), -1)) out.push(w);
+return out;
+}
+function firstTouch(lv) {
+for (var i = 0; i < lv.steps.length; i++) if (loc(lv.spec, lv.steps[i].a) === loc(lv.spec, lv.ask)) return i;
+return -1;
+}
+function checkBefore(lv, guess) {
+var ans = beforeAnswers(lv), told = ans.length === 1, i = firstTouch(lv), R = A(lv, lv.ask), ev = evidence(lv);
+var why = i < 0 ? Acap(lv, lv.ask) + ' was never written, so it kept its ' + W(lv) + '.'
+: lv.steps[i].we ? 'Step ' + (i + 1) + ' wrote over ' + R + ' before anything read it.'
+: 'Step ' + (i + 1) + ' read ' + R + ' before any write: ' + bits(ev.outs[i]) + '.';
+if (guess < 0) {
+if (!told) return { ok: true, lines: ['Yes: it cannot be told.', why, lv.tier === 1 ? 'A write replaces the whole row, so the old pixels are gone.' : 'A write replaces the whole word, so the old one is gone.'] };
+return { ok: false, lines: ['Not yet: it can be told.', why] };
+}
+if (!told) return { ok: false, lines: ['Not yet: step ' + (i + 1) + ' wrote over ' + R + ' first.', 'Every start ' + (lv.tier === 1 ? 'pattern' : 'word') + ' fits what you see.'] };
+if (guess === ans[0]) return { ok: true, lines: [lv.tier === 1 ? 'Yes: those are the pixels it held.' : 'Yes: ' + bits(guess) + '.', why] };
+var m = mismatch(ev, run(lv.spec, startWith(lv, guess), lv.steps), -1);
+return { ok: false, miss: m, lines: ['Not yet: with ' + (lv.tier === 1 ? 'those pixels' : bits(guess)) + ' at the start, ' + missText(lv, m), 'Try ' + (lv.tier === 1 ? 'other pixels' : 'another word') + ', then press Check.'] };
+}
+function checkIgnored(lv, b, shown) {
+if (b === lv.spec.ign) return { ok: true, lines: ['Yes: the decoder ignores a' + b + '.', 'Addresses that differ only in a' + b + ' reach one location: they are aliases.'] };
+for (var a = 0; a < shown.length; a++) {
+var o = a ^ (1 << b);
+if (o > a && shown[a] !== shown[o]) return { ok: false, lines: ['Not yet: addresses ' + a + ' and ' + o + ' show different words.', 'If the decoder ignored a' + b + ', they would always match.'] };
+}
+return { ok: false, lines: ['Not that bit.', 'Write a word at one address, then watch which rows change.'] };
+}
+function checkCannot(lv) {
+var c = conflict(lv.spec, lv.target);
+if (c) return { ok: true, lines: ['Yes: it cannot be made.', 'Addresses ' + c[0] + ' and ' + c[1] + ' are one location, but the target wants ' + bits(lv.target[c[0]]) + ' and ' + bits(lv.target[c[1]]) + '.'] };
+return { ok: false, lines: ['Not yet: it can be made.', 'Every pair of aliases in the target shows the same word.'] };
+}
+function nextWrite(lv, shown) {
+for (var a = 0; a < shown.length; a++) if (shown[a] !== lv.target[a]) return a;
+return -1;
+}
+function hint(lv, k, shown) {
+var T = lv.tier === 1;
+if (lv.kind === 'build') {
+if (k === 1) return 'Compare the two pictures row by row. Rows marked ≠ still differ.';
+if (k === 2) return lv.spec.ign >= 0 ? 'After a write, watch which two rows change. They are one location.'
+: T ? 'The row is the sum of the switches that are up: 2 and 1.' : 'Set the address bits to the row number in binary, and write enable to 1.';
+var c = conflict(lv.spec, lv.target);
+if (c) return 'Look at addresses ' + c[0] + ' and ' + c[1] + ' of the target.';
+var a = nextWrite(lv, shown);
+if (a < 0) return 'The picture already matches.';
+return T ? 'Try row ' + a + ': copy its pixels from the target.' : 'Try address ' + a + ' (' + bits(a, lv.spec.k) + ') with data ' + bits(lv.target[a]) + '.';
+}
+if (lv.kind === 'field') {
+if (k === 1) return 'Run the steps in your head, one at a time.';
+if (k === 2) return lv.steps.some(function (s) { return !s.we; }) ? 'A read shows the word at that moment. A later write can hide an earlier one.'
+: 'A later write can hide an earlier one.';
+if (domain(lv) === 2) return 'Work out what each later read would show for 0 and for 1.';
+var ans = fieldAnswers(lv), ev = evidence(lv);
+for (var v = 0; v < domain(lv); v++) {
+if (ans.indexOf(v) >= 0) continue;
+return 'It is not ' + val(lv, lv.hide.field, v) + ': ' + missText(lv, mismatch(ev, fieldRun(lv, v), lv.hide.step));
+}
+}
+if (lv.kind === 'before') {
+if (k === 1) return 'Follow ' + A(lv, lv.ask) + ' through the steps.';
+if (k === 2) return lv.tier === 1 ? 'A write replaces the whole row.' : 'A write replaces the whole word. A read changes nothing.';
+return 'Find the first step that uses ' + A(lv, lv.ask) + '. Is it a read or a write?';
+}
+if (lv.kind === 'ignored') {
+if (k === 1) return 'Write a word with some pixels on, at one address.';
+if (k === 2) return 'Two rows that always match are one location.';
+return 'Write 1111 at address 0, then find the other row that changes.';
+}
+return '';
+}
+var S2 = { k: 2, ign: -1 }, S3 = { k: 3, ign: -1 };
+var LADDER = [
+{ key: 'L1', tier: 1, kind: 'build', title: 'First write', spec: S2, start: [0, 0, 0, 0], target: [0, 0, 6, 0],
+done: ['Done: row 2 holds the new pixels.', 'The other rows did not change.'] },
+{ key: 'L2', tier: 1, kind: 'build', title: 'Write over', spec: S2, start: [9, 15, 0, 6], target: [9, 4, 15, 6],
+done: ['Done. A write replaces the whole row.', 'Old pixels are not kept, not even the ones that were on.'] },
+{ key: 'L3', tier: 1, kind: 'field', title: 'Which row?', spec: S2, start: [0, 12, 0, 3],
+steps: [{ a: 2, d: 10, we: 1 }, { a: 1, d: 6, we: 1 }, { a: 1, d: 15, we: 1 }], hide: { step: 1, field: 'a' } },
+{ key: 'L4', tier: 1, kind: 'before', title: 'What was there?', spec: S2, start: [8, 1, 14, 5], ask: 3,
+steps: [{ a: 0, d: 3, we: 1 }, { a: 2, d: 5, we: 1 }, { a: 1, d: 15, we: 1 }] },
+{ key: 'L5', tier: 1, kind: 'before', title: 'Gone?', spec: S2, start: [6, 9, 0, 15], ask: 1,
+steps: [{ a: 1, d: 0, we: 1 }, { a: 3, d: 9, we: 1 }, { a: 1, d: 12, we: 1 }] },
+{ key: 'L6', tier: 2, kind: 'build', title: 'Write enable', spec: S2, start: [5, 0, 15, 0], target: [5, 15, 15, 3],
+note: 'we = 1 means write; we = 0 means read.',
+done: ['Done. Write enable 1 writes; write enable 0 reads.', 'A read copies the word and changes nothing.'] },
+{ key: 'L7', tier: 2, kind: 'field', title: 'Read or write?', spec: S2, start: [3, 8, 0, 14],
+steps: [{ a: 2, d: 15, we: 1 }, { a: 2, d: 0, we: 0 }, { a: 2, d: 1, we: 1 }], hide: { step: 0, field: 'we' } },
+{ key: 'L8', tier: 2, kind: 'field', title: 'Read-back', spec: S2, start: [10, 6, 0, 9],
+steps: [{ a: 3, d: 15, we: 1 }, { a: 0, d: 0, we: 0 }, { a: 3, d: 0, we: 0 }, { a: 3, d: 9, we: 1 }], hide: { step: 0, field: 'a' } },
+{ key: 'L9', tier: 2, kind: 'build', title: 'Eight words', spec: S3, start: [0, 15, 0, 0, 0, 0, 0, 0], target: [0, 15, 0, 0, 0, 6, 0, 1],
+done: ['Done. Eight words need three address bits: 2³ = 8.', 'The width, 4 bits, plays no part in that.'] },
+{ key: 'L10', tier: 3, kind: 'build', title: 'Ghost rows', spec: { k: 3, ign: 2 }, start: [0, 0, 0, 0], target: [0, 9, 6, 0, 0, 9, 6, 0],
+done: ['Done. Addresses 1 and 5 are aliases, and so are 2 and 6.', 'The decoder ignores a2, so both reach one location.',
+'Its capacity is 4 locations × 4 bits = 16 bits, though 32 pixels show.'] },
+{ key: 'L11', tier: 3, kind: 'ignored', title: 'Which bit?', spec: { k: 3, ign: 0 }, start: [0, 0, 0, 0] },
+{ key: 'L12', tier: 3, kind: 'build', title: 'Can it be made?', spec: { k: 3, ign: 1 }, start: [0, 12, 0, 3], target: [6, 12, 6, 12, 0, 3, 0, 8] },
+{ key: 'L13', tier: 3, kind: 'field', title: 'Two answers', spec: { k: 3, ign: 2 }, start: [0, 5, 0, 0],
+steps: [{ a: 6, d: 14, we: 1 }, { a: 1, d: 0, we: 0 }, { a: 7, d: 2, we: 1 }], hide: { step: 0, field: 'a' } }
+];
+function ladderLevel(i) { return LADDER[i]; }
+var FAMILY_NAMES = ['Hidden address', 'Hidden write enable', 'Before the steps', 'Aliases: make it', 'Aliases: hidden address'];
+function words(rng, n) { var w = []; for (var i = 0; i < n; i++) w.push(rng() % 16); return w; }
+function steps(rng, sp, n) {
+var out = [];
+for (var i = 0; i < n; i++) out.push({ a: rng() % (1 << sp.k), d: rng() % 16, we: rng() % 4 === 0 ? 0 : 1 });
+return out;
+}
+function overwritten(lv) {
+var h = lv.hide.step, l = loc(lv.spec, lv.steps[h].a);
+for (var i = h + 1; i < lv.steps.length; i++) if (lv.steps[i].we && loc(lv.spec, lv.steps[i].a) === l) return true;
+return false;
+}
+function meetsRules(lv) {
+if (lv.kind === 'field') {
+var ans = fieldAnswers(lv), ev = evidence(lv), st = lv.steps[lv.hide.step];
+if (!lv.steps.some(function (s, i) { return !s.we && i !== lv.hide.step; })) return false;
+if (lv.hide.field === 'we') {
+var e0 = fieldRun(lv, 0).end, e1 = fieldRun(lv, 1).end;
+return ans.length === 1 && same(e0, e1);
+}
+if (lv.spec.ign >= 0) return ans.length === 2 && ans[1] === partner(lv.spec, ans[0]) && st.we === 1;
+var decoy = overwritten(lv) || ev.end.some(function (w, a) { return a !== st.a && w === st.d; });
+return ans.length === 1 && st.we === 1 && decoy;
+}
+if (lv.kind === 'before') {
+var n = beforeAnswers(lv).length, i = firstTouch(lv);
+if (i < 0) return false;
+if (lv.steps[i].we) return n === 16;
+return n === 1 && lv.steps.some(function (s, j) { return j > i && s.we && loc(lv.spec, s.a) === loc(lv.spec, lv.ask); });
+}
+if (lv.kind === 'build') return !same(view(lv.spec, lv.start), lv.target);
+return true;
+}
+function generate(rng, family) {
+var mode = rng() % 2;
+for (var t = 0; t < 1000; t++) {
+var lv = null;
+if (family === 0 || family === 1) {
+lv = { tier: 2, kind: 'field', spec: S2, start: words(rng, 4), steps: steps(rng, S2, 4) };
+var cand = [];
+lv.steps.forEach(function (s, i) { if (family === 1 || s.we) cand.push(i); });
+if (!cand.length) continue;
+lv.hide = { step: cand[rng() % cand.length], field: family === 0 ? 'a' : 'we' };
+} else if (family === 2) {
+lv = { tier: 2, kind: 'before', spec: S2, start: words(rng, 4), steps: steps(rng, S2, 4), ask: rng() % 4 };
+var i = firstTouch(lv);
+if (i < 0 || lv.steps[i].we !== mode) continue;
+} else if (family === 3) {
+var sp = { k: 3, ign: rng() % 3 }, start = words(rng, 4), m = start.slice();
+m[rng() % 4] = rng() % 16; m[rng() % 4] = rng() % 16;
+var tg = view(sp, m);
+if (rng() % 2) { var a = rng() % 8; tg[a] ^= 1 << (rng() % 4); }
+lv = { tier: 3, kind: 'build', spec: sp, start: start, target: tg };
+} else {
+var sp4 = { k: 3, ign: rng() % 3 };
+lv = { tier: 3, kind: 'field', spec: sp4, start: words(rng, 4), steps: steps(rng, sp4, 3) };
+var c4 = [];
+lv.steps.forEach(function (s, i) { if (s.we) c4.push(i); });
+if (!c4.length) continue;
+lv.hide = { step: c4[rng() % c4.length], field: 'a' };
+}
+if (meetsRules(lv)) { lv.title = FAMILY_NAMES[family]; lv.family = family; return lv; }
+}
+var f = [LADDER[7], LADDER[6], LADDER[4], LADDER[11], LADDER[12]][family];
+var copy = JSON.parse(JSON.stringify(f)); copy.fallback = true; copy.family = family;
+return copy;
+}
+return {
+N: N, xorshift32: xorshift32, depth: depth, loc: loc, view: view, run: run, same: same, partner: partner,
+possible: possible, conflict: conflict, bits: bits, withValue: withValue, evidence: evidence, domain: domain,
+fieldAnswers: fieldAnswers, checkField: checkField, beforeAnswers: beforeAnswers, firstTouch: firstTouch,
+checkBefore: checkBefore, checkIgnored: checkIgnored, checkCannot: checkCannot, nextWrite: nextWrite, hint: hint,
+LADDER: LADDER, ladderLevel: ladderLevel, FAMILY_NAMES: FAMILY_NAMES, generate: generate, meetsRules: meetsRules
+};
+}());
+if (typeof module === 'object' && module.exports) module.exports = PixelRamLogic;
+var PixelRam = (function () {
+'use strict';
+var G = PixelRamLogic;
+var PREFIX = 'PR', VERSION = 1, LADDER_FAMILY = 5, NFAM = 6;
+var CH = 'read/chapter-10/#';
+var WHY = {
+what: { label: 'sec:mem-what', line: 'Each row of a memory is a location; its number is its address.', link: 'Section 10.1: what a memory is' },
+org: { label: 'def:mem-org', line: 'D words of n bits: depth, width and a capacity of D × n bits.', link: 'Definition 10.1: memory organisation' },
+iface: { label: 'sec:mem-interface', line: 'Write enable chooses between writing and reading.', link: 'Section 10.2: the memory interface' },
+array: { label: 'sec:mem-array', line: 'A decoder turns the address into one row of the array.', link: 'Section 10.3: inside the array' },
+maps: { label: 'sec:mem-maps', line: 'A partial decoder ignores some address bits, so each location has aliases.', link: 'Section 10.7: larger memories and memory maps' }
+};
+var MODES = [
+{ text: 'First puzzles', sub: 'No terms needed.', levels: [0, 1, 2, 3, 4] },
+{ text: 'Write enable', sub: 'Read and write by address.', levels: [5, 6, 7, 8] },
+{ text: 'Aliases', sub: 'Two addresses, one row.', levels: [9, 10, 11, 12] },
+{ text: 'More puzzles', sub: 'A new puzzle every time.', fams: [0, 1, 2, 3, 4] }
+];
+var HOW = {
+build1: ['Tap a memory row, or set the switches.', 'Tap the pen pixels you want on.', 'Press Write. Match the target.'],
+build: ['Tap a memory row, or set the address.', 'Set the data and write enable.', 'Press Apply. Match the target.'],
+field: ['Start, the steps, then the result.', 'One value of one step is hidden.', 'Set it, then press Run the steps.'],
+before: ['One start row is hidden.', 'Follow it through the steps.', 'Set its old pixels, or press Cannot tell.'],
+ignored: ['Write and read as you like.', 'Watch which rows change together.', 'Then pick the ignored bit.']
+};
+var S, R, shell, say, root, W;
+function href(key) { return root.getAttribute('data-root') + CH + WHY[key].label; }
+function el(t, p, c) { return shell.el(t, p, c); }
+function seedState(family, seed) { return (Math.imul(family * 1024 + seed + 1, 0x9E3779B1) >>> 0) || 1; }
+function shellRng(state) { var s = state; return function () { s = shell.prng(s); return s; }; }
+function T1() { return S.p.lv.tier === 1; }
+function rowName(a) { return (T1() ? 'row ' : 'address ') + a; }
+function pixWords(w) { var o = []; for (var i = 3; i >= 0; i--) o.push((w >> i) & 1 ? 'on' : 'off'); return o.join(' '); }
+function puzzleFor(family, seed) {
+var p = { family: family, seed: seed };
+if (family === LADDER_FAMILY) { p.lv = G.ladderLevel(seed); }
+else p.lv = G.generate(shellRng(seedState(family, seed)), family);
+p.code = shell.encode(PREFIX, VERSION, family, seed);
+return p;
+}
+function modeOf(p) {
+if (p.family !== LADDER_FAMILY) return 3;
+for (var m = 0; m < 3; m++) if (MODES[m].levels.indexOf(p.seed) >= 0) return m;
+return 0;
+}
+function levelIndex(p) { var m = MODES[modeOf(p)]; return m.fams ? m.fams.indexOf(p.family) : m.levels.indexOf(p.seed); }
+function levelCount(m) { return (MODES[m].fams || MODES[m].levels).length; }
+function genSeed() { S.gen += 1; return (S.gen * 389 + 17) % shell.SEEDS; }
+function levelPuzzle(m, k) { return MODES[m].fams ? puzzleFor(MODES[m].fams[k], genSeed()) : puzzleFor(LADDER_FAMILY, MODES[m].levels[k]); }
+function nextOf(p) {
+if (p.family === LADDER_FAMILY) return p.seed + 1 < G.LADDER.length ? puzzleFor(LADDER_FAMILY, p.seed + 1) : puzzleFor(0, genSeed());
+return puzzleFor((p.family + 1) % 5, genSeed());
+}
+function load(p, announce) {
+var lv = p.lv;
+S.p = p; S.solved = false; S.hintStep = 0; S.msg = null; S.tried = {}; S.ran = null; S.out = null; S.linked = -1;
+S.mem = lv.start.slice(); S.addr = 0; S.data = 0; S.we = lv.tier === 1 ? 1 : 0; S.guess = 0;
+if (S.modeShown !== modeOf(p)) buildLevels(modeOf(p));
+render();
+if (announce) say(levelLine() + '. ' + goalText() + '.');
+}
+function levelLine() { return shell.levelText(levelIndex(S.p) + 1, levelCount(modeOf(S.p))) + ' · ' + S.p.lv.title; }
+function goalText() {
+var lv = S.p.lv, t1 = T1();
+if (lv.kind === 'build') return t1 ? 'Draw the target picture' : 'Make the memory show the target';
+if (lv.kind === 'field') return 'Find the hidden ' + (lv.hide.field === 'a' ? (t1 ? 'row' : 'address') : 'write enable');
+if (lv.kind === 'before') return 'What did ' + rowName(lv.ask) + ' hold at the start?';
+return 'Which address bit does the decoder ignore?';
+}
+function btn(text, fn, cls) { return el('button', { type: 'button', class: cls || 'btn', text: text, on: { click: fn } }); }
+function skeleton() {
+R = {};
+R.mode = shell.picker(W.mode, 'modes', MODES.map(function (m, i) {
+return { text: m.text, sub: m.sub, on: function () { load(levelPuzzle(i, 0), true); } };
+}));
+R.levelBox = el('div', { class: 'pr-levels' });
+R.level = el('p', { class: 'level' });
+R.code = el('p', { class: 'code' });
+R.goal = el('h2', { class: 'goal', id: 'pr-goal' });
+R.stage = el('div', { class: 'pr-stage' });
+R.board = el('section', { class: 'board px', 'aria-labelledby': 'pr-goal' }, [el('div', { class: 'level-row' }, [R.level, R.code]), R.goal, R.stage]);
+R.status = el('p', { class: 'status' });
+R.msg = el('div', { class: 'msg', tabindex: '-1', hidden: true });
+R.cardsH = el('p', { class: 'pr-cards-h', id: 'pr-cards-h', text: 'Your answer' });
+R.ans = el('div', { class: 'pr-ans' });
+R.cards = el('ul', { class: 'pr-cards', 'aria-labelledby': 'pr-cards-h' });
+R.hint = el('div', { class: 'hint', hidden: true });
+R.howto = el('section', { class: 'howto', 'aria-labelledby': 'pr-how-h' });
+R.hintBtn = btn(W.hint, onHint);
+R.againBtn = btn(W.startAgain, function () { load(puzzleFor(S.p.family, S.p.seed), true); });
+R.newBtn = btn(W.newPuzzle, function () { if (MODES[modeOf(S.p)].fams) load(puzzleFor(S.p.family, genSeed()), true); });
+R.nextBtn = btn(W.nextPuzzle, function () { if (S.solved) load(nextOf(S.p), true); });
+R.tools = el('div', { class: 'tools pr-tools' }, [R.hintBtn, R.againBtn, R.newBtn, R.nextBtn]);
+R.why = el('section', { class: 'why', 'aria-labelledby': 'pr-why-h' });
+R.side = el('div', { class: 'side' }, [el('div', { class: 'pr-say' }, [R.status, R.msg]), R.hint, R.tools, R.howto, R.why]);
+shell.clear(root);
+root.appendChild(el('div', { class: 'pr-pickers' }, [R.mode.node, R.levelBox]));
+root.appendChild(el('div', { class: 'layout pr' }, [R.board, R.side]));
+say = shell.live(R.status);
+R.cardSync = shell.roving(R.cards, 'button.pr-card');
+}
+function buildLevels(m) {
+S.modeShown = m;
+shell.clear(R.levelBox);
+var n = levelCount(m);
+var pick = shell.picker(W.level, 'levels', Array.apply(null, Array(n)).map(function (_, k) {
+return { text: String(k + 1), label: shell.levelText(k + 1, n), on: function () { load(levelPuzzle(m, k), true); } };
+}));
+function step(d) { var k = levelIndex(S.p) + d; if (k >= 0 && k < n) load(levelPuzzle(m, k), true); }
+R.prev = el('button', { type: 'button', class: 'btn', 'aria-label': 'Previous level', text: '‹', on: { click: function () { step(-1); } } });
+R.next = el('button', { type: 'button', class: 'btn', 'aria-label': 'Next level', text: '›', on: { click: function () { step(1); } } });
+var stp = el('div', { class: 'stepper' });
+pick.node.replaceChild(stp, pick.list);
+[R.prev, pick.list, R.next].forEach(function (x) { stp.appendChild(x); });
+R.levelPick = pick;
+R.levelBox.appendChild(pick.node);
+}
+function strip(w) {
+var kids = [];
+for (var i = 3; i >= 0; i--) kids.push(el('span', { class: 'pr-sq' + ((w >> i) & 1 ? ' on' : ''), 'aria-hidden': 'true' }));
+kids.push(el('span', { class: 'vh', text: pixWords(w) }));
+return el('span', { class: 'pr-strip' }, kids);
+}
+function wordCell(w) { return T1() ? strip(w) : document.createTextNode(G.bits(w)); }
+function picture(title, words, o) {
+o = o || {};
+var lv = S.p.lv, k = lv.spec.k, body = el('tbody'), t1 = T1();
+words.forEach(function (w, a) {
+var unknown = w === null || w === undefined, cells = [];
+var label = t1 ? 'Row ' + a : a + ' · ' + G.bits(a, k);
+var cur = o.cursor === a;
+if (o.select) {
+cells.push(el('th', { scope: 'row', class: 'pr-a' }, [el('button', { type: 'button', class: 'pr-rowb', 'aria-pressed': cur ? 'true' : 'false',
+'aria-label': (t1 ? 'Row ' : 'Address ') + a + (cur ? ', selected' : ''), on: { click: function () { selectRow(a); } } },
+[el('span', { text: label })])]));
+} else cells.push(el('th', { scope: 'row', class: 'pr-a', text: label }));
+for (var i = 3; i >= 0; i--) {
+var on = !unknown && ((w >> i) & 1) === 1;
+var td = el('td', { class: 'pr-px' + (unknown ? ' is-q' : on ? ' is-on' : '') }, [el('span', { class: 'vh', text: unknown ? '?' : on ? 'on' : 'off' })]);
+if (o.select) td.addEventListener('click', function () { selectRow(a); });
+cells.push(td);
+}
+if (!t1) cells.push(el('td', { class: 'pr-b', text: unknown ? '????' : G.bits(w) }));
+var m = [];
+if (o.diff && !unknown && o.diff[a] !== w) m.push(el('span', { class: 'pr-ne', text: '≠' }), el('span', { class: 'vh', text: ' differs from the target' }));
+if (o.yours && o.yours[a] !== w) m.push(el('span', { class: 'pr-ne', text: '≠' }), el('span', { class: 'pr-yours' }, [el('span', { class: 'vh', text: ' your run gives ' }), strip(o.yours[a])]));
+if (o.link >= 0 && G.loc(lv.spec, a) === o.link) m.push(el('span', { class: 'pr-link', text: '⇕' }), el('span', { class: 'vh', text: ' one location with address ' + G.partner(lv.spec, a) }));
+if (o.mark !== false) cells.push(el('td', { class: 'pr-m' }, m));
+body.appendChild(el('tr', { class: (cur ? 'is-cur ' : '') + (o.link >= 0 && G.loc(lv.spec, a) === o.link ? 'is-link' : '') }, cells));
+});
+var heads = [t1 ? 'Row' : 'Address', 'Pixel 1', 'Pixel 2', 'Pixel 3', 'Pixel 4'].concat(t1 ? [] : ['Bits']).concat(o.mark === false ? [] : ['Mark']);
+return el('table', { class: 'pr-pic' + (o.select ? ' hero' : '') + (o.cls ? ' ' + o.cls : '') }, [el('caption', { text: title }),
+el('thead', { class: 'vh' }, [el('tr', {}, heads.map(function (h) { return el('th', { scope: 'col', text: h }); }))]), body]);
+}
+function bitBtn(label, on, onText, offText, aria, fn, cls) {
+return el('button', { type: 'button', class: 'pr-bit' + (cls ? ' ' + cls : ''), 'aria-pressed': on ? 'true' : 'false', 'aria-label': aria, on: { click: fn } }, [
+el('span', { class: 'pr-bit-v', text: on ? onText : offText }), el('span', { class: 'pr-bit-l', text: label })]);
+}
+function addrGroup(a, k) {
+var t1 = T1(), g = el('div', { class: 'pr-group', role: 'group', 'aria-label': t1 ? 'Row switches' : 'Address bits' });
+g.appendChild(el('p', { class: 'pr-gl' }, [el('span', { text: t1 ? 'Row' : 'Address' }), el('b', { class: 'pr-num', text: String(a) })]));
+var row = el('div', { class: 'pr-bits' });
+for (var i = k - 1; i >= 0; i--) {
+(function (i) {
+var on = ((a >> i) & 1) === 1;
+row.appendChild(t1 ? bitBtn(String(1 << i), on, 'up', 'down', 'Row switch ' + (1 << i) + ', ' + (on ? 'up' : 'down'), function () { onAddr(i); })
+: bitBtn('a' + i, on, '1', '0', 'Address bit a' + i + ', ' + (on ? 1 : 0), function () { onAddr(i); }));
+}(i));
+}
+g.appendChild(row);
+return g;
+}
+function dataGroup(d, label) {
+var t1 = T1(), g = el('div', { class: 'pr-group', role: 'group', 'aria-label': t1 ? 'Pixels' : 'Data bits' });
+g.appendChild(el('p', { class: 'pr-gl' }, [el('span', { text: label || (t1 ? 'Pen' : 'Data') }), t1 ? null : el('b', { class: 'pr-num', text: G.bits(d) })]));
+var row = el('div', { class: 'pr-bits' });
+for (var i = 3; i >= 0; i--) {
+(function (i) {
+var on = ((d >> i) & 1) === 1, n = 4 - i;
+row.appendChild(t1 ? bitBtn(String(n), on, '', '', 'Pixel ' + n + ', ' + (on ? 'on' : 'off'), function () { onData(i); }, 'pr-pixel')
+: bitBtn(String(i), on, '1', '0', 'Data bit ' + i + ', ' + (on ? 1 : 0), function () { onData(i); }, 'pr-pixel'));
+}(i));
+}
+g.appendChild(row);
+return g;
+}
+function weSwitch(we) {
+var b = el('button', { type: 'button', class: 'pr-we', 'aria-pressed': we ? 'true' : 'false', 'aria-label': 'Write enable, ' + we + (we ? ', write' : ', read'),
+on: { click: onWe } }, [el('span', { class: 'pr-we-t', text: 'Write enable' }),
+el('span', { class: 'pr-we-track', 'aria-hidden': 'true' }, [el('span', { class: 'pr-we-0', text: '0 read' }), el('span', { class: 'pr-we-1', text: '1 write' }), el('span', { class: 'pr-we-knob' })])]);
+var kids = [b];
+if (S.p.lv.note) kids.push(el('p', { class: 'pr-note', text: S.p.lv.note }));
+return el('div', { class: 'pr-wegrp' }, kids);
+}
+function render() {
+var lv = S.p.lv, kind = lv.kind, m = modeOf(S.p), k = levelIndex(S.p);
+R.mode.set(m);
+R.levelPick.set(k);
+shell.enable(R.prev, k > 0); shell.enable(R.next, k < levelCount(m) - 1);
+R.level.textContent = levelLine();
+R.code.textContent = shell.codeText(S.p.code);
+R.goal.textContent = goalText();
+R.board.className = 'board px pr-' + kind + (lv.spec.k === 3 ? ' tall' : '') + (T1() ? ' t1' : '');
+shell.clear(R.stage);
+if (kind === 'build' || kind === 'ignored') renderBuild(); else renderSteps();
+renderCards(); renderHint(); renderMsg(); renderHow(); renderWhy();
+shell.enable(R.hintBtn, S.hintStep < 3 && !S.solved);
+shell.enable(R.newBtn, !!MODES[m].fams);
+shell.enable(R.nextBtn, S.solved);
+R.nextBtn.className = S.solved ? 'btn primary' : 'btn';
+}
+function renderBuild() {
+var lv = S.p.lv, t1 = T1(), v = G.view(lv.spec, S.mem);
+var link = lv.spec.ign >= 0 ? (S.solved && lv.kind === 'build' ? -2 : S.linked) : -1;
+var pics = el('div', { class: 'pr-pics' });
+pics.appendChild(picture(lv.kind === 'ignored' || lv.spec.ign >= 0 ? 'Memory (every address)' : 'Memory', v,
+{ select: true, cursor: S.addr, diff: lv.kind === 'build' ? lv.target : null, link: link }));
+if (lv.kind === 'build') pics.appendChild(picture('Target', lv.target, { cls: 'target', mark: false }));
+if (link === -2) {
+Array.prototype.forEach.call(pics.querySelectorAll('.hero tbody tr'), function (tr, a) {
+tr.classList.add('is-link');
+tr.lastChild.appendChild(el('span', { class: 'pr-link', text: '⇕' }));
+tr.lastChild.appendChild(el('span', { class: 'vh', text: ' one location with address ' + G.partner(lv.spec, a) }));
+});
+}
+var ctl = el('div', { class: 'pr-ctl' }, [addrGroup(S.addr, lv.spec.k), dataGroup(S.data)]);
+if (!t1) ctl.appendChild(weSwitch(S.we));
+var acts = el('div', { class: 'pr-acts' }, [btn(t1 ? 'Write' : 'Apply', onAct, 'btn primary pr-go')]);
+if (lv.kind === 'build' && lv.spec.ign >= 0) acts.appendChild(btn('Cannot be made', onCannot));
+ctl.appendChild(acts);
+if (!t1) acts.appendChild(el('p', { class: 'readout pr-out' }, [el('span', { class: 'pr-out-l', text: 'Data out' }),
+S.out === null ? el('b', { class: 'pr-out-v', text: '–' }) : el('b', { class: 'pr-out-v', text: G.bits(S.out) })]));
+if (lv.kind === 'build' && S.solved) ctl.querySelectorAll('.pr-acts .btn').forEach(function (b) { shell.enable(b, false); });
+R.stage.appendChild(pics);
+R.stage.appendChild(ctl);
+if (lv.kind === 'ignored') { R.ans.appendChild(R.cardsH); R.ans.appendChild(R.cards); R.stage.appendChild(R.ans); }
+R.rowSync = shell.roving(pics.querySelector('.hero'), 'button.pr-rowb');
+}
+function renderSteps() {
+var lv = S.p.lv, sp = lv.spec, t1 = T1(), ev = G.evidence(lv), kind = lv.kind;
+var start = G.view(sp, lv.start);
+if (kind === 'before') start = start.map(function (w, a) { return G.loc(sp, a) === G.loc(sp, lv.ask) ? null : w; });
+var anyRead = lv.steps.some(function (s) { return !s.we; });
+var heads = ['Step', t1 ? 'Row' : 'Address', t1 ? 'Pixels' : 'Data'];
+if (!t1) heads.push('we');
+if (anyRead) heads.push('Data out');
+var body = el('tbody');
+lv.steps.forEach(function (st, i) {
+var h = lv.hide && lv.hide.step === i ? lv.hide.field : null, read = !st.we && h !== 'we';
+var c = [el('th', { scope: 'row', text: String(i + 1) })];
+c.push(el('td', { class: h === 'a' ? 'q' : null, text: h === 'a' ? '?' : t1 ? String(st.a) : st.a + ' · ' + G.bits(st.a, sp.k) }));
+c.push(el('td', { class: h === 'd' ? 'q' : null }, [h === 'd' ? '?' : read ? '–' : wordCell(st.d)]));
+if (!t1) c.push(el('td', { class: h === 'we' ? 'q' : null, text: h === 'we' ? '?' : String(st.we) }));
+if (anyRead) c.push(el('td', { text: read ? G.bits(ev.outs[i]) : '–' }));
+body.appendChild(el('tr', { class: h ? 'is-hidden' : null }, c));
+});
+var cap = t1 ? 'Each step writes pixels into one row.' : 'we 1 writes the data; we 0 reads it out.';
+var table = el('table', { class: 'pr-table' }, [el('caption', { text: 'The steps' }),
+el('thead', {}, [el('tr', {}, heads.map(function (x) { return el('th', { scope: 'col', text: x }); }))]), body]);
+var ctl = el('div', { class: 'pr-ctl pr-ctl-s' });
+if (kind === 'field') {
+var f = lv.hide.field;
+ctl.appendChild(el('p', { class: 'pr-ctl-h', text: 'Step ' + (lv.hide.step + 1) + ': hidden ' + (f === 'a' ? (t1 ? 'row' : 'address') : 'write enable') }));
+ctl.appendChild(f === 'a' ? addrGroup(S.guess, sp.k) : weSwitch(S.guess));
+ctl.appendChild(el('div', { class: 'pr-acts' }, [btn('Run the steps', onAct, 'btn primary pr-go')]));
+} else {
+ctl.appendChild(dataGroup(S.guess, t1 ? 'Old pixels' : 'Old word'));
+ctl.appendChild(el('div', { class: 'pr-acts' }, [btn('Check', onAct, 'btn primary pr-go'), btn('Cannot tell', onCannot)]));
+}
+if (S.solved) ctl.querySelectorAll('.pr-acts .btn').forEach(function (b) { shell.enable(b, false); });
+var mid = el('div', { class: 'pr-steps' }, [el('p', { class: 'pr-cap', text: cap }), table, ctl]);
+var after = picture('After the steps', ev.end, { yours: S.ran && !S.solved ? S.ran.end : null, mark: kind === 'field', cls: 'pr-after' });
+R.stage.appendChild(picture('Start', start, { mark: false, cls: 'start' }));
+R.stage.appendChild(el('span', { class: 'pr-arrow', 'aria-hidden': 'true', text: '→' }));
+R.stage.appendChild(mid);
+R.stage.appendChild(el('span', { class: 'pr-arrow', 'aria-hidden': 'true', text: '→' }));
+R.stage.appendChild(after);
+}
+function renderCards() {
+var on = S.p.lv.kind === 'ignored';
+R.cards.hidden = !on; R.cardsH.hidden = !on;
+shell.clear(R.cards);
+if (!on) return;
+['a2', 'a1', 'a0'].forEach(function (b, i) {
+var right = S.solved && S.right === i, tried = !!S.tried[i];
+var t = 'The decoder ignores ' + b;
+var bt = btn(t, function () { onCard(i); }, 'pr-card' + (right ? ' is-right' : '') + (tried ? ' is-tried' : ''));
+bt.setAttribute('aria-label', t + (right ? ' (right)' : tried ? ' (tried)' : ''));
+if (S.solved) shell.enable(bt, false);
+R.cards.appendChild(el('li', {}, [bt]));
+});
+R.cardSync();
+}
+function renderHint() {
+shell.clear(R.hint);
+R.hint.hidden = !S.hintStep || S.solved;
+if (R.hint.hidden) return;
+R.hint.appendChild(el('p', { class: 'step', text: 'Hint ' + S.hintStep + ' of 3' }));
+R.hint.appendChild(el('p', { text: G.hint(S.p.lv, S.hintStep, G.view(S.p.lv.spec, S.mem)) }));
+}
+function renderMsg() {
+shell.clear(R.msg);
+R.msg.hidden = !S.msg;
+R.status.classList.toggle('vh', !!S.msg);
+if (!S.msg) return;
+R.msg.className = 'msg ' + (S.msg.ok === true ? 'is-yes' : S.msg.ok === false ? 'is-not' : 'is-note');
+S.msg.lines.forEach(function (t, i) { R.msg.appendChild(el('p', { class: i === 0 ? 'pr-lead' : null, text: t })); });
+if (S.msg.why) R.msg.appendChild(shell.whyLink(href(S.msg.why), WHY[S.msg.why].link));
+}
+function renderHow() {
+var lv = S.p.lv, key = lv.kind === 'build' ? (T1() ? 'build1' : 'build') : lv.kind;
+shell.clear(R.howto);
+R.howto.hidden = !!S.msg || (S.hintStep > 0 && !S.solved);
+R.howto.appendChild(el('h2', { id: 'pr-how-h', text: 'How to play' }));
+R.howto.appendChild(el('ol', { class: 'howto-l' }, HOW[key].map(function (t) { return el('li', { text: t }); })));
+if (lv.tier > 1 && lv.kind !== 'ignored') R.howto.appendChild(el('p', { class: 'pr-tier' }, [el('a', { href: href(lv.tier === 2 ? 'iface' : 'maps'), text: lv.tier === 2 ? 'Read 10.1 and 10.2 first?' : 'Read 10.7 first?' }),
+document.createTextNode(lv.tier === 2 ? ' These use address, data and write enable.' : ' These use aliases.')]));
+}
+function whyKeys() {
+var lv = S.p.lv;
+if (lv.tier === 3) return ['maps', 'org', 'array'];
+if (lv.tier === 2) return lv.spec.k === 3 ? ['org', 'what', 'array'] : ['iface', 'what', 'array'];
+return ['what', 'array'];
+}
+function renderWhy() {
+var slot = shell.whySlot();
+if (slot) slot.appendChild(R.why);
+shell.clear(R.why);
+R.why.appendChild(el('h2', { id: 'pr-why-h', text: W.why }));
+whyKeys().forEach(function (k) { R.why.appendChild(el('p', {}, [WHY[k].line + ' ', el('a', { href: href(k), text: WHY[k].link })])); });
+}
+function whyFor() { var lv = S.p.lv; return lv.tier === 3 ? 'maps' : lv.tier === 2 ? (lv.spec.k === 3 ? 'org' : 'iface') : 'what'; }
+function guessing() { var k = S.p.lv.kind; return k === 'field' || k === 'before'; }
+function refocus(label) {
+var bs = R.stage.querySelectorAll('button');
+for (var i = 0; i < bs.length; i++) if ((bs[i].getAttribute('aria-label') || bs[i].textContent).indexOf(label) === 0) { bs[i].focus(); return; }
+}
+function selectRow(a) {
+if (S.solved && S.p.lv.kind === 'build') return;
+S.addr = a;
+render();
+refocus((T1() ? 'Row ' : 'Address ') + a);
+say((T1() ? 'Row ' : 'Address ') + a + '.');
+}
+function onAddr(i) {
+if (S.solved && guessing()) return;
+var f = S.p.lv.kind === 'field';
+if (f) S.guess ^= 1 << i; else S.addr ^= 1 << i;
+var a = f ? S.guess : S.addr;
+render();
+refocus(T1() ? 'Row switch ' + (1 << i) + ',' : 'Address bit a' + i + ',');
+say(T1() ? 'Switch ' + (1 << i) + ' ' + (((a >> i) & 1) ? 'up' : 'down') + '. Row ' + a + '.' : 'a' + i + ' = ' + ((a >> i) & 1) + '. Address ' + a + '.');
+}
+function onData(i) {
+if (S.solved && guessing()) return;
+var g = guessing();
+if (g) S.guess ^= 1 << i; else S.data ^= 1 << i;
+var d = g ? S.guess : S.data;
+render();
+refocus(T1() ? 'Pixel ' + (4 - i) + ',' : 'Data bit ' + i + ',');
+say(T1() ? 'Pixel ' + (4 - i) + ' ' + (((d >> i) & 1) ? 'on' : 'off') + '.' : 'Data ' + G.bits(d) + '.');
+}
+function onWe() {
+if (S.solved && guessing()) return;
+if (S.p.lv.kind === 'field') S.guess ^= 1; else S.we ^= 1;
+var w = S.p.lv.kind === 'field' ? S.guess : S.we;
+render();
+refocus('Write enable,');
+say('Write enable ' + w + (w ? ': write.' : ': read.'));
+}
+function judge(res, why) {
+if (res.ok) S.solved = true;
+S.msg = { ok: res.ok, lines: res.lines, why: res.ok ? why : null };
+render();
+say(res.lines[0]);
+R.msg.focus();
+}
+function onAct() {
+var lv = S.p.lv;
+if (S.solved && lv.kind !== 'ignored') return;
+if (lv.kind === 'field') { S.ran = G.run(lv.spec, lv.start, G.withValue(lv, S.guess)); judge(G.checkField(lv, S.guess), whyFor()); return; }
+if (lv.kind === 'before') { judge(G.checkBefore(lv, S.guess), whyFor()); return; }
+var we = T1() ? 1 : S.we, l = G.loc(lv.spec, S.addr), label = T1() ? 'Write' : 'Apply';
+if (we) {
+S.mem[l] = S.data; S.out = null;
+var v = G.view(lv.spec, S.mem), also = [];
+for (var a = 0; a < v.length; a++) if (a !== S.addr && G.loc(lv.spec, a) === l) also.push(a);
+S.linked = also.length ? l : -1;
+var line = T1() ? 'Wrote into row ' + S.addr + '.' : 'Wrote ' + G.bits(S.data) + ' at address ' + S.addr + '.';
+if (also.length) line += ' Address ' + also[0] + ' changed too.';
+if (lv.kind === 'build' && G.same(v, lv.target)) {
+var done = lv.done || ['Done: the memory shows the target picture.'];
+if (!lv.done && lv.spec.ign >= 0) done = done.concat(['Each write showed at two addresses: aliases of one location.']);
+S.solved = true;
+S.msg = { ok: true, lines: done, why: whyFor() };
+render(); refocus(label);
+say(line + ' ' + done[0]);
+return;
+}
+if (S.msg && S.msg.ok === false) S.msg = null;
+render(); refocus(label); say(line);
+} else {
+S.out = S.mem[l];
+render(); refocus(label); say('Read address ' + S.addr + ': ' + G.bits(S.out) + '. Nothing changed.');
+}
+}
+function onCannot() {
+var lv = S.p.lv;
+if (S.solved) return;
+if (lv.kind === 'before') judge(G.checkBefore(lv, -1), whyFor());
+else judge(G.checkCannot(lv), 'maps');
+}
+function onCard(i) {
+var lv = S.p.lv;
+if (S.solved) return;
+var res = G.checkIgnored(lv, 2 - i, G.view(lv.spec, S.mem));
+if (res.ok) S.right = i; else S.tried[i] = true;
+judge(res, 'maps');
+}
+function onHint() {
+if (S.hintStep >= 3 || S.solved) return;
+S.hintStep += 1;
+render();
+say('Hint ' + S.hintStep + ' of 3. ' + G.hint(S.p.lv, S.hintStep, G.view(S.p.lv.spec, S.mem)));
+}
+function init(rootEl, api) {
+root = rootEl; shell = api; W = shell.WORDS;
+S = { gen: -1, modeShown: -1 };
+skeleton();
+var d = shell.decode(PREFIX, shell.fragment(), VERSION, NFAM), p = null, old = false;
+if (d && d.ok && (d.family !== LADDER_FAMILY || d.seed < G.LADDER.length)) p = puzzleFor(d.family, d.seed);
+else if (d && d.family >= 0) { old = true; p = puzzleFor(d.family, 0); }
+load(p || puzzleFor(LADDER_FAMILY, 0), false);
+if (old) { S.msg = { ok: null, lines: ['This code is from an earlier version. Here is a new puzzle of the same kind.'] }; renderMsg(); }
+}
+return { init: init };
+}());
+PlayShell.boot(PixelRam);</script></body></html>

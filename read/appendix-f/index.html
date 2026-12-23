@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix F. FPGA boards: generic tops and the Nexys A7 — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-f/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/" aria-current="page">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-f/" aria-current="page"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a><ol class="sn-secs"><li><a href="#sec:appf-ports"><span class="num">F.1</span><span class="sn-t">Mapping module ports to board pins</span></a></li><li><a href="#sec:appf-board"><span class="num">F.2</span><span class="sn-t">Nexys A7 variants and board resources</span></a></li><li><a href="#sec:appf-clocks"><span class="num">F.3</span><span class="sn-t">Clocks and inputs</span></a></li><li><a href="#sec:appf-other-board"><span class="num">F.4</span><span class="sn-t">Adapting the labs to another FPGA board</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix F</p>
+<h1>FPGA boards: generic tops and the Nexys A7</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:appf-ports"><span class="num">F.1</span>Mapping module ports to board pins</a></li><li><a href="#sec:appf-board"><span class="num">F.2</span>Nexys A7 variants and board resources</a></li><li><a href="#sec:appf-clocks"><span class="num">F.3</span>Clocks and inputs</a></li><li><a href="#sec:appf-other-board"><span class="num">F.4</span>Adapting the labs to another FPGA board</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:fpga-nexys-a7">
+<p>The laboratories of this book are written for any FPGA board, and the course targets the Digilent Nexys A7. This appendix is the reference for that board: how the generic ports of the laboratories reach its switches, buttons, LEDs and clock, which of its signals are active high and which active low, and how its FPGA is configured. Read it before the first session at a board. The design flow from RTL to a bitstream is not repeated here; it is in <a href="../appendix-e/#app:similera" class="xref">Appendix E</a>.</p>
+<p>Nothing in this appendix reports a result obtained on hardware. The board values below come from Digilent’s reference manual, a web page that may change; the copy used was printed on 8 December 2026 [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>].</p>
+<section id="sec:appf-ports">
+<h2><span class="num">F.1</span>Mapping module ports to board pins</h2>
+<p>The laboratory RTL never names a pin of a particular board. Its top-level ports carry generic names: <code>clk</code> for the clock, <code>rst_n</code> for an active-low reset, <code>sw</code> for slide switches, <code>btn</code> for push buttons, <code>led</code> for LEDs and <code>seg</code> for the segments of a seven-segment digit. A short <em>board top</em> connects the module you write to these ports, and a separate constraints file, the <em>board profile</em>, assigns each port to a pin of one board. Your modules therefore never change from one board to another; only the profile does. <a href="#fig:appf-ports" class="xref">Figure F.1</a> shows this mapping for the Nexys A7.</p>
+<figure class="figure" id="fig:appf-ports"><div class="fig-art" data-fig="FIG-0156"><svg role="img" aria-hidden="true" focusable="false" style="max-width:562px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="351.03" height="240.641" viewBox="0 0 351.03 240.641">
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M-25.51181 35.43304H25.511792V120.4724H-25.51181Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-25.51181 35.43304H25.511792V120.4724H-25.51181Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="9.96264" font-family="Libertinus Sans, sans-serif"><tspan y="-119.326" x="5.99 8.500586 13.292616 18.413413 23.394732 26.931469 31.7235 35.110799 40.092119 43.778295">laboratory</tspan><tspan y="-107.012" x="10.06 18.099852 23.15091 28.431109 33.781045 36.29163 40.804708">modules</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M56.69307-12.75595H119.05525V168.66136H56.69307Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M56.69307-12.75595H119.05525V168.66136H56.69307Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-213.746" x="95.387 100.73096 105.80593 110.43259 114.135707 121.67643 124.850528 129.92549">boardtop</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width="1.4944" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M28.94135 77.95273H53.26352"/>
+<path transform="matrix(-1,-0,0,1,58.29663,124.04428)" d="M3.84964 0 1.30397 1.03279 2.16045 0 1.30397-1.03279Z"/>
+<path transform="matrix(-1,-0,0,1,58.29663,124.04428)" stroke-width=".8406" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.84964 0 1.30397 1.03279 2.16045 0 1.30397-1.03279Z"/>
+<path transform="matrix(1,0,0,-1,78.718257,124.04428)" d="M3.84964 0 1.30397 1.03279 2.16045 0 1.30397-1.03279Z"/>
+<path transform="matrix(1,0,0,-1,78.718257,124.04428)" stroke-width=".8406" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.84964 0 1.30397 1.03279 2.16045 0 1.30397-1.03279Z"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-dasharray="2.9888,2.9888" stroke-linejoin="round" fill="none" stroke="#405970" d="M136.06302-32.8654V171.76282C136.06302 173.96373 137.84716 175.74788 140.04807 175.74788H197.27487C199.47579 175.74788 201.25994 173.96373 201.25994 171.76282V-32.8654C201.25994-35.06633 199.47579-36.85046 197.27487-36.85046H140.04807C137.84716-36.85046 136.06302-35.06633 136.06302-32.8654ZM201.25994 175.74788"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-229.948" x="175.025 179.12163 183.10669 186.9403 189.70594 195.9226 200.09098 202.8566 206.84166 209.416 211.48824 213.4967">boardprofile</tspan><tspan y="-220.199" x="175.906 178.29705 182.51323 186.49829 189.32769">(port</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.97011" font-family="Libertinus Math, serif"><tspan y="-220.199" x="194.038">&#x2192;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-220.199" x="203.299 207.46736 209.5396 213.83548">pin)</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000030517579 240.64102)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-219.613" x="279.257 285.96385 290.456 295.24406 300.07695 306.07548 312.3609">NexysA7</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 167.24402H221.67755C220.57709 167.24402 219.68503 166.35195 219.68503 165.25148V146.5594C219.68503 145.45896 220.57709 144.56688 221.67755 144.56688H319.73973C320.84019 144.56688 321.73225 145.45896 321.73225 146.5594V165.25148C321.73225 166.35195 320.84019 167.24402 319.73973 167.24402ZM219.68503 144.56688" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 167.24402H221.67755C220.57709 167.24402 219.68503 166.35195 219.68503 165.25148V146.5594C219.68503 145.45896 220.57709 144.56688 221.67755 144.56688H319.73973C320.84019 144.56688 321.73225 145.45896 321.73225 146.5594V165.25148C321.73225 166.35195 320.84019 167.24402 319.73973 167.24402ZM219.68503 144.56688"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000030517579 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-191.465" x="264.02 268.18937 272.35874 278.01655 285.96076 292.47035">100MHz</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000030517579 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-191.465" x="298.448 302.93119 306.48188 310.32847 312.65974 314.91926 317.17878 321.4916 324.5402 329.02339">oscillator</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 137.53963H221.67755C220.57709 137.53963 219.68503 136.64756 219.68503 135.54709V113.90128C219.68503 112.80083 220.57709 111.90875 221.67755 111.90875H319.73973C320.84019 111.90875 321.73225 112.80083 321.73225 113.90128V135.54709C321.73225 136.64756 320.84019 137.53963 319.73973 137.53963ZM219.68503 111.90875" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 137.53963H221.67755C220.57709 137.53963 219.68503 136.64756 219.68503 135.54709V113.90128C219.68503 112.80083 220.57709 111.90875 221.67755 111.90875H319.73973C320.84019 111.90875 321.73225 112.80083 321.73225 113.90128V135.54709C321.73225 136.64756 320.84019 137.53963 319.73973 137.53963ZM219.68503 111.90875"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-166.936" x="262.432 268.50227 273.95384 282.40019 287.78 292.6039 297.1409 301.9648 309.04829 313.56733 318.38227 321.43086 324.47944 328.96263">CPURESETbutton</tspan><tspan y="-155.648" x="262.606 265.4035 267.66304 272.0924 280.79878 287.2725 292.19505 294.5263 296.78584 303.0892 307.77864 310.89894 314.9607 318.51139 322.0531 326.17765 330.9298">(lowwhilepressed)</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 106.36775H221.67755C220.57709 106.36775 219.68503 105.47568 219.68503 104.37521V82.71149C219.68503 81.61104 220.57709 80.71896 221.67755 80.71896H319.73973C320.84019 80.71896 321.73225 81.61104 321.73225 82.71149V104.37521C321.73225 105.47568 320.84019 106.36775 319.73973 106.36775ZM219.68503 80.71896" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 106.36775H221.67755C220.57709 106.36775 219.68503 105.47568 219.68503 104.37521V82.71149C219.68503 81.61104 220.57709 80.71896 221.67755 80.71896H319.73973C320.84019 80.71896 321.73225 81.61104 321.73225 82.71149V104.37521C321.73225 105.47568 320.84019 106.36775 319.73973 106.36775ZM219.68503 80.71896"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-135.764" x="270.649 277.05998 281.7494 286.56434 290.11503 297.27919 301.79823 306.61317 309.66175 312.71034 317.1935 322.0264">5pushbuttons</tspan><tspan y="-124.477" x="260.858 263.65553 268.57807 270.90934 275.38356 282.5477 289.02143 293.94398 296.27525 298.53477 304.83815 309.52757 312.63893 316.70069 320.25138 323.80207 327.9266 332.67878">(highwhilepressed)</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 73.70067H221.67755C220.57709 73.70067 219.68503 72.8086 219.68503 71.70815V53.01605C219.68503 51.9156 220.57709 51.02353 221.67755 51.02353H319.73973C320.84019 51.02353 321.73225 51.9156 321.73225 53.01605V71.70815C321.73225 72.8086 320.84019 73.70067 319.73973 73.70067ZM219.68503 51.02353" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 73.70067H221.67755C220.57709 73.70067 219.68503 72.8086 219.68503 71.70815V53.01605C219.68503 51.9156 220.57709 51.02353 221.67755 51.02353H319.73973C320.84019 51.02353 321.73225 51.9156 321.73225 53.01605V71.70815C321.73225 72.8086 320.84019 73.70067 319.73973 73.70067ZM219.68503 51.02353"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64099)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-97.921" x="267.332 271.50138 277.91236 281.46305 283.72257 286.05384 290.806 297.10939 300.66007 307.1338 309.46507 312.51365 316.36024 321.28279 325.34455">16slideswitches</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 43.78151H221.67755C220.57709 43.78151 219.68503 42.88943 219.68503 41.78897V20.57355C219.68503 19.4731 220.57709 18.58102 221.67755 18.58102H319.73973C320.84019 18.58102 321.73225 19.4731 321.73225 20.57355V41.78897C321.73225 42.88943 320.84019 43.78151 319.73973 43.78151ZM219.68503 18.58102" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 43.78151H221.67755C220.57709 43.78151 219.68503 42.88943 219.68503 41.78897V20.57355C219.68503 19.4731 220.57709 18.58102 221.67755 18.58102H319.73973C320.84019 18.58102 321.73225 19.4731 321.73225 20.57355V41.78897C321.73225 42.88943 320.84019 43.78151 319.73973 43.78151ZM219.68503 18.58102"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-73.626" x="283.144 287.3134 293.72438 298.34205 303.16596 309.53208">16LEDs</tspan><tspan y="-62.339" x="270.838 273.63554 275.89506 278.22633 283.5165 289.99024 294.91279 298.97456 306.04905 310.9716 313.30287 317.77708 322.69963">(litwhenhigh)</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" d="M319.73973 12.67645H221.67755C220.57709 12.67645 219.68503 11.78438 219.68503 10.68393V-10.68393C219.68503-11.78438 220.57709-12.67645 221.67755-12.67645H319.73973C320.84019-12.67645 321.73225-11.78438 321.73225-10.68393V10.68393C321.73225 11.78438 320.84019 12.67645 319.73973 12.67645ZM219.68503-12.67645" fill="#ffffff"/>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M319.73973 12.67645H221.67755C220.57709 12.67645 219.68503 11.78438 219.68503 10.68393V-10.68393C219.68503-11.78438 220.57709-12.67645 221.67755-12.67645H319.73973C320.84019-12.67645 321.73225-11.78438 321.73225-10.68393V10.68393C321.73225 11.78438 320.84019 12.67645 319.73973 12.67645ZM219.68503-12.67645"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-42.073" x="256.393 259.9437 263.9427 268.01344 272.0752 276.90809 279.8939 283.44459 287.50636 291.98057 299.21644 303.2782 308.11109 313.40129 318.15345 320.4847 324.0354 328.72483 330.98435 335.29719">seven-segmentdisplay</tspan><tspan y="-30.785" x="277.02 279.6023 283.91514 287.76173 290.8103 293.14158 297.2123 303.5157 305.7752 310.19563 316.5169">(activelow)</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-191.779" x="129.324 134.07289 138.82178">clk</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M219.28653 155.90544H122.5805"/>
+<path transform="matrix(-1,-0,0,1,151.84006,46.091569)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(-1,-0,0,1,151.84006,46.091569)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-161.381" x="119.826 124.57488 129.32376 134.07265 138.82154">rst_n</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M219.28653 124.72418H122.5805"/>
+<path transform="matrix(-1,-0,0,1,151.84006,77.27283)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(-1,-0,0,1,151.84006,77.27283)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-129.417" x="129.324 134.07289 138.82178">btn</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M219.28653 93.54335H122.5805"/>
+<path transform="matrix(-1,-0,0,1,151.84006,108.45366)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(-1,-0,0,1,151.84006,108.45366)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-99.083" x="134.073 138.82189">sw</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M219.28653 62.36209H122.5805"/>
+<path transform="matrix(-1,-0,0,1,151.84006,139.63492)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(-1,-0,0,1,151.84006,139.63492)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-73.205" x="91.333 96.08189 100.83077 105.57966 115.07743 119.82632 124.5752 129.3241 134.07299 138.82187">led,led_t,</tspan><tspan y="-61.918" x="105.58 110.32889 115.077777 119.82666 124.57555 129.32444 134.07332 138.8222">led_halt</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M119.45375 31.18126H216.15976"/>
+<path transform="matrix(1,0,0,-1,241.7102,170.81575)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(1,0,0,-1,241.7102,170.81575)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.64102)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-37.559" x="129.324 134.07289 138.82178">seg</tspan></text>
+<path transform="matrix(1,0,0,-1,27.405,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-dasharray="2.9888,1.99254" stroke-linejoin="round" fill="none" stroke="#006c80" d="M119.45375 0H216.15976"/>
+<path transform="matrix(1,0,0,-1,241.7102,201.99701)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z" fill="#006c80"/>
+<path transform="matrix(1,0,0,-1,241.7102,201.99701)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#006c80" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 240.641)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-29.146" x="175.459 177.53124 181.82712 185.44554 189.056 191.88539 194.59523 198.26148 204.47815 206.55039 212.83879">invertedina</tspan><tspan y="-19.397" x="172.984 177.08063 181.06569 184.8993 187.67292 191.89707 194.55112 197.70728 201.92346 205.5897 209.00888 211.08112 213.65546 215.72769">board-specific</tspan><tspan y="-9.649" x="190.634 193.34384 197.3289">top</tspan></text>
+</svg>
+</div><figcaption><span class="num">Figure F.1</span>The generic ports of a board top and the Nexys A7 resources to which the board profile assigns them. The reset uses the CPU RESET button, which is low while pressed like <code>rst_n</code>. The seven-segment display is active low, so a board-specific top inverts its signals; no supplied board top drives it.</figcaption></figure><p><a href="#tab:appf-ports" class="xref">Table F.1</a> lists the board tops supplied with the laboratories and what each needs from the board. The laboratories of Chapters 7 and 8 (<a href="../appendix-l/#sec:lab-storage" class="xref">Sections L.7</a> and <a href="../appendix-l/#sec:lab-counters" class="xref">L.8</a>) ask you to write the top yourself, with the same generic names. In the table, <code>led_t</code> and <code>led_halt</code> of the Chapter 12 top are further LEDs, so that top needs 15 of them. The table is generated from the board tops themselves, and the same script checks that every port has a generic name and that each top fits the counts of <a href="#tab:appf-board" class="xref">Table F.2</a>: at most 12 switches and 15 LEDs are needed, and the board has 16 of each.</p>
+<figure class="table" id="tab:appf-ports"><figcaption><span class="num">Table F.1</span>The supplied board tops (module <code>labNN_board_top</code> for the laboratory of Chapter NN): generic ports, the board resources they need and their clock-derived defaults at the Nexys A7 clock of 100 MHz.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Section</th>
+<th style="text-align: left;">Inputs</th>
+<th style="text-align: left;">Outputs</th>
+<th style="text-align: left;">Resources</th>
+<th style="text-align: left;">Defaults</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-logic-functions" class="xref">L.2</a></td>
+<td style="text-align: left;"><code>sw[2:0]</code></td>
+<td style="text-align: left;"><code>led[3:0]</code></td>
+<td style="text-align: left;">3 switches, 4 LEDs</td>
+<td style="text-align: left;">no clock</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-minimisation" class="xref">L.3</a></td>
+<td style="text-align: left;"><code>sw[3:0]</code></td>
+<td style="text-align: left;"><code>led[3:0]</code></td>
+<td style="text-align: left;">4 switches, 4 LEDs</td>
+<td style="text-align: left;">no clock</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-hdl" class="xref">L.4</a></td>
+<td style="text-align: left;"><code>sw[5:0]</code></td>
+<td style="text-align: left;"><code>led[3:0]</code></td>
+<td style="text-align: left;">6 switches, 4 LEDs</td>
+<td style="text-align: left;">no clock</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-blocks" class="xref">L.5</a></td>
+<td style="text-align: left;"><code>sw[6:0]</code></td>
+<td style="text-align: left;"><code>led[11:0]</code></td>
+<td style="text-align: left;">7 switches, 12 LEDs</td>
+<td style="text-align: left;">no clock</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-arith" class="xref">L.6</a></td>
+<td style="text-align: left;"><code>sw[11:0]</code></td>
+<td style="text-align: left;"><code>led[6:0]</code></td>
+<td style="text-align: left;">12 switches, 7 LEDs</td>
+<td style="text-align: left;">no clock</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-fsm" class="xref">L.9</a></td>
+<td style="text-align: left;"><code>clk</code>, <code>rst_n</code>, <code>sw[3:0]</code>, <code>btn</code></td>
+<td style="text-align: left;"><code>led[3:0]</code></td>
+<td style="text-align: left;">clock, reset button, 1 push button, 4 switches, 4 LEDs</td>
+<td style="text-align: left;">tick 1 ms, debounce 8 ms</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-mem" class="xref">L.10</a></td>
+<td style="text-align: left;"><code>clk</code>, <code>rst_n</code>, <code>sw[7:0]</code>, <code>btn</code></td>
+<td style="text-align: left;"><code>led[7:0]</code></td>
+<td style="text-align: left;">clock, reset button, 1 push button, 8 switches, 8 LEDs</td>
+<td style="text-align: left;">tick 1 ms, debounce 8 ms</td>
+</tr>
+<tr>
+<td style="text-align: left;"><a href="../appendix-l/#sec:lab-sap" class="xref">L.12</a></td>
+<td style="text-align: left;"><code>clk</code>, <code>rst_n</code>, <code>btn</code></td>
+<td style="text-align: left;"><code>led[7:0]</code>, <code>led_t[5:0]</code>, <code>led_halt</code></td>
+<td style="text-align: left;">clock, reset button, 1 push button, 15 LEDs</td>
+<td style="text-align: left;">one step per 0.5 s</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:appf-board">
+<h2><span class="num">F.2</span>Nexys A7 variants and board resources</h2>
+<p>The Nexys A7 is built around an AMD Artix 7 FPGA and was sold in two variants, the Nexys A7-100T and the Nexys A7-50T. They differ only in the size of the FPGA part [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 5]. Digilent has retired the 50T variant; the 100T remains in production [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 1]. A bitstream is built for one FPGA part, and the manual notes that the FPGA rejects a bitstream built for another device [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 7]; select the part printed in <a href="#tab:appf-board" class="xref">Table F.2</a> for your board when you create the project.</p>
+<p><a href="#tab:appf-board" class="xref">Table F.2</a> collects the resources that the laboratories use. Each value was read on the page given in the last column. The audio, video, sensor, network and DDR2 memory devices of the board serve no laboratory of this book and are left out.</p>
+<figure class="table" id="tab:appf-board"><figcaption><span class="num">Table F.2</span>The Nexys A7 resources used by the laboratories, with the page of the reference manual [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>] on which each value was read.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Resource</th>
+<th style="text-align: left;">Value on the board</th>
+<th style="text-align: right;">Page</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">FPGA part</td>
+<td style="text-align: left;">Nexys A7-100T: XC7A100T-1CSG324C; Nexys A7-50T (retired): XC7A50T-1CSG324I</td>
+<td style="text-align: right;">1, 5</td>
+</tr>
+<tr>
+<td style="text-align: left;">Clock</td>
+<td style="text-align: left;">one crystal oscillator, 100 MHz</td>
+<td style="text-align: right;">9</td>
+</tr>
+<tr>
+<td style="text-align: left;">Slide switches</td>
+<td style="text-align: left;">16; each gives a constant high or low, set by its position</td>
+<td style="text-align: right;">3, 14</td>
+</tr>
+<tr>
+<td style="text-align: left;">Push buttons</td>
+<td style="text-align: left;">5, in a plus sign; low at rest, high while pressed</td>
+<td style="text-align: right;">13–14</td>
+</tr>
+<tr>
+<td style="text-align: left;">CPU RESET button</td>
+<td style="text-align: left;">1; high at rest, low while pressed</td>
+<td style="text-align: right;">14</td>
+</tr>
+<tr>
+<td style="text-align: left;">LEDs</td>
+<td style="text-align: left;">16; an LED lights when its pin is driven high</td>
+<td style="text-align: right;">3, 14</td>
+</tr>
+<tr>
+<td style="text-align: left;">Seven-segment display</td>
+<td style="text-align: left;">8 digits (two four-digit common-anode displays); segment lines CA–CG and DP shared by all digits; digit enables AN0–AN7; segments and enables both active low; every digit to be refreshed once every 1 – 16 ms</td>
+<td style="text-align: right;">14–15</td>
+</tr>
+<tr>
+<td style="text-align: left;">Configuration</td>
+<td style="text-align: left;">over the USB-JTAG port (J6, marked PROG) at any time the board is on; or, chosen by jumper JP1, from the Quad-SPI flash, a microSD card or a USB memory stick; the configuration is lost when power is removed; the DONE LED lights after a successful configuration</td>
+<td style="text-align: right;">6–7</td>
+</tr>
+<tr>
+<td style="text-align: left;">Power</td>
+<td style="text-align: left;">from the USB port or an external supply of 4.5 – 5.5 V, chosen by jumper JP3</td>
+<td style="text-align: right;">3, 5</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>Active levels.</strong>  Three of the generic ports match the board directly. An LED lights when its pin is high, so a <span class="sans-serif">1</span> on <code>led</code> lights it. A push button reads high while pressed, which is the sense of <code>btn</code> in the laboratories. The CPU RESET button reads low while pressed [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 14], which is the sense of <code>rst_n</code>, so it is the natural button for the reset.</p>
+<p>The seven-segment display does not match. The converter <code>hex7seg</code> of Chapter 5 (<a href="../chapter-05/#lst:hex7seg" class="xref">Listing 5.7</a>) drives its segments active high, with <code>seg[6]</code> for segment a down to <code>seg[0]</code> for segment g. On the Nexys A7 the segment lines CA to CG belong to segments a to g, and they and the digit enables are all active low [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 14]. A board-specific top must therefore invert the seven segment signals (CA from <code>seg[6]</code>, through CG from <code>seg[0]</code>) and drive one digit enable low at a time. Because all eight digits share the segment lines, showing different values on several digits needs a scanning controller that visits every digit within the refresh period of <a href="#tab:appf-board" class="xref">Table F.2</a> [<a href="../references/#ref-digilent-nexysa7-rm" class="cite">28</a>, p. 15]. None of the supplied board tops drives the display.</p>
+</section>
+<section id="sec:appf-clocks">
+<h2><span class="num">F.3</span>Clocks and inputs</h2>
+<p>Every clocked board top in <a href="#tab:appf-ports" class="xref">Table F.1</a> runs on one clock, the board’s 100 MHz oscillator on <code>clk</code>. Nothing in the design is clocked from a divided clock, a button or a switch. Where something must happen slowly, a prescaler (<a href="../chapter-08/#def:prescaler" class="xref">Definition 8.7</a>) counts clock cycles and gives a one-cycle enable pulse, as <a href="../chapter-08/#sec:timers" class="xref">Section 8.6</a> describes.</p>
+<p>Switches and buttons change at any moment, with no relation to the clock, and a button’s contacts bounce. The board tops of Chapters 9 and 10 therefore pass <code>btn</code> through the synchroniser of <a href="../chapter-07/#sec:sync-design" class="xref">Section 7.8</a>, the debouncer of <a href="../chapter-08/#sec:timers" class="xref">Section 8.6</a> and an edge detector, which turns each press into a single one-cycle pulse. The switch bits they use are synchronised as well. The Chapter 12 top only synchronises <code>btn</code>, which restarts the program.</p>
+<p>Three parameters set the timing, each as a number of clock cycles. For a clock of frequency <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub></math>,</span> a time <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>t</mi></math> takes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>=</mo><msub><mi>f</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub><mi>t</mi></mrow></math> cycles:</p>
+<ul>
+<li><p><code>TICK_CYCLES</code> (Chapters 9 and 10): the prescaler’s period. The default, 100 000, gives a 1 ms tick at 100 MHz.</p></li>
+<li><p><code>DEB_TICKS</code> (Chapters 9 and 10): the debounce time in ticks. The default, 8, gives 8 ms.</p></li>
+<li><p><code>STEP_CYCLES</code> (Chapter 12): the clock cycles per T-state. The default, 50 000 000, gives one T-state every 0.5 s at 100 MHz: two a second, the rate of the laboratory (<a href="../appendix-l/#sec:lab-sap" class="xref">Section L.12</a>).</p></li>
+</ul>
+<p>The comments of the Chapter 9, 10 and 12 tops state the 100 MHz assumption, and the script that generates <a href="#tab:appf-ports" class="xref">Table F.1</a> checks it against <a href="#tab:appf-board" class="xref">Table F.2</a>.</p>
+</section>
+<section id="sec:appf-other-board">
+<h2><span class="num">F.4</span>Adapting the labs to another FPGA board</h2>
+<p>The laboratories run on another FPGA board without any change to the modules you write or to the testbenches, since neither names a board. What changes is the board profile, and at most the board-specific top. To adapt the laboratories:</p>
+<ol>
+<li><p>From the board’s own reference manual, read the values that <a href="#tab:appf-board" class="xref">Table F.2</a> gives for the Nexys A7: the FPGA part, the clock frequency, the numbers of switches, buttons and LEDs, and the active level of each. Note the page of every value.</p></li>
+<li><p>Compare the counts with the Resources column of <a href="#tab:appf-ports" class="xref">Table F.1</a>. The largest needs are 12 switches (Chapter 6) and 15 LEDs (Chapter 12). A board with fewer can show a part of the outputs through its own board top; your modules stay as they are.</p></li>
+<li><p>Write the profile: a constraints file that assigns every generic port of the board top to a pin, with the I/O standard of that pin’s bank, taken from the board’s manual.</p></li>
+<li><p>Recompute the timing parameters of <a href="#sec:appf-clocks" class="xref">Section F.3</a> for the new clock and give them to the board top as its parameter values. With a 50 MHz clock, for example, <code>TICK_CYCLES</code> becomes 50 000 and two T-states a second need a <code>STEP_CYCLES</code> of 25 000 000; <code>DEB_TICKS</code> counts ticks and stays at 8.</p></li>
+<li><p>Where the board’s LEDs, buttons or reset are active at the other level, invert them in the board-specific top, never in your modules.</p></li>
+</ol>
+<p>Then follow the design flow of <a href="../appendix-e/#app:similera" class="xref">Appendix E</a> with the new part selected.</p>
+</section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-e/"><span>Previous</span>Appendix E. Companion software and materials</a><a class="next" rel="next" href="../appendix-g/"><span>Next</span>Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,797 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : Switch and Lamp · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.sl .board{display:grid;gap:.25rem}.sl-tier a{color:var(--ice)}.sl-stair{display:block;margin-top:.35rem}.sl-switches{display:flex;flex-wrap:wrap;gap:.75rem;margin-top:1.25rem}.sl-sw{min-width:5.5rem;min-height:2.75rem;display:grid;grid-template-columns:auto 1fr;align-items:center;gap:.55rem;padding:.5rem .8rem;border:2px solid var(--ivory);border-radius:3px;background:transparent;color:var(--ivory);font:650 var(--s0)/1.2 var(--font);cursor:pointer;text-align:left}.sl-sw svg{width:1.4rem;height:2.6rem}.sl-sw circle{transition:cy .15s ease}.sl-st{display:block;font-weight:500;font-size:var(--s-1)}.sl-sw[aria-pressed="true"]{background:var(--ivory);color:var(--navy)}.sl-lamp{display:flex;align-items:center;gap:1rem;margin-top:1rem}.sl-lamp svg{width:6rem;height:6rem;flex:none}.sl-lamp-word{margin:0;font-size:var(--s2);font-weight:750}.sl-ray{stroke:var(--gold);transition:opacity .25s ease}.sl-bulb-on{fill:var(--gold);stroke:var(--ivory)}.sl-bulb-off{fill:var(--night);stroke:var(--ivory)}.sl-seen-h{margin:1.25rem 0 .4rem;font-size:var(--s0)}.sl-table{width:100%;border-collapse:collapse;font-size:var(--s-1);font-variant-numeric:tabular-nums}.sl-table th,.sl-table td{text-align:left;padding:.3rem .5rem;border-bottom:1px solid var(--on-dark-line)}.sl-table td.q{color:var(--on-dark-muted)}.sl-table tr.is-now td{font-weight:750}.sl-now{color:var(--ice)}.sl-cap{caption-side:top;text-align:left;color:var(--on-dark-muted);padding-bottom:.4rem}.sl-build{margin-top:1rem}.sl-build-t td{vertical-align:middle}.sl-cell{min-width:6rem;min-height:2.75rem;display:inline-flex;align-items:center;gap:.45rem;padding:.25rem .7rem;border:2px solid var(--ivory);border-radius:3px;background:transparent;color:var(--ivory);font:650 var(--s-1)/1.2 var(--font);cursor:pointer}.sl-cell[aria-pressed="true"]{border-width:4px}.sl-mini{width:1.6rem;height:1.6rem;flex:none}.sl-say{margin:0 0 1rem}.sl-say .status{margin:0;max-width:none;color:var(--ivory)}.sl-say a{color:var(--ice)}.sl-msg{padding:.6rem 1rem .6rem 2.4rem;border-left:4px solid var(--ice);background:var(--night);color:var(--ivory)}.sl-msg.is-yes{border-left-color:var(--gold)}.sl-msg.is-not{border-left:6px double var(--ice)}.sl-msg p{margin:0 0 .3rem}.sl-msg .sl-lead{font-size:var(--s1);font-weight:700}.sl-msg .why-l{margin:0}.sl-msg:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}.sl-cards-h{margin:0 0 .5rem;font-size:var(--s0);font-weight:700}.sl-cards{display:grid;gap:.6rem;margin:0 0 1rem;padding:0;list-style:none}.sl-card{width:100%;min-height:3.25rem;text-align:left;padding:.65rem .9rem;border:2px solid var(--accent);border-radius:0;background:var(--paper);color:var(--ink);font:600 var(--s0)/1.3 var(--font);cursor:pointer}.sl-name{display:block;font-weight:800;letter-spacing:.02em}.sl-plain{display:block;font-weight:500;font-size:var(--s-1);color:var(--muted)}.sl-card.is-tried{border-style:dashed;color:var(--muted)}.sl-card.is-right{background:var(--accent);color:var(--paper);border-width:4px}.sl-card.is-right .sl-plain{color:var(--paper)}.sl-card[aria-disabled="true"]{cursor:default}.sl-tools{margin-top:0;margin-bottom:1.5rem}@media (prefers-reduced-motion:no-preference){.sl-sw:active,.sl-cell:active,.sl-card:not([aria-disabled="true"]):active{transform:translate(2px,2px)}}@media (prefers-reduced-motion:reduce){.sl-ray,.sl-sw circle{transition:none}}.sl-sw,.sl-cell,.sl-card{border-radius:0}.sl-sw[aria-pressed="true"]{box-shadow:0 .25rem 0 var(--night)}.sl-card.is-right{box-shadow:.1875rem .1875rem 0 var(--navy)}@media (forced-colors:active){.sl-sw,.sl-card,.sl-cell{border-color:ButtonText}.sl-sw[aria-pressed="true"],.sl-card.is-right{background:Canvas;color:CanvasText;border-width:5px}.sl-cell[aria-pressed="true"]{border-width:5px}.sl-ray{stroke:CanvasText}.sl-bulb-on{fill:CanvasText;stroke:CanvasText}.sl-bulb-off{fill:Canvas;stroke:CanvasText}.sl-msg{border-left-color:CanvasText}}.sl-tier a,.hint a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.sl .board{grid-template-columns:minmax(0,1fr)}.sl-seen,.sl-build{overflow-x:auto}@media (max-width:20rem){.sl-table th,.sl-table td{padding:.25rem .3rem}.sl-sw{min-width:4.5rem;padding-inline:.5rem}.sl-lamp svg{width:4rem;height:4rem}.sl-cell{min-width:4.5rem}}.sl [hidden]{display:none !important}.sl-left,.sl-right{display:contents}.sl .sl-seen-h,.sl .sl-seen{order:2}@media (min-width:64rem) and (orientation:landscape){.layout.sl{grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:1rem 1.75rem}.sl .board{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 clamp(1rem,2vw,2rem);align-items:start}.sl .board > .level-row,.sl .board > .goal{grid-column:1 / -1}.sl-left,.sl-right{display:block;min-width:0}.sl .board .sub{margin-top:.2rem}.sl-switches{margin-top:clamp(.5rem,2vh,1.5rem);gap:.6rem}.sl-sw{min-width:5.25rem;padding:.35rem .7rem;font-size:var(--s1)}.sl-sw svg{width:clamp(1.2rem,2.6vh,1.8rem);height:clamp(2.4rem,6.5vh,4rem)}.sl-lamp{margin-top:clamp(.4rem,1.8vh,1.4rem);gap:1rem}.sl-lamp svg{width:clamp(4rem,13vh,8.5rem);height:clamp(4rem,13vh,8.5rem)}.sl-say{margin-bottom:clamp(.5rem,1.6vh,1.25rem)}.sl .board.is-plain{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}.sl .board.is-plain .sl-switches{margin-top:clamp(.75rem,3.5vh,2.5rem);gap:.75rem;flex-wrap:nowrap}.sl .board.is-plain .sl-sw{min-width:0;flex:0 1 7rem;padding:.5rem .75rem;font-size:var(--s2)}.sl .board.is-plain .sl-sw svg{width:clamp(1.4rem,3.4vh,2.2rem);height:clamp(2.8rem,9vh,5rem)}.sl .board.is-plain .sl-lamp{margin-top:clamp(.75rem,3.5vh,2.5rem)}.sl .board.is-plain .sl-lamp svg{width:clamp(5rem,23vh,12rem);height:clamp(5rem,23vh,12rem)}.sl .board.is-plain .sl-lamp-word{font-size:var(--s3)}.sl .board.is-build{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.sl-build-t:not(:has(tbody tr:nth-child(5))) .sl-cell{min-height:clamp(2.75rem,9vh,5rem);min-width:8rem;font-size:var(--s0)}.sl-build-t:not(:has(tbody tr:nth-child(5))) .sl-mini{width:clamp(1.6rem,5vh,3rem);height:clamp(1.6rem,5vh,3rem)}.sl-build-t:not(:has(tbody tr:nth-child(5))) td{font-size:var(--s0)}.sl-seen-h{margin:.1rem 0 .25rem}.sl-table th,.sl-table td{padding:clamp(.05rem,.45vh,.3rem) .5rem}.sl-cap{padding-bottom:.2rem;line-height:1.35}.sl-build{margin-top:0}.sl-build-t td{padding-block:0}.sl-msg{padding:.4rem .85rem .4rem 2.4rem;line-height:1.38}.sl-msg p{margin-bottom:.2rem}.sl-msg .sl-lead{font-size:clamp(var(--s0),2.4vh,var(--s1))}.sl-cards{grid-template-columns:minmax(0,1fr);gap:clamp(.4rem,1vh,.7rem);margin-bottom:clamp(.5rem,1.6vh,1.25rem)}.sl-cards:has(.sl-name){grid-template-columns:repeat(2,minmax(0,1fr))}.sl-card{min-height:clamp(2.75rem,6.2vh,4rem);padding:.3rem .9rem;line-height:1.25;font-size:var(--s1)}.sl-cards:has(.sl-name) .sl-card{min-height:2.75rem;font-size:var(--s0)}.sl-tools{margin-bottom:clamp(.4rem,1.2vh,1rem)}.sl .hint{margin-bottom:clamp(.4rem,1.2vh,1rem)}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-switch-and-lamp" viewBox="0 0 16 16"><path fill="#FFFBF0" d="M1 3h4v1h-4zM10 3h4v1h-4zM0 4h1v8h-1zM5 4h1v8h-1zM9 4h1v1h-1zM14 4h1v1h-1zM8 5h1v4h-1zM15 5h1v4h-1zM9 9h1v1h-1zM14 9h1v1h-1zM10 10h1v1h-1zM13 10h1v1h-1zM10 11h4v2h-4zM1 12h4v1h-4zM11 13h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM1 5h4v2h-4zM2 7h2v1h-2z"/><path fill="#FFCE44" d="M10 4h4v1h-4zM9 5h1v2h-1zM11 5h4v2h-4zM9 7h6v2h-6zM10 9h4v1h-4zM11 10h2v1h-2z"/><path fill="#FFFBF0" d="M10 5h1v2h-1z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp"/></svg><span class="mark-t"><span class="mark-sep"> : </span>Switch and Lamp</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">A lamp follows a hidden rule. Flip the switches, watch the lamp, then pick the card that says what it does.</p><noscript><div class="nojs"><p>Two switches. With both up the lamp is off; with one up it is on. The rule: on when they differ.</p><ul><li><a href="../../read/chapter-02/#sec:more-gates">Section 2.4: NAND, NOR, XOR and XNOR</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">(function (root) {
+'use strict';
+var LETTERS = ['A', 'B', 'C'];
+function sw(k, n, i) { return (k >> (n - 1 - i)) & 1; }
+function flip(k, n, i) { return k ^ (1 << (n - 1 - i)); }
+function lamp(fn, k) { return (fn >> k) & 1; }
+function fnOf(pred, n) {
+var m = 0, k, i, a;
+for (k = 0; k < (1 << n); k++) {
+a = [];
+for (i = 0; i < n; i++) a.push(sw(k, n, i));
+if (pred.apply(null, a)) m |= 1 << k;
+}
+return m;
+}
+function ups(a) { var s = 0; for (var i = 0; i < a.length; i++) s += a[i]; return s; }
+function args(f) { return function () { return f(Array.prototype.slice.call(arguments)); }; }
+function card(id, text, pred, n, name) {
+return { id: id, text: text, name: name || null, fn: fnOf(args(pred), n) };
+}
+var POOLS = {
+P2: [
+card('both', 'On only when both are up', function (x) { return x[0] && x[1]; }, 2),
+card('any', 'On when at least one is up', function (x) { return x[0] || x[1]; }, 2),
+card('differ', 'On when they differ', function (x) { return x[0] !== x[1]; }, 2),
+card('match', 'On when they match', function (x) { return x[0] === x[1]; }, 2),
+card('bothdown', 'On only when both are down', function (x) { return !x[0] && !x[1]; }, 2),
+card('offboth', 'Off only when both are up', function (x) { return !(x[0] && x[1]); }, 2),
+card('followA', 'Follows switch A', function (x) { return x[0]; }, 2),
+card('followB', 'Follows switch B', function (x) { return x[1]; }, 2),
+card('oppA', 'Opposite of switch A', function (x) { return !x[0]; }, 2),
+card('aNotB', 'On only when A is up and B is down', function (x) { return x[0] && !x[1]; }, 2)
+],
+P3: [
+card('all', 'On only when all three are up', function (x) { return ups(x) === 3; }, 3),
+card('any3', 'On when at least one is up', function (x) { return ups(x) >= 1; }, 3),
+card('two', 'On when at least two are up', function (x) { return ups(x) >= 2; }, 3),
+card('one', 'On when exactly one is up', function (x) { return ups(x) === 1; }, 3),
+card('exTwo', 'On when exactly two are up', function (x) { return ups(x) === 2; }, 3),
+card('odd', 'On when an odd number are up', function (x) { return ups(x) % 2 === 1; }, 3),
+card('alldown', 'On only when all three are down', function (x) { return ups(x) === 0; }, 3),
+card('offall', 'Off only when all three are up', function (x) { return ups(x) !== 3; }, 3),
+card('match3', 'On when all three match', function (x) { return x[0] === x[1] && x[1] === x[2]; }, 3),
+card('followA3', 'Follows switch A', function (x) { return x[0]; }, 3),
+card('aBorC', 'On when A is up and B or C is up', function (x) { return x[0] && (x[1] || x[2]); }, 3)
+],
+N2: [
+card('and2', 'On only when both are up', function (x) { return x[0] && x[1]; }, 2, 'AND'),
+card('or2', 'On when at least one is up', function (x) { return x[0] || x[1]; }, 2, 'OR'),
+card('xor2', 'On when they differ', function (x) { return x[0] !== x[1]; }, 2, 'XOR'),
+card('xnor2', 'On when they match', function (x) { return x[0] === x[1]; }, 2, 'XNOR'),
+card('nand2', 'Off only when both are up', function (x) { return !(x[0] && x[1]); }, 2, 'NAND'),
+card('nor2', 'On only when both are down', function (x) { return !x[0] && !x[1]; }, 2, 'NOR')
+],
+N3: [
+card('and3', 'On only when all three are up', function (x) { return ups(x) === 3; }, 3, 'AND'),
+card('or3', 'On when at least one is up', function (x) { return ups(x) >= 1; }, 3, 'OR'),
+card('xor3', 'On when an odd number are up', function (x) { return ups(x) % 2 === 1; }, 3, 'XOR'),
+card('vote3', 'On when at least two are up', function (x) { return ups(x) >= 2; }, 3, 'two-of-three vote'),
+card('nand3', 'Off only when all three are up', function (x) { return ups(x) !== 3; }, 3, 'NAND'),
+card('nor3', 'On only when all three are down', function (x) { return ups(x) === 0; }, 3, 'NOR')
+]
+};
+var POOL_N = { P2: 2, P3: 3, N2: 2, N3: 3 };
+var TIER_POOL = { plain: { 2: 'P2', 3: 'P3' }, named: { 2: 'N2', 3: 'N3' } };
+function findCard(pool, id) {
+for (var i = 0; i < POOLS[pool].length; i++) if (POOLS[pool][i].id === id) return POOLS[pool][i];
+return null;
+}
+function rulePhrase(c) {
+var t = c.text.charAt(0).toLowerCase() + c.text.slice(1);
+if (/^follows/.test(t)) return t;
+if (/^opposite/.test(t)) return 'is the ' + t;
+return 'is ' + t;
+}
+function quoted(c) { return c.text.charAt(0).toLowerCase() + c.text.slice(1); }
+function nameOf(fn, n) {
+var p = POOLS[TIER_POOL.named[n]];
+for (var i = 0; i < p.length; i++) if (p[i].fn === fn) return p[i].name;
+return null;
+}
+function displayName(name) { return name === 'two-of-three vote' ? 'the two-of-three vote' : name; }
+var LADDER = [
+{ key: '1', title: 'Both or one', pool: 'P2', cards: ['both', 'any'], secret: 'any', start: 0 },
+{ key: '2', title: 'Follow one', pool: 'P2', cards: ['both', 'any', 'followB'], secret: 'followB', start: 0 },
+{ key: '3', title: 'Differ', pool: 'P2', cards: ['both', 'any', 'differ'], secret: 'differ', start: 0 },
+{ key: '4', title: 'Lit at the start', pool: 'P2', cards: ['match', 'bothdown', 'offboth'], secret: 'match', start: 0 },
+{ key: '5', title: 'Mixed start', pool: 'P2', cards: ['differ', 'match', 'aNotB', 'followB'], secret: 'aNotB', start: 1 },
+{ key: '6', title: 'Three switches', pool: 'P3', cards: ['all', 'any3', 'two', 'exTwo'], secret: 'two', start: 0 },
+{ key: '7', title: 'Odd one out', pool: 'P3', cards: ['one', 'odd', 'any3', 'exTwo'], secret: 'odd', start: 0 },
+{ key: 'N1', title: 'Name it', pool: 'N2', cards: ['and2', 'or2', 'xor2', 'xnor2', 'nand2', 'nor2'], secret: 'xor2', start: 0 },
+{ key: 'N2', title: 'Name it', pool: 'N3', cards: ['and3', 'or3', 'xor3', 'vote3', 'nand3', 'nor3'], secret: 'vote3', start: 0 },
+{ key: 'N3', title: 'Staircase', build: true, sizes: [2, 3] }
+];
+var FALLBACK = { plain2: 2, plain3: 5, named2: 7, named3: 8 };
+function makeLevel(pool, ids, secretId, start, extra) {
+var cards = ids.map(function (id) { return findCard(pool, id); });
+var lv = { pool: pool, n: POOL_N[pool], tier: pool.charAt(0) === 'N' ? 'named' : 'plain', cards: cards,
+secret: ids.indexOf(secretId), start: start };
+if (extra) for (var k in extra) lv[k] = extra[k];
+return lv;
+}
+function ladderLevel(i) {
+var L = LADDER[i];
+if (L.build) return { build: true, key: L.key, title: L.title, sizes: L.sizes.slice(), tier: 'named' };
+return makeLevel(L.pool, L.cards, L.secret, L.start, { key: L.key, title: L.title });
+}
+function aliveAfter(lv, rows) {
+var s = lv.cards[lv.secret].fn, m = 0, c, j, ok;
+for (c = 0; c < lv.cards.length; c++) {
+ok = true;
+for (j = 0; j < rows.length; j++) if (lamp(lv.cards[c].fn, rows[j]) !== lamp(s, rows[j])) { ok = false; break; }
+if (ok) m |= 1 << c;
+}
+return m;
+}
+function popcount(m) { var c = 0; while (m) { m &= m - 1; c++; } return c; }
+function sure(cards, n, pos, alive) {
+var E = (1 << n) - 1, memo = {};
+function v(p, al, d) {
+if (popcount(al) <= 1) return [0, -1];
+if (d > E) return [99, -1];
+var key = p + ',' + al + ',' + d;
+if (memo[key]) return memo[key];
+var best = [99, -1], b, q, on, off, c, w, r1, r2;
+for (b = 0; b < n; b++) {
+q = p ^ (1 << b); on = 0; off = 0;
+for (c = 0; c < cards.length; c++) if ((al >> c) & 1) { if (lamp(cards[c].fn, q)) on |= 1 << c; else off |= 1 << c; }
+r1 = on ? v(q, on, d + 1)[0] : 0; r2 = off ? v(q, off, d + 1)[0] : 0;
+w = 1 + Math.max(r1, r2);
+if (w < best[0]) best = [w, n - 1 - b];
+}
+memo[key] = best;
+return best;
+}
+var r = v(pos, alive, 0);
+return { flips: r[0], first: r[1] };
+}
+function levelStats(lv) {
+var alive = aliveAfter(lv, [lv.start]);
+var s = sure(lv.cards, lv.n, lv.start, alive);
+return { fit: popcount(alive), sure: s.flips, walk: (1 << lv.n) - 1, first: s.first };
+}
+function meetsRules(lv) {
+var st = levelStats(lv);
+return st.fit >= 2 && st.sure >= 1 && (lv.n === 1 || st.sure < st.walk);
+}
+function xorshift32(seed) {
+var x = (seed >>> 0) || 0x9E3779B9;
+return function () { x ^= x << 13; x >>>= 0; x ^= x >>> 17; x ^= x << 5; x >>>= 0; return x; };
+}
+function generate(rng, tier, n, k) {
+var pool = TIER_POOL[tier][n], P = POOLS[pool], tries, idx, i, j, t, ids, lv, fns;
+for (tries = 0; tries < 200; tries++) {
+idx = [];
+for (i = 0; i < P.length; i++) idx.push(i);
+for (i = 0; i < k; i++) { j = i + (rng() % (idx.length - i)); t = idx[i]; idx[i] = idx[j]; idx[j] = t; }
+ids = []; fns = {};
+for (i = 0; i < k; i++) { ids.push(P[idx[i]].id); fns[P[idx[i]].fn] = 1; }
+if (Object.keys(fns).length !== k) continue;
+var secret = rng() % k, start = rng() % (1 << n);
+lv = makeLevel(pool, ids, ids[secret], start, { generated: true });
+if (meetsRules(lv)) return lv;
+}
+var fb = ladderLevel(FALLBACK[tier + n]);
+fb.fallback = true;
+return fb;
+}
+function setting(r, n) {
+var b = [], i, s = 0;
+for (i = 0; i < n; i++) { b.push(sw(r, n, i)); s += b[i]; }
+var w = function (v) { return v ? 'up' : 'down'; };
+if (s === 0 || s === n) return (n === 2 ? 'both ' : 'all three ') + w(b[0]);
+var parts = [];
+for (i = 0; i < n; i++) parts.push(LETTERS[i] + ' ' + w(b[i]));
+return 'switch ' + parts.slice(0, -1).join(', ') + ' and ' + parts[n - 1];
+}
+function onOff(v) { return v ? 'on' : 'off'; }
+function hamming(a, b) { return popcount(a ^ b); }
+function counterexample(lv, ci, recent) {
+var s = lv.cards[lv.secret].fn, w = lv.cards[ci].fn, i, r, best = -1, cur = recent[recent.length - 1];
+for (i = recent.length - 1; i >= 0; i--) if (lamp(s, recent[i]) !== lamp(w, recent[i])) return { row: recent[i], seen: true };
+for (r = 0; r < (1 << lv.n); r++) {
+if (recent.indexOf(r) >= 0 || lamp(s, r) === lamp(w, r)) continue;
+if (best < 0 || hamming(r, cur) < hamming(best, cur)) best = r;
+}
+return { row: best, seen: false };
+}
+function decider(lv, recent) {
+var s = lv.cards[lv.secret].fn, c, i, at, d, best = null;
+for (c = 0; c < lv.cards.length; c++) {
+if (c === lv.secret) continue;
+at = -1;
+for (i = 0; i < recent.length; i++) if (lamp(s, recent[i]) !== lamp(lv.cards[c].fn, recent[i])) { at = i; break; }
+var rank = at < 0 ? 1e9 : at;
+d = popcount(s ^ lv.cards[c].fn);
+if (!best || rank > best.rank || (rank === best.rank && d < best.d)) best = { card: c, rank: rank, d: d };
+}
+var ce = counterexample(lv, best.card, recent);
+if (best.rank < 1e9) {
+for (i = 0; i < recent.length; i++) if (lamp(s, recent[i]) !== lamp(lv.cards[best.card].fn, recent[i])) { ce = { row: recent[i], seen: true }; break; }
+}
+return { card: best.card, row: ce.row, seen: ce.seen };
+}
+function cap(t) { return t.charAt(0).toUpperCase() + t.slice(1); }
+function checkAnswer(lv, ci, recent) {
+var sec = lv.cards[lv.secret], lines = [];
+if (lv.cards[ci].fn === sec.fn) {
+var d = decider(lv, recent), rv = lv.cards[d.card];
+lines.push('Yes: the lamp ' + rulePhrase(sec) + '.');
+lines.push(d.seen ?
+'With ' + setting(d.row, lv.n) + ', the lamp was ' + onOff(lamp(sec.fn, d.row)) + '. That ruled out “' + quoted(rv) + '”.' :
+'With ' + setting(d.row, lv.n) + ', the lamp is ' + onOff(lamp(sec.fn, d.row)) + '. That rules out “' + quoted(rv) + '”.');
+var nm = nameOf(sec.fn, lv.n);
+if (nm) lines.push('This rule has a name: ' + displayName(nm) + '.');
+if (lv.n === 2 && nm === 'XOR') lines.push(STAIRCASE);
+return { ok: true, lines: lines, row: d.row, rival: d.card, seen: d.seen, name: nm };
+}
+var ce = counterexample(lv, ci, recent);
+lines.push('Not yet: with ' + setting(ce.row, lv.n) + ', the lamp is ' + onOff(lamp(sec.fn, ce.row)) + '.');
+lines.push('That card says ' + onOff(lamp(lv.cards[ci].fn, ce.row)) + '. Try another card, or flip again.');
+return { ok: false, lines: lines, row: ce.row, seen: ce.seen };
+}
+var STAIRCASE = 'A staircase lamp is one lamp that you can turn on or off from the bottom of the stairs and from the top.';
+var NUM = ['No', 'One', 'Two', 'Three', 'Four', 'Five', 'Six', 'Seven', 'Eight', 'Nine', 'Ten', 'Eleven'];
+function hint(lv, step, recent) {
+var alive = aliveAfter(lv, recent), k = popcount(alive), cur = recent[recent.length - 1];
+if (step === 1) {
+if (k <= 1) return { text: 'Only one card still fits what you have seen.' };
+return { text: NUM[k] + ' cards still fit what you have seen. Find a setting where they disagree.' };
+}
+if (step === 2) return { text: 'A rule is known only when you know the lamp for every setting.', why: 'sec:perfect-induction' };
+if (k <= 1) return { text: 'Only one card fits now. You can pick it.' };
+var s = sure(lv.cards, lv.n, cur, alive), q = flip(cur, lv.n, s.first), on = 0, c;
+for (c = 0; c < lv.cards.length; c++) if ((alive >> c) & 1 && lamp(lv.cards[c].fn, q)) on++;
+var split = on > 0 && on < k;
+return { text: 'Flip ' + LETTERS[s.first] + '. ' +
+(split ? (k === 2 ? 'Two of the cards disagree there.' : 'Cards that still fit disagree there.')
+: 'It is the first step of a sure path.'), flip: s.first };
+}
+function checkStaircase(mask, n) {
+var r, i;
+for (r = 0; r < (1 << n); r++) for (i = 0; i < n; i++) {
+var q = flip(r, n, i);
+if (lamp(mask, r) === lamp(mask, q)) {
+return { ok: false, row: r, sw: i, lines: [
+'Not yet: from ' + setting(r, n) + ', flipping ' + LETTERS[i] + ' leaves the lamp ' + onOff(lamp(mask, r)) + '.',
+'Flipping any one switch must change the lamp.'] };
+}
+}
+var nm = nameOf(mask, n);
+return { ok: true, name: nm, lines: [
+'Yes: flipping any one switch changes the lamp.',
+nm ? 'This rule has a name: ' + nm + '.' : 'This rule is the opposite of XOR: on when an even number are up.',
+n === 2 ? 'XOR and XNOR both pass. Which one you get depends on the lamp with both down.'
+: 'XOR and its opposite both pass. Which one you get depends on the lamp with all three down.'] };
+}
+var API = {
+LETTERS: LETTERS, POOLS: POOLS, POOL_N: POOL_N, LADDER: LADDER, STAIRCASE: STAIRCASE,
+sw: sw, flip: flip, lamp: lamp, setting: setting, rulePhrase: rulePhrase, nameOf: nameOf,
+ladderLevel: ladderLevel, makeLevel: makeLevel, aliveAfter: aliveAfter, sure: sure, levelStats: levelStats,
+meetsRules: meetsRules, generate: generate, xorshift32: xorshift32, counterexample: counterexample,
+checkAnswer: checkAnswer, hint: hint, checkStaircase: checkStaircase, popcount: popcount
+};
+if (typeof module === 'object' && module.exports) module.exports = API;
+else root.SwitchLampLogic = API;
+}(this));
+var SwitchLamp = (function () {
+'use strict';
+var G = SwitchLampLogic;
+var SVGNS = 'http://www.w3.org/2000/svg';
+var PREFIX = 'SL', VERSION = 1;
+var FAMILIES = [
+{ tier: 'plain', n: 2, k: 4 }, { tier: 'plain', n: 3, k: 4 },
+{ tier: 'named', n: 2, k: 6 }, { tier: 'named', n: 3, k: 6 }, { ladder: true }
+];
+var LADDER_FAMILY = 4;
+var WORD = ['no', 'one', 'two', 'three', 'four', 'five', 'six'];
+var CH2 = 'read/chapter-02/#';
+var WHY = {
+logic: { label: 'sec:logic-functions', line: 'A rule gives the lamp for every setting.', link: 'Section 2.1: logic functions and truth tables' },
+basic: { label: 'sec:not-and-or', line: 'Both, at least one, opposite: AND, OR and NOT.', link: 'Section 2.2: NOT, AND and OR' },
+more: { label: 'sec:more-gates', line: 'NAND, NOR, XOR, XNOR and the staircase lamp.', link: 'Section 2.4: NAND, NOR, XOR and XNOR' },
+same: { label: 'sec:perfect-induction', line: 'Two rules are the same only if every setting agrees.', link: 'Section 2.5.2: proof by perfect induction' },
+sop: { label: 'sec:canonical-sop', line: 'Writing a rule from its settings.', link: 'Section 2.6: minterms and the canonical sum of products' },
+vote: { label: 'wex:vote', line: 'The two-of-three vote.', link: 'Worked Example 2.6: a two-of-three vote' }
+};
+var S, R, shell, say, root;
+function href(key) { return root.getAttribute('data-root') + CH2 + WHY[key].label; }
+function el(t, p, c) { return shell.el(t, p, c); }
+function svg(tag, attrs, kids) {
+var n = document.createElementNS(SVGNS, tag);
+Object.keys(attrs || {}).forEach(function (k) { n.setAttribute(k, attrs[k]); });
+(kids || []).forEach(function (c) { n.appendChild(c); });
+return n;
+}
+function seedState(family, seed) {
+return (Math.imul(family * 1024 + seed + 1, 0x9E3779B1) >>> 0) || 1;
+}
+function shellRng(state) { var s = state; return function () { s = shell.prng(s); return s; }; }
+function puzzleFor(family, seed) {
+var p = { family: family, seed: seed };
+if (family === LADDER_FAMILY) { p.lv = G.ladderLevel(seed); p.number = seed + 1; }
+else { var f = FAMILIES[family]; p.lv = G.generate(shellRng(seedState(family, seed)), f.tier, f.n, f.k); }
+p.code = shell.encode(PREFIX, VERSION, family, seed);
+return p;
+}
+function nextPuzzle() {
+if (S.p.family === LADDER_FAMILY && S.p.seed + 1 < G.LADDER.length) return puzzleFor(LADDER_FAMILY, S.p.seed + 1);
+S.gen += 1;
+return puzzleFor(S.gen % 4, (S.gen * 389 + 17) % shell.SEEDS);
+}
+function load(p, announce) {
+S.p = p; S.solved = false; S.hintStep = 0; S.tried = {}; S.msg = null; S.stage = 0;
+var lv = p.lv;
+if (lv.build) { S.mask = 0; S.n = lv.sizes[0]; }
+else { S.pos = lv.start; S.recent = [lv.start]; S.first = [lv.start]; S.n = lv.n; }
+render(true);
+if (announce) say(levelLine() + '. ' + headline() + '.');
+}
+function levelLine() { return S.p.number ? shell.levelText(S.p.number, G.LADDER.length) : 'More puzzles'; }
+function headline() {
+var lv = S.p.lv, sw = WORD[S.n] + ' switches';
+if (lv.build) return 'Build a staircase lamp: ' + sw;
+return sw.charAt(0).toUpperCase() + sw.slice(1) + ', ' + WORD[lv.cards.length] + ' cards';
+}
+function tierOf(p) { return p.lv.build ? 2 : p.lv.tier === 'named' ? 1 : 0; }
+function skeleton() {
+R = {};
+R.level = el('p', { class: 'level' });
+R.goal = el('h2', { class: 'goal', id: 'sl-goal' });
+R.sub = el('p', { class: 'sub' });
+R.tierLine = el('p', { class: 'sub sl-tier' });
+R.switches = el('div', { class: 'sl-switches', role: 'group', 'aria-label': 'Switches' });
+R.lampWord = el('p', { class: 'sl-lamp-word' });
+R.lampSvg = svg('svg', { viewBox: '0 0 100 100', 'aria-hidden': 'true', focusable: 'false' });
+R.lamp = el('div', { class: 'sl-lamp' }, [R.lampSvg, R.lampWord]);
+R.status = el('p', { class: 'status' });
+R.msg = el('div', { class: 'sl-msg', tabindex: '-1', hidden: true });
+R.seenH = el('h3', { class: 'sl-seen-h', text: 'What you have seen' });
+R.seen = el('div', { class: 'sl-seen' });
+R.build = el('div', { class: 'sl-build' });
+R.code = el('p', { class: 'code' });
+R.board = el('section', { class: 'board px', 'aria-labelledby': 'sl-goal' }, [
+el('div', { class: 'level-row' }, [R.level, R.code]), R.goal,
+el('div', { class: 'sl-left' }, [R.sub, R.tierLine, R.switches, R.lamp]),
+el('div', { class: 'sl-right' }, [R.build, R.seenH, R.seen])]);
+R.cardsH = el('h2', { class: 'sl-cards-h', id: 'sl-cards-h', text: 'Pick the card that says what the lamp does' });
+R.cards = el('ul', { class: 'sl-cards', 'aria-labelledby': 'sl-cards-h' });
+R.hint = el('div', { class: 'hint', hidden: true });
+var W = shell.WORDS;
+R.hintBtn = el('button', { type: 'button', class: 'btn', text: W.hint, on: { click: onHint } });
+R.checkBtn = el('button', { type: 'button', class: 'btn', text: 'Check', on: { click: onCheck } });
+R.nextBtn = el('button', { type: 'button', class: 'btn', text: W.newPuzzle, on: { click: onNext } });
+R.againBtn = el('button', { type: 'button', class: 'btn', text: W.startAgain, on: { click: onAgain } });
+R.tools = el('div', { class: 'tools sl-tools' }, [R.checkBtn, R.hintBtn, R.againBtn, R.nextBtn]);
+R.why = el('section', { class: 'why', 'aria-labelledby': 'sl-why-h' });
+R.side = el('div', { class: 'side' }, [el('div', { class: 'sl-say' }, [R.status, R.msg]), R.cardsH, R.cards, R.hint, R.tools, R.why]);
+R.mode = shell.picker(W.mode, 'modes', [
+{ text: 'First puzzles', sub: 'No gate names needed.', on: function () { jump(0); } },
+{ text: 'Gate names', sub: 'AND, OR, XOR and more.', on: function () { jump(7); } },
+{ text: 'Build it', sub: 'Make a staircase lamp.', on: function () { jump(9); } }]);
+shell.clear(root);
+root.appendChild(R.mode.node);
+root.appendChild(el('div', { class: 'layout sl' }, [R.board, R.side]));
+say = shell.live(R.status);
+R.cardSync = shell.roving(R.cards, 'button.sl-card');
+R.buildSync = shell.roving(R.build, 'button.sl-cell');
+}
+function render(rebuild) {
+var lv = S.p.lv, build = !!lv.build;
+R.level.textContent = levelLine();
+R.code.textContent = shell.codeText(S.p.code);
+R.mode.set(tierOf(S.p));
+R.board.className = 'board px ' + ['is-plain', 'is-named', 'is-build'][tierOf(S.p)];
+R.goal.textContent = headline();
+R.sub.textContent = build ? 'Tap the lamp for each setting. Flipping any one switch must change the lamp.'
+: 'Flip the switches. Pick a card when you are sure.';
+shell.clear(R.tierLine);
+if (lv.tier === 'named' && !build) {
+R.tierLine.appendChild(el('a', { href: href('more'), text: 'Read section 2.4 first?' }));
+R.tierLine.appendChild(document.createTextNode(' These puzzles use gate names.'));
+}
+if (build) R.tierLine.appendChild(el('span', { class: 'sl-stair', text: G.STAIRCASE }));
+R.tierLine.hidden = !(lv.tier === 'named' || build);
+R.switches.hidden = build; R.lamp.hidden = build; R.seenH.hidden = build; R.seen.hidden = build;
+R.build.hidden = !build; R.cards.hidden = build; R.cardsH.hidden = build; R.hintBtn.hidden = build; R.checkBtn.hidden = !build;
+if (build) renderBuild(rebuild);
+else { renderSwitches(rebuild); renderLamp(); renderSeen(); if (rebuild) renderCards(); else markCards(); }
+renderHint(); renderMsg(); renderWhy();
+var done = S.solved, W = shell.WORDS;
+R.nextBtn.textContent = done ? (build && S.n === 2 ? 'Next: three switches' : W.nextPuzzle) : W.newPuzzle;
+R.nextBtn.className = done ? 'btn primary' : 'btn';
+shell.enable(R.checkBtn, !done);
+}
+function renderSwitches(rebuild) {
+if (rebuild || R.switches.children.length !== S.n) {
+shell.clear(R.switches);
+for (var i = 0; i < S.n; i++) {
+(function (i) {
+var knob = svg('circle', { cx: '10', cy: '32', r: '6', fill: 'currentColor' });
+var b = el('button', { type: 'button', class: 'sl-sw', on: { click: function () { onFlip(i); } } }, [
+svg('svg', { viewBox: '0 0 20 40', 'aria-hidden': 'true', focusable: 'false' }, [
+svg('rect', { x: '2', y: '2', width: '16', height: '36', rx: '8', fill: 'none', stroke: 'currentColor', 'stroke-width': '2' }),
+knob]),
+el('span', { class: 'sl-sw-t' }, [G.LETTERS[i], el('span', { class: 'sl-st' })])]);
+b._knob = knob;
+R.switches.appendChild(b);
+}(i));
+}
+}
+for (var j = 0; j < S.n; j++) {
+var b = R.switches.children[j], up = G.sw(S.pos, S.n, j) === 1;
+b.setAttribute('aria-pressed', up ? 'true' : 'false');
+b.setAttribute('aria-label', 'Switch ' + G.LETTERS[j] + ', ' + (up ? 'up' : 'down'));
+b.querySelector('.sl-st').textContent = up ? 'up' : 'down';
+b._knob.setAttribute('cy', up ? '12' : '28');
+}
+}
+function lampGlyph(target, on, small) {
+while (target.firstChild) target.removeChild(target.firstChild);
+if (on) {
+for (var a = 0; a < 360; a += 45) {
+target.appendChild(svg('line', { class: 'sl-ray', x1: '50', y1: '4', x2: '50', y2: '17', 'stroke-width': small ? '7' : '5',
+'stroke-linecap': 'round', transform: 'rotate(' + a + ' 50 50)' }));
+}
+target.appendChild(svg('circle', { class: 'sl-bulb-on', cx: '50', cy: '50', r: '24', 'stroke-width': '4' }));
+} else {
+target.appendChild(svg('circle', { class: 'sl-bulb-off', cx: '50', cy: '50', r: '26', 'stroke-width': small ? '9' : '7',
+'stroke-dasharray': small ? '12 7' : '11 6' }));
+}
+}
+function renderLamp() {
+var on = G.lamp(S.p.lv.cards[S.p.lv.secret].fn, S.pos) === 1;
+lampGlyph(R.lampSvg, on);
+R.lamp.className = 'sl-lamp ' + (on ? 'is-on' : 'is-off');
+R.lampWord.textContent = 'Lamp: ' + (on ? 'on' : 'off');
+}
+function renderSeen() {
+var lv = S.p.lv, n = S.n, fn = lv.cards[lv.secret].fn, named = lv.tier === 'named', i, r;
+var head = [];
+for (i = 0; i < n; i++) head.push(el('th', { scope: 'col', text: G.LETTERS[i] }));
+head.push(el('th', { scope: 'col', text: 'Lamp' }));
+var body = el('tbody');
+var rows = [];
+if (named) { for (r = 0; r < (1 << n); r++) rows.push(r); } else rows = S.first.slice();
+rows.forEach(function (r) {
+var seen = S.recent.indexOf(r) >= 0, cells = [], now = r === S.pos;
+for (var i = 0; i < n; i++) {
+var v = G.sw(r, n, i);
+cells.push(el('td', { text: named ? String(v) : (v ? 'up' : 'down') }));
+}
+cells.push(el('td', { class: seen ? null : 'q' }, [seen ? (named ? String(G.lamp(fn, r)) : (G.lamp(fn, r) ? 'on' : 'off')) : '?',
+now ? el('span', { class: 'sl-now', text: ' \u2190 now' }) : null]));
+body.appendChild(el('tr', { class: now ? 'is-now' : null, 'aria-current': now ? 'true' : null }, cells));
+});
+var cap = named ? 'Every setting; ? means not seen yet. 1 is up or on, 0 is down or off.' : 'Settings you have tried';
+shell.clear(R.seen);
+R.seen.appendChild(el('table', { class: 'sl-table' }, [el('caption', { class: named ? 'sl-cap' : 'vh', text: cap }),
+el('thead', {}, [el('tr', {}, head)]), body]));
+}
+function renderCards() {
+shell.clear(R.cards);
+S.p.lv.cards.forEach(function (c, i) {
+var kids = c.name ? [el('span', { class: 'sl-name', text: c.name === 'two-of-three vote' ? 'Two-of-three vote' : c.name }),
+el('span', { class: 'sl-plain', text: c.text })] : [c.text];
+R.cards.appendChild(el('li', {}, [el('button', { type: 'button', class: 'sl-card',
+on: { click: function () { onCard(i); } } }, kids)]));
+});
+R.cardSync();
+markCards();
+}
+function markCards() {
+var bs = R.cards.querySelectorAll('button.sl-card');
+for (var i = 0; i < bs.length; i++) {
+var right = S.solved && i === S.p.lv.secret, tried = !!S.tried[i];
+bs[i].className = 'sl-card' + (right ? ' is-right' : '') + (tried ? ' is-tried' : '');
+var note = right ? ' (right)' : tried ? ' (tried)' : '';
+var c = S.p.lv.cards[i];
+bs[i].setAttribute('aria-label', (c.name ? (c.name === 'two-of-three vote' ? 'Two-of-three vote' : c.name) + ': ' : '') + c.text + note);
+if (S.solved) bs[i].setAttribute('aria-disabled', 'true'); else bs[i].removeAttribute('aria-disabled');
+}
+}
+function renderBuild(rebuild) {
+var n = S.n, r, i;
+if (rebuild || R.build.querySelectorAll('button.sl-cell').length !== (1 << n)) {
+shell.clear(R.build);
+var head = [];
+for (i = 0; i < n; i++) head.push(el('th', { scope: 'col', text: G.LETTERS[i] }));
+head.push(el('th', { scope: 'col', text: 'Lamp (tap to change)' }));
+var body = el('tbody');
+for (r = 0; r < (1 << n); r++) {
+var cells = [];
+for (i = 0; i < n; i++) cells.push(el('td', { text: G.sw(r, n, i) ? 'up' : 'down' }));
+(function (r) {
+var g = svg('svg', { viewBox: '0 0 100 100', 'aria-hidden': 'true', focusable: 'false', class: 'sl-mini' });
+var b = el('button', { type: 'button', class: 'sl-cell', on: { click: function () { onCell(r); } } },
+[g, el('span', { class: 'sl-cell-t' })]);
+b._g = g;
+cells.push(el('td', {}, [b]));
+}(r));
+body.appendChild(el('tr', {}, cells));
+}
+R.build.appendChild(el('table', { class: 'sl-table sl-build-t' }, [
+el('caption', { class: 'sl-cap', text: 'Arrow keys move between lamps; Space or Enter changes one.' }),
+el('thead', {}, [el('tr', {}, head)]), body]));
+R.buildSync();
+}
+var bs = R.build.querySelectorAll('button.sl-cell');
+for (r = 0; r < bs.length; r++) {
+var on = G.lamp(S.mask, r) === 1;
+bs[r].setAttribute('aria-pressed', on ? 'true' : 'false');
+bs[r].setAttribute('aria-label', 'Lamp with ' + G.setting(r, n) + ': ' + (on ? 'on' : 'off'));
+bs[r].querySelector('.sl-cell-t').textContent = on ? 'on' : 'off';
+lampGlyph(bs[r]._g, on, true);
+}
+}
+function renderHint() {
+shell.clear(R.hint);
+if (S.solved) S.hintStep = 0;
+R.hint.hidden = !S.hintStep || S.p.lv.build;
+R.hintBtn.textContent = shell.WORDS.hint;
+shell.enable(R.hintBtn, S.hintStep < 3 && !S.solved);
+if (!S.hintStep || S.p.lv.build) return;
+var h = G.hint(S.p.lv, S.hintStep, S.recent);
+R.hint.appendChild(el('p', { class: 'step', text: 'Hint ' + S.hintStep + ' of 3' }));
+R.hint.appendChild(el('p', { text: h.text }));
+if (h.why) R.hint.appendChild(shell.whyLink(href('same'), WHY.same.link));
+}
+function renderMsg() {
+shell.clear(R.msg);
+R.msg.hidden = !S.msg;
+R.status.classList.toggle('vh', !!S.msg);
+if (!S.msg) return;
+R.msg.className = 'sl-msg msg ' + (S.msg.ok === true ? 'is-yes' : S.msg.ok === false ? 'is-not' : 'is-note');
+S.msg.lines.forEach(function (t, i) { R.msg.appendChild(el('p', { class: i === 0 ? 'sl-lead' : null, text: t })); });
+if (S.msg.why) R.msg.appendChild(shell.whyLink(href(S.msg.why), WHY[S.msg.why].link));
+}
+function whyKeys() {
+var lv = S.p.lv;
+if (lv.build) return ['more', 'sop', 'logic'];
+var keys = ['logic'];
+var nm = G.nameOf(lv.cards[lv.secret].fn, lv.n);
+if (lv.tier === 'named') keys.push('basic', 'more');
+else keys.push('basic');
+if (nm === 'two-of-three vote' || lv.cards.some(function (c) { return c.name === 'two-of-three vote'; })) keys.push('vote');
+keys.push('same');
+return keys;
+}
+function renderWhy() {
+var slot = shell.whySlot();
+if (slot) slot.appendChild(R.why);
+shell.clear(R.why);
+R.why.appendChild(el('h2', { id: 'sl-why-h', text: 'Why?' }));
+whyKeys().forEach(function (k) {
+R.why.appendChild(el('p', {}, [WHY[k].line + ' ', el('a', { href: href(k), text: WHY[k].link })]));
+});
+}
+function whyFor(fn, n) {
+var nm = G.nameOf(fn, n);
+if (nm === 'two-of-three vote') return 'vote';
+if (nm === 'XOR' || nm === 'XNOR' || nm === 'NAND' || nm === 'NOR') return 'more';
+if (nm === 'AND' || nm === 'OR') return 'basic';
+var p = G.POOLS[n === 2 ? 'P2' : 'P3'];
+for (var i = 0; i < p.length; i++) if (p[i].fn === fn && /^(Follows|Opposite)/.test(p[i].text)) return 'basic';
+return 'logic';
+}
+function onFlip(i) {
+S.pos = G.flip(S.pos, S.n, i);
+var k = S.recent.indexOf(S.pos);
+if (k >= 0) S.recent.splice(k, 1);
+S.recent.push(S.pos);
+if (S.first.indexOf(S.pos) < 0) S.first.push(S.pos);
+if (S.msg && S.msg.ok !== true) S.msg = null;
+render(false);
+var on = G.lamp(S.p.lv.cards[S.p.lv.secret].fn, S.pos);
+say(G.LETTERS[i] + ' ' + (G.sw(S.pos, S.n, i) ? 'up' : 'down') + '. Lamp ' + (on ? 'on' : 'off') + '.');
+}
+function onCard(i) {
+if (S.solved) return;
+var res = G.checkAnswer(S.p.lv, i, S.recent);
+if (res.ok) { S.solved = true; S.msg = { ok: true, lines: res.lines, why: whyFor(S.p.lv.cards[S.p.lv.secret].fn, S.n) }; }
+else { S.tried[i] = true; S.msg = { ok: false, lines: res.lines }; }
+render(false);
+say(res.lines[0]);
+R.msg.focus();
+}
+function onHint() {
+if (S.hintStep >= 3 || S.solved) return;
+S.hintStep += 1;
+renderHint();
+say('Hint ' + S.hintStep + ' of 3. ' + G.hint(S.p.lv, S.hintStep, S.recent).text);
+}
+function onCell(r) {
+if (S.solved) return;
+S.mask ^= 1 << r;
+S.msg = null;
+render(false);
+say('Lamp with ' + G.setting(r, S.n) + ': ' + (G.lamp(S.mask, r) ? 'on' : 'off') + '.');
+}
+function onCheck() {
+if (S.solved) return;
+var res = G.checkStaircase(S.mask, S.n);
+S.solved = res.ok;
+S.msg = { ok: res.ok, lines: res.lines, why: res.ok ? 'more' : null };
+render(false);
+say(res.lines[0]);
+R.msg.focus();
+}
+function onNext() {
+if (S.p.lv.build && S.solved && S.n === 2) {
+S.n = 3; S.mask = 0; S.solved = false; S.msg = null;
+render(true);
+say(headline() + '.');
+return;
+}
+load(nextPuzzle(), true);
+}
+function onAgain() { load(puzzleFor(S.p.family, S.p.seed), true); }
+function jump(i) { load(puzzleFor(LADDER_FAMILY, i), true); }
+function init(rootEl, api) {
+root = rootEl; shell = api;
+S = { gen: -1 };
+skeleton();
+var d = shell.decode(PREFIX, shell.fragment(), VERSION, FAMILIES.length), p = null, old = false;
+if (d && d.ok && (d.family !== LADDER_FAMILY || d.seed < G.LADDER.length)) p = puzzleFor(d.family, d.seed);
+else if (d && d.family >= 0) { old = true; p = d.family === LADDER_FAMILY ? puzzleFor(LADDER_FAMILY, 0) : puzzleFor(d.family, 0); }
+load(p || puzzleFor(LADDER_FAMILY, 0), false);
+if (old) { S.msg = { ok: null, lines: ['This code is from an earlier version. Here is a new puzzle of the same kind.'] }; renderMsg(); }
+}
+return { init: init };
+}());
+PlayShell.boot(SwitchLamp);</script></body></html>

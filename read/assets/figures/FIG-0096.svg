@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="349.389" height="143.418" viewBox="0 0 349.389 143.418">
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-131.787" x="28.281 31.20404 35.830694 41.102926 43.828706 46.626218 49.800317 52.974416 55.700197 60.255117 63.33955 67.89447 73.2743 78.57343 81.37094 85.9976">(a)little-endian</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M.00009 29.0553H31.18117V47.48047H.00009Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M.00009 29.0553H31.18117V47.48047H.00009Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.979" x="52.196 56.944887">5E</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M31.18135 29.0553H62.36243V47.48047H31.18135Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M31.18135 29.0553H62.36243V47.48047H31.18135Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.931" x="83.377 88.125888">2D</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M62.36261 29.0553H93.543689V47.48047H62.36261Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M62.36261 29.0553H93.543689V47.48047H62.36261Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-89.002" x="114.558 119.306888">91</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M93.54387 29.0553H124.724948V47.48047H93.54387Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M93.54387 29.0553H124.724948V47.48047H93.54387Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.931" x="145.739 150.48789">C4</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-115.846" x="42.251 49.48687 53.97006 57.520746 62.81091 66.361598 68.692859 73.167079 77.999958 80.331218 83.227359 85.55862 89.4052 93.718029 98.5509">mostsignificant</tspan><tspan y="-104.558" x="42.251 46.770055 51.30704 54.35561">byte</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000076293949 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-115.846" x="106.919 109.17853 113.240299 117.55312 121.10381 126.393978 129.94466 132.27591 136.75014 141.58303 143.91428 146.81041 149.14167 152.98824 157.30107 162.13396">leastsignificant</tspan><tspan y="-104.558" x="149.016 153.53507 158.07205 161.12062">byte</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-88.443" x="16.41 20.552468 24.865296 27.124823 31.93977">value</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M.00009-23.3858H31.18117V-4.9606287H.00009Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M.00009-23.3858H31.18117V-4.9606287H.00009Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="46.391 50.61223 54.833459 59.054689 63.275918">0x100</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M31.18135-23.3858H62.36243V-4.9606287H31.18135Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M31.18135-23.3858H62.36243V-4.9606287H31.18135Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="77.573 81.79423 86.01546 90.23669 94.45792">0x101</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M62.36261-23.3858H93.543689V-4.9606287H62.36261Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M62.36261-23.3858H93.543689V-4.9606287H62.36261Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="108.754 112.97523 117.19646 121.41769 125.638919">0x102</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M93.54387-23.3858H124.724948V-4.9606287H93.54387Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M93.54387-23.3858H124.724948V-4.9606287H93.54387Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="139.935 144.15622 148.37744 152.59867 156.81989">0x103</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000009536743 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-38.18" x="5.13 12.3658699 16.427639 23.663508 28.146698 31.464259">memory</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-131.94" x="209.698 212.83623 218.09053 223.36277 228.61707 231.41458 236.44472 239.52916 244.08408 249.4639 254.76303 257.56056 262.1872">(b)big-endian</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M181.41724 29.0553H212.59832V47.48047H181.41724Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M181.41724 29.0553H212.59832V47.48047H181.41724Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.979" x="233.613 238.3619">5E</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M212.5985 29.0553H243.77957V47.48047H212.5985Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M212.5985 29.0553H243.77957V47.48047H212.5985Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.931" x="264.794 269.5429">2D</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M243.77976 29.0553H274.96086V47.48047H243.77976Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M243.77976 29.0553H274.96086V47.48047H243.77976Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-89.002" x="295.975 300.72389">91</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M274.961 29.0553H306.1421V47.48047H274.961Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M274.961 29.0553H306.1421V47.48047H274.961Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-88.931" x="327.156 331.9049">C4</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-115.846" x="223.668 230.90387 235.38706 238.93775 244.2279 247.7786 250.10985 254.58408 259.41697 261.74824 264.64439 266.97566 270.82225 275.13508 279.96797">mostsignificant</tspan><tspan y="-104.558" x="223.668 228.18706 232.72405 235.77262">byte</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-115.846" x="288.336 290.59553 294.6573 298.97013 302.5208 307.811 311.3617 313.69297 318.16719 323.00007 325.33134 328.22749 330.55876 334.40534 338.71818 343.55107">leastsignificant</tspan><tspan y="-104.558" x="330.433 334.95207 339.48905 342.53764">byte</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .000015258789 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-88.443" x="197.827 201.96947 206.2823 208.54183 213.35677">value</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M181.41724-23.3858H212.59832V-4.9606287H181.41724Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M181.41724-23.3858H212.59832V-4.9606287H181.41724Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="227.809 232.03023 236.25145 240.47267 244.6939">0x100</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M212.5985-23.3858H243.77957V-4.9606287H212.5985Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M212.5985-23.3858H243.77957V-4.9606287H212.5985Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="258.99 263.2112 267.43244 271.65367 275.87489">0x101</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M243.77976-23.3858H274.96086V-4.9606287H243.77976Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M243.77976-23.3858H274.96086V-4.9606287H243.77976Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="290.171 294.3922 298.61344 302.83467 307.05589">0x102</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" d="M274.961-23.3858H306.1421V-4.9606287H274.961Z" fill="#e2e2e2"/>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M274.961-23.3858H306.1421V-4.9606287H274.961Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.03538" font-family="Source Code Pro, monospace"><tspan y="-20.967" x="321.352 325.5732 329.79444 334.01567 338.23689">0x103</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-38.18" x="186.548 193.78388 197.84564 205.08152 209.5647 212.87329">memory</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.49" x="52.196 56.944887">C4</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M109.13441 28.6568 18.46294-3.54213"/>
+<path transform="matrix(-.94229,.33463,.33463,.94229,61.63848,93.05426)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(-.94229,.33463,.33463,.94229,61.63848,93.05426)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.561" x="83.377 88.125888">91</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray="2.9888,2.9888" stroke-linejoin="round" fill="none" stroke="#000000" d="M77.95316 28.6568 48.858-2.33969"/>
+<path transform="matrix(-.68437,.7291,.7291,.68437,91.53497,91.08928)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(-.68437,.7291,.7291,.68437,91.53497,91.08928)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.49" x="114.558 119.306888">2D</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray=".79703,.99628" stroke-linejoin="round" fill="none" stroke="#000000" d="M46.7719 28.6568 75.86703-2.33969"/>
+<path transform="matrix(.68437,.7291,.7291,-.68437,115.89809,91.08928)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(.68437,.7291,.7291,-.68437,115.89809,91.08928)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.537" x="145.739 150.48789">5E</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray="2.9888,1.99254,.79703,1.99254" stroke-linejoin="round" fill="none" stroke="#000000" d="M15.59064 28.6568 106.26212-3.54213"/>
+<path transform="matrix(.94229,.33463,.33463,-.94229,145.79456,93.05426)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(.94229,.33463,.33463,-.94229,145.79456,93.05426)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.537" x="233.613 238.3619">5E</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M197.00778 28.6568V-1.51392"/>
+<path transform="matrix(0,1,1,0,238.36179,89.73981)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(0,1,1,0,238.36179,89.73981)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.49" x="264.794 269.5429">2D</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray="2.9888,2.9888" stroke-linejoin="round" fill="none" stroke="#000000" d="M228.18904 28.6568V-1.51392"/>
+<path transform="matrix(0,1,1,0,269.54304,89.73981)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(0,1,1,0,269.54304,89.73981)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.561" x="295.975 300.72389">91</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray=".79703,.99628" stroke-linejoin="round" fill="none" stroke="#000000" d="M259.3703 28.6568V-1.51392"/>
+<path transform="matrix(0,1,1,0,300.7243,89.73981)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(0,1,1,0,300.7243,89.73981)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 143.418)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-36.49" x="327.156 331.9049">C4</tspan></text>
+<path transform="matrix(1,0,0,-1,41.354,90.159)" stroke-width=".79703" stroke-linecap="round" stroke-dasharray="2.9888,1.99254,.79703,1.99254" stroke-linejoin="round" fill="none" stroke="#000000" d="M290.55158 28.6568V-1.51392"/>
+<path transform="matrix(0,1,1,0,331.90559,89.73981)" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<path transform="matrix(0,1,1,0,331.90559,89.73981)" stroke-width=".79703" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M3.90833 0 1.23637 1.08253 2.13235 0 1.23637-1.08253Z"/>
+<text fill="#405970" xml:space="preserve" transform="matrix(1 0 -0 1 .0000076293949 143.418)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-style="italic"><tspan y="-7.255" x="108.309 114.26267 118.87139 123.264919 125.60514 131.67539 136.07788 140.43555 143.14339 146.97203 152.49532 159.23804 163.5688 167.20915 171.0378 175.252 177.95984 182.56856 188.6388 193.04129 195.44428 198.15212 203.6754 209.62908 212.03206 214.7399 219.34862 221.7516 228.51226 235.0039 239.4064 243.76407 246.47191 252.54215 256.6846 260.57603 264.40467 271.18327 273.8911 278.49986 282.3285 284.73149 290.0844 294.47795 297.51756 301.94694 305.77558">wholebytesmove;thebitswithinabytekeeptheirorder</tspan></text>
+</svg>

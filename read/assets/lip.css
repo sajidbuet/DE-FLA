@@ -1,0 +1,60 @@
+/* Lip chapter-opening strip and its "What if?" panel (scripts/html/lip_strips.py, site/reader/lip.js).
+   Copyright (c) 2026 Sajid Muhaimin Choudhury. All rights reserved. */
+.lip-strip { margin: 0 0 2.2em; padding: 0.9rem; background: var(--bg); border: 1px solid var(--edge); border-radius: var(--site-rad); }
+.lip-strip [hidden] { display: none !important; }
+.lip-defs { position: absolute; width: 0; height: 0; overflow: hidden; }
+.lip-panels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1%; }
+.lip-panel { position: relative; overflow: hidden; aspect-ratio: 345 / 325; }
+.lip-panel svg { display: block; width: 100%; height: 100%; }
+.lip-strip figcaption { margin: 0.7rem 0 0.2rem; font: 1.02rem/1.4 var(--serif); color: var(--ink); text-align: center; }
+
+/* The fourth panel: a printed panel's size, centred below the three, and never so small that a drawn control is
+   under 44 px (--lip-min, computed per comic in lip_strips.py). */
+.lip-whatif { position: relative; grid-column: 1 / -1; width: min(100%, max(calc(97.8% / 3 * 330.71 / 345), var(--lip-min, 0px))); margin: 14px auto 8px; aspect-ratio: 42 / 40; }
+.lip-whatif > svg { display: block; width: 100%; height: 100%; }
+.lip-live { position: absolute; width: 1px; height: 1px; margin: 0; overflow: hidden; clip-path: inset(50%); }
+.lip-whatif button.hotspot { position: absolute; transform: translate(-50%, -50%); min-width: 44px; min-height: 44px; padding: 0; border: 0; background: transparent; cursor: pointer; }
+.lip-whatif button.hotspot:hover:not([aria-disabled="true"]),
+.lip-whatif button.hotspot:focus-visible { outline: 3px solid var(--sea-dark); outline-offset: -4px; box-shadow: inset 0 0 0 1px var(--bg); }
+.lip-whatif button.hotspot[data-action="doors"] { outline-offset: -2px; }
+.lip-whatif button.hotspot[aria-disabled="true"] { cursor: default; background: color-mix(in srgb, var(--bg) 50%, transparent); }
+
+.lip-tools { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 0.5rem; padding-top: 0.6rem; border-top: 1px solid var(--edge); }
+.lip-replay { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.lip-tools button { font: 600 15px var(--sans); min-height: 44px; min-width: 44px; padding: 0.4rem 0.9rem; color: var(--sea-dark); background: var(--card); border: 1px solid var(--sea); border-radius: var(--site-rad); cursor: pointer; }
+.lip-tools button:disabled { opacity: 0.52; cursor: default; }
+.lip-tools button:hover:not(:disabled) { box-shadow: inset 0 0 0 2px var(--sea); }
+.lip-tools button[aria-pressed="true"] { background: var(--navy); color: var(--gold); border-color: var(--navy); }
+html[data-theme="dark"] .lip-tools button[aria-pressed="true"] { border-color: var(--gold); }
+.lip-step { font: 14px var(--sans); color: var(--slate); }
+.lip-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.lip-transcript { margin-top: 0.5rem; }
+.lip-transcript summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; font: 600 15px var(--sans); color: var(--sea-dark); }
+.lip-transcript p { margin: 0.35rem 0; font-size: 0.95rem; }
+
+/* Hide Lip: only the engineering caption (book text) and the Show Lip button remain. */
+.lip-strip.hide-lip > :not(figcaption):not(.lip-tools) { display: none !important; }
+.lip-strip.hide-lip .lip-replay { display: none; }
+
+/* Click cue: three slow pulses of the dashed rings once the panel is half in view. The frame stays still. */
+@media screen and (prefers-reduced-motion: no-preference) {
+  .lip-whatif.cue .cue-ring { animation: lip-cue 1.4s ease-in-out 3; }
+  @keyframes lip-cue { 0%, 100% { stroke-width: 0.65; } 45% { stroke-width: 1.65; } }
+/* Step-through nudge (author, 2026-12-18): two soft pulses of Next after each step until panel 3 is reached. */
+.lip-replay button.lip-nudge { animation: lip-nudge 1.6s ease-in-out 2; }
+@keyframes lip-nudge { 0%, 100% { box-shadow: 0 0 0 0 transparent; } 50% { box-shadow: 0 0 0 4px color-mix(in srgb, currentColor 22%, transparent); } }
+}
+
+@media (max-width: 640px) {
+  .lip-strip { padding: 0.6rem; }
+  .lip-panels { grid-template-columns: 1fr; gap: 9px; max-width: 350px; margin: 0 auto; }
+  .lip-whatif { width: min(95.858%, 335.5px); }
+  .lip-whatif { width: min(100%, max(min(95.858%, 335.5px), var(--lip-min, 0px))); }
+  .lip-tools button { padding: 0.4rem 0.7rem; }
+}
+
+@media print {
+  .lip-strip { break-inside: avoid; border: 0; padding: 0; }
+  .lip-panels { grid-template-columns: repeat(3, 1fr); max-width: none; }
+  .lip-whatif, .lip-tools, .lip-transcript { display: none !important; }
+}

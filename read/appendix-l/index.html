@@ -1,0 +1,996 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix L. Laboratory Companion — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-l/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/" aria-current="page">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-l/" aria-current="page"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a><ol class="sn-secs"><li><a href="#sec:lab-logic-functions"><span class="num">L.2</span><span class="sn-t">Laboratory: from truth table to simulated hardware</span></a></li><li><a href="#sec:lab-minimisation"><span class="num">L.3</span><span class="sn-t">Laboratory: minimising with impossible inputs</span></a></li><li><a href="#sec:lab-hdl"><span class="num">L.4</span><span class="sn-t">Laboratory: testbench first</span></a></li><li><a href="#sec:lab-blocks"><span class="num">L.5</span><span class="sn-t">Laboratory: steering data in a register file</span></a></li><li><a href="#sec:lab-arith"><span class="num">L.6</span><span class="sn-t">Laboratory: building the ALU</span></a></li><li><a href="#sec:lab-storage"><span class="num">L.7</span><span class="sn-t">Laboratory: latches, flip-flops and button synchronisation</span></a></li><li><a href="#sec:lab-counters"><span class="num">L.8</span><span class="sn-t">Laboratory: completing the register file</span></a></li><li><a href="#sec:lab-fsm"><span class="num">L.9</span><span class="sn-t">Laboratory: sequence detection and FSM minimisation</span></a></li><li><a href="#sec:lab-mem"><span class="num">L.10</span><span class="sn-t">Laboratory: memories for a processor</span></a></li><li><a href="#sec:lab-phys"><span class="num">L.11</span><span class="sn-t">Laboratory: gates from switches</span></a></li><li><a href="#sec:lab-sap"><span class="num">L.12</span><span class="sn-t">Laboratory: tracing a program on SAP-1</span></a></li></ol></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix L</p>
+<h1>Laboratory Companion</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:lab-logic-functions"><span class="num">L.2</span>Laboratory: from truth table to simulated hardware</a></li><li><a href="#sec:lab-minimisation"><span class="num">L.3</span>Laboratory: minimising with impossible inputs</a></li><li><a href="#sec:lab-hdl"><span class="num">L.4</span>Laboratory: testbench first</a></li><li><a href="#sec:lab-blocks"><span class="num">L.5</span>Laboratory: steering data in a register file</a></li><li><a href="#sec:lab-arith"><span class="num">L.6</span>Laboratory: building the ALU</a></li><li><a href="#sec:lab-storage"><span class="num">L.7</span>Laboratory: latches, flip-flops and button synchronisation</a></li><li><a href="#sec:lab-counters"><span class="num">L.8</span>Laboratory: completing the register file</a></li><li><a href="#sec:lab-fsm"><span class="num">L.9</span>Laboratory: sequence detection and FSM minimisation</a></li><li><a href="#sec:lab-mem"><span class="num">L.10</span>Laboratory: memories for a processor</a></li><li><a href="#sec:lab-phys"><span class="num">L.11</span>Laboratory: gates from switches</a></li><li><a href="#sec:lab-sap"><span class="num">L.12</span>Laboratory: tracing a program on SAP-1</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:lab-companion">
+<p>This appendix collects the laboratories of the book, one section for each chapter from <a href="../chapter-02/#ch:logic-functions" class="xref">Chapter 2</a> to <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a>. Each laboratory takes the designs of its chapter from paper to simulation and then to an FPGA board, and assumes that the chapter has been read. Before the first session, read <a href="../appendix-j/#app:lab-practice" class="xref">Appendix J</a>: it covers the safe handling of the hardware, the laboratory record and what a run does and does not show.</p>
+<p>Every design in these laboratories has a self-checking testbench in the code that accompanies the book. The hardware steps say what to do and what to record; the results are yours. The testbenches need Icarus Verilog 14.0 or later. Instructors are free to adapt the experiments to their own laboratory sheets; the laboratory workbooks published with the book give the same experiments as worksheets.</p>
+<p>The laboratories, in the order of the chapters:</p>
+<ul>
+<li><p><a href="#sec:lab-logic-functions" class="xref">Section L.2</a>, for <a href="../chapter-02/#ch:logic-functions" class="xref">Chapter 2</a>;</p></li>
+<li><p><a href="#sec:lab-minimisation" class="xref">Section L.3</a>, for <a href="../chapter-03/#ch:minimisation" class="xref">Chapter 3</a>;</p></li>
+<li><p><a href="#sec:lab-hdl" class="xref">Section L.4</a>, for <a href="../chapter-04/#ch:hdl" class="xref">Chapter 4</a>;</p></li>
+<li><p><a href="#sec:lab-blocks" class="xref">Section L.5</a>, for <a href="../chapter-05/#ch:blocks" class="xref">Chapter 5</a>;</p></li>
+<li><p><a href="#sec:lab-arith" class="xref">Section L.6</a>, for <a href="../chapter-06/#ch:arithmetic" class="xref">Chapter 6</a>;</p></li>
+<li><p><a href="#sec:lab-storage" class="xref">Section L.7</a>, for <a href="../chapter-07/#ch:storage" class="xref">Chapter 7</a>;</p></li>
+<li><p><a href="#sec:lab-counters" class="xref">Section L.8</a>, for <a href="../chapter-08/#ch:registers-counters" class="xref">Chapter 8</a>;</p></li>
+<li><p><a href="#sec:lab-fsm" class="xref">Section L.9</a>, for <a href="../chapter-09/#ch:fsm" class="xref">Chapter 9</a>;</p></li>
+<li><p><a href="#sec:lab-mem" class="xref">Section L.10</a>, for <a href="../chapter-10/#ch:memory" class="xref">Chapter 10</a>;</p></li>
+<li><p><a href="#sec:lab-phys" class="xref">Section L.11</a>, for <a href="../chapter-11/#ch:physical" class="xref">Chapter 11</a>;</p></li>
+<li><p><a href="#sec:lab-sap" class="xref">Section L.12</a>, for <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a>.</p></li>
+</ul>
+<section id="sec:lab-logic-functions">
+<h2><span class="num">L.2</span>Laboratory: from truth table to simulated hardware</h2>
+<p>This laboratory takes one small specification through the representations of the chapter and checks them against each other by simulation. It needs a SystemVerilog simulator (the reference files were checked with Icarus Verilog 14.0, run directly and through <span class="sans-serif">SIMILERA</span>) and, for the last part, an FPGA board with at least three switches and one light-emitting diode (LED), with its vendor’s synthesis tool. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-vent">
+<h3><span class="num">L.2.1</span>Core experiment: a greenhouse vent</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to derive a canonical sum of products from a specification, simplify it, describe both forms in SystemVerilog, use a supplied testbench to check a description against the specification in every row, and interpret a failed check.</p>
+<p><strong>Prerequisite concepts.</strong>  Truth tables and minterms (<a href="../chapter-02/#sec:logic-functions" class="xref">Sections 2.1</a> and <a href="../chapter-02/#sec:canonical-sop" class="xref">2.6</a>), Boolean simplification (<a href="../chapter-02/#sec:simplification" class="xref">Section 2.5.4</a>), and modules with <code>assign</code> (<a href="../chapter-02/#sec:first-hdl" class="xref">Section 2.3</a>).</p>
+<p><strong>Engineering context.</strong>  A small greenhouse has a motorised roof vent. Opening the vent cools the plants and lets humid air out, but rain coming in through the opening damages seedlings on the benches below.</p>
+<p><strong>Design specification.</strong>  The controller has three inputs and one output:</p>
+<ul>
+<li><p><code>hot</code> is 1 when the air temperature is above its set point;</p></li>
+<li><p><code>humid</code> is 1 when the relative humidity is above its set point;</p></li>
+<li><p><code>rain</code> is 1 when the rain sensor is wet;</p></li>
+<li><p><code>vent_open</code> must be 1 when it is hot or humid, provided it is not raining, and 0 otherwise.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  Two modules, each in its own file, with exactly these names and ports (the supplied testbench expects them):</p>
+<ul>
+<li><p><code>vent_canonical</code>, written directly from the canonical sum of products, one product term per minterm;</p></li>
+<li><p><code>vent_simple</code>, written from your simplified expression;</p></li>
+</ul>
+<p>each with inputs <code>hot</code>, <code>humid</code>, <code>rain</code> and output <code>vent_open</code>, all of type <code>logic</code>.</p>
+<p><strong>Testbench (supplied; a first look).</strong>  The file <code>tb_greenhouse_vent.sv</code> (<a href="#lst:tb-greenhouse" class="xref">Listing L.1</a>) is provided by your instructor and printed in full below. <a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> You are not expected to write a testbench yet, but you should be able to say what this one does. It holds the expected output column of the specification as an eight-bit constant, <code>EXPECTED</code>, whose bit <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> is the output of row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> (<code>8'b</code> marks an eight-bit binary constant, <code>[7:0]</code> numbers its bits 7 down to 0, and the underscore only groups the digits; replace the <code>x</code> digits and keep the rest). As supplied, <code>EXPECTED</code> is a placeholder of <code>x</code> digits: filling it in with your own prediction is the first step of the procedure, and until you do, every check fails. The testbench connects to both of your modules, steps the inputs through rows 0 to 7, waits 10 ns in each row, compares each module’s output with the expected bit, prints a line starting <code>CHECK FAIL</code> for any mismatch, and ends with one line <code>TB RESULT: PASS</code> or <code>TB RESULT: FAIL</code>. It also writes a waveform file that a waveform viewer can display.</p>
+<figure id="lst:tb-greenhouse" class="listing"><figcaption><span class="num">Listing L.1</span> The supplied testbench, with a placeholder for your prediction (a first look; testbench writing is taught in the chapter after next).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.1 (SystemVerilog)"><code><span class="ln"><span class="co">// Laboratory 2 (core): supplied self-checking testbench (student starter).</span></span>
+<span class="ln"><span class="co">// Checks vent_canonical and vent_simple in all eight rows</span></span>
+<span class="ln"><span class="co">// and writes the waveform file tb_greenhouse_vent.vcd.</span></span>
+<span class="ln"><span class="kw">module</span> tb_greenhouse_vent;</span>
+<span class="ln">    <span class="kw">logic</span> hot, humid, rain;   <span class="co">// inputs of both modules</span></span>
+<span class="ln">    <span class="kw">logic</span> vc, vs;             <span class="co">// outputs of the two modules</span></span>
+<span class="ln">    <span class="co">// Specification: bit k is vent_open in row k,</span></span>
+<span class="ln">    <span class="co">// where row k = {hot, humid, rain}.</span></span>
+<span class="ln">    <span class="co">// TO DO: replace the x digits with your predicted output column,</span></span>
+<span class="ln">    <span class="co">// row 7 first. Until then every check fails.</span></span>
+<span class="ln">    <span class="kw">localparam</span> <span class="kw">logic</span> [<span class="dv">7</span>:<span class="dv">0</span>] EXPECTED = <span class="bn">8'bxxxx_xxxx</span>;</span>
+<span class="ln">    <span class="kw">integer</span> row, errors, checks;</span>
+<span class="ln"></span>
+<span class="ln">    vent_canonical dut_c <span class="dt">(.hot</span>(hot),<span class="dt"> .humid</span>(humid),</span>
+<span class="ln">                          .rain(rain),<span class="dt"> .vent_open</span>(vc));</span>
+<span class="ln">    vent_simple    dut_s <span class="dt">(.hot</span>(hot),<span class="dt"> .humid</span>(humid),</span>
+<span class="ln">                          .rain(rain),<span class="dt"> .vent_open</span>(vs));</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">initial</span> <span class="kw">begin</span></span>
+<span class="ln">        <span class="kw">$dumpfile</span>(<span class="st">"tb_greenhouse_vent.vcd"</span>);</span>
+<span class="ln">        <span class="kw">$dumpvars</span>(<span class="dv">0</span>, tb_greenhouse_vent);</span>
+<span class="ln">        <span class="kw">if</span> ((^EXPECTED) === <span class="bn">1'bx</span>)</span>
+<span class="ln">            <span class="kw">$display</span>(<span class="st">"NOTE: EXPECTED still contains x digits;"</span>,</span>
+<span class="ln">                     <span class="st">" write your prediction into it first."</span>);</span>
+<span class="ln">        errors = <span class="dv">0</span>;</span>
+<span class="ln">        checks = <span class="dv">0</span>;</span>
+<span class="ln">        <span class="kw">for</span> (row = <span class="dv">0</span>; row &lt; <span class="dv">8</span>; row = row + <span class="dv">1</span>) <span class="kw">begin</span></span>
+<span class="ln">            {hot, humid, rain} = row[<span class="dv">2</span>:<span class="dv">0</span>];</span>
+<span class="ln">            <span class="bn">#10</span>;</span>
+<span class="ln">            checks = checks + <span class="dv">2</span>;</span>
+<span class="ln">            <span class="kw">if</span> (vc !== EXPECTED[row]) <span class="kw">begin</span></span>
+<span class="ln">                errors = errors + <span class="dv">1</span>;</span>
+<span class="ln">                <span class="kw">$display</span>(<span class="st">"CHECK FAIL vent_canonical row %0d:"</span>,</span>
+<span class="ln">                         row, <span class="st">" got %b, expected %b"</span>,</span>
+<span class="ln">                         vc, EXPECTED[row]);</span>
+<span class="ln">            <span class="kw">end</span></span>
+<span class="ln">            <span class="kw">if</span> (vs !== EXPECTED[row]) <span class="kw">begin</span></span>
+<span class="ln">                errors = errors + <span class="dv">1</span>;</span>
+<span class="ln">                <span class="kw">$display</span>(<span class="st">"CHECK FAIL vent_simple row %0d:"</span>,</span>
+<span class="ln">                         row, <span class="st">" got %b, expected %b"</span>,</span>
+<span class="ln">                         vs, EXPECTED[row]);</span>
+<span class="ln">            <span class="kw">end</span></span>
+<span class="ln">        <span class="kw">end</span></span>
+<span class="ln">        <span class="kw">if</span> (errors == <span class="dv">0</span>)</span>
+<span class="ln">            <span class="kw">$display</span>(<span class="st">"TB RESULT: PASS (%0d checks)"</span>, checks);</span>
+<span class="ln">        <span class="kw">else</span></span>
+<span class="ln">            <span class="kw">$display</span>(<span class="st">"TB RESULT: FAIL (%0d of %0d checks failed)"</span>,</span>
+<span class="ln">                     errors, checks);</span>
+<span class="ln">        <span class="kw">$finish</span>;</span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> Before using any tool, write the truth table of <code>vent_open</code> with <code>hot</code> as the most significant input. Write your output column, read from row 7 down to row 0, into <code>EXPECTED</code> in <a href="#lst:tb-greenhouse" class="xref">Listing L.1</a> in place of the <code>x</code> digits. The testbench now holds your prediction, not an answer supplied to you.</p></li>
+<li><p>Write the canonical SOP and simplify it. Write the two modules.</p></li>
+<li><p>Compile and run, for example with Icarus Verilog:</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> vent.vvp vent_canonical.sv vent_simple.sv tb_greenhouse_vent.sv</span>
+<span class="ln"><span class="ex">vvp</span> vent.vvp</span></code></pre></div></figure><p>The first command is a single line; the arrow <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>↪</mo></math> marks a printed line that continues the one above. Any other SystemVerilog simulator may be used; the commands differ.</p></li>
+<li><p>Open <code>tb_greenhouse_vent.vcd</code> in a waveform viewer and display <code>hot</code>, <code>humid</code>, <code>rain</code> and the two outputs.</p></li>
+<li><p><em>Break it on purpose.</em> In <code>vent_simple</code>, change one operator (for example <code>&amp;</code> to <code>|</code>), predict which rows will fail, run the simulation again, and compare. Then restore the module.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  With a correct prediction and correct modules, both modules pass with 16 checks (eight rows, two modules). If rows fail, decide whether the prediction or the module is wrong before changing either: the testbench only compares each module’s output with your prediction. Before <code>EXPECTED</code> is filled in, the testbench prints a note and reports <code>TB RESULT: FAIL</code> with every check failed. In the waveform the three inputs count through the eight rows, <code>rain</code> changing every 10 ns, and the two outputs are identical at all times. With the deliberate error, the testbench names exactly the rows in which the faulty expression differs from the specification.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The supplied wrapper <code>lab02_board_top</code> (<a href="#lst:board-top" class="xref">Listing L.2</a>) connects <code>vent_simple</code> to the board: <code>sw[2]</code>, <code>sw[1]</code> and <code>sw[0]</code> drive <code>hot</code>, <code>humid</code> and <code>rain</code>, and <code>led[0]</code> shows <code>vent_open</code>. Its port names are generic. Two constructs are new. The vector ports <code>sw[2:0]</code> and <code>led[3:0]</code> are groups of wires whose single bits are written <code>sw[2]</code> (and <code>3'b000</code> is a 3-bit constant). The <em>instance</em> <code>vent_simple u_vent (...)</code> places a copy of your module inside the wrapper and connects its ports by name. Both are taught in the chapter after next. The exact steps depend on the board and its tool; your course’s board guide gives them. In outline:</p>
+
+<ol class="steps">
+<li><p>Create a project in your board vendor’s tool with <code>lab02_board_top.sv</code> as the top level (the module whose ports become the chip’s pins) and <code>vent_simple.sv</code> as a design source.</p></li>
+<li><p>Assign the ports <code>sw[2:0]</code> and <code>led[3:0]</code> to the board’s switch and LED pins in a constraints file (the file that maps ports to pins), using the pin names in your board’s documentation. The HDL itself never mentions pins.</p></li>
+<li><p>Run synthesis and implementation, read the resource summary (the tool’s count of the logic used), and note how many logic resources the design uses.</p></li>
+<li><p>Generate the configuration file (bitstream), program the board, and check each of the eight switch settings against your truth table.</p></li>
+</ol>
+
+<figure id="lst:board-top" class="listing"><figcaption><span class="num">Listing L.2</span> The supplied board wrapper. The constraints file, not the HDL, maps <code>sw</code> and <code>led</code> to physical pins.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.2 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> lab02_board_top (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [<span class="dv">2</span>:<span class="dv">0</span>] sw,    <span class="co">// sw[2] hot, sw[1] humid, sw[0] rain</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">3</span>:<span class="dv">0</span>] led    <span class="co">// led[0] vent_open; led[3:1] unused</span></span>
+<span class="ln">);</span>
+<span class="ln"></span>
+<span class="ln">    vent_simple u_vent (</span>
+<span class="ln">        .hot(sw[<span class="dv">2</span>]),</span>
+<span class="ln">        .humid(sw[<span class="dv">1</span>]),</span>
+<span class="ln">        .rain(sw[<span class="dv">0</span>]),</span>
+<span class="ln">        .vent_open(led[<span class="dv">0</span>])</span>
+<span class="ln">    );</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">assign</span> led[<span class="dv">3</span>:<span class="dv">1</span>] = <span class="bn">3'b000</span>;   <span class="co">// unused LEDs held off</span></span>
+<span class="ln"></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Verification procedure.</strong>  The simulation check is complete: it compares every row. On the board, record the LED for each of the eight switch settings in a table and compare it with your truth table. A simulation pass shows that the description matches the expected table in every row; it does not show that the table itself is right, nor that the pins were assigned correctly. The board test checks the pins; neither test checks the table against the specification.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Your two modules have different expressions but pass the same checks. What exactly has the simulation proved, why is it a proof rather than a test of some cases, and what does it not prove?</p></li>
+<li><p>How many gates and gate inputs does each expression need? Did the synthesis tool report a difference in resources? Suggest a reason.</p></li>
+<li><p>In the deliberately broken run, explain each failing row from the faulty expression.</p></li>
+<li><p>A rain sensor that fails reads 0 permanently. What does the vent do in a storm, and how could the specification be changed to fail in a safer direction?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Unknown module or port.</em> The module or port names differ from those required; the testbench uses exactly <code>vent_canonical</code>, <code>vent_simple</code>, <code>hot</code>, <code>humid</code>, <code>rain</code> and <code>vent_open</code>.</p></li>
+<li><p><em>Output shown as <span class="sans-serif">X</span> (unknown).</em> The <code>logic</code> output is never assigned. A common cause is a misspelt name on the left of <code>assign</code>: the simulator then creates a new, unconnected wire with that name and warns “implicit definition of wire”; read every warning. (A misspelt name on the right of <code>assign</code> is reported as an error instead.)</p></li>
+<li><p><em>Output shown as <span class="sans-serif">Z</span> (not driven).</em> The output was declared without <code>logic</code> and nothing drives it.</p></li>
+<li><p><em>Several rows fail in a mirrored pattern.</em> The input order or the order of the <code>EXPECTED</code> digits may be reversed: row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> has <code>hot</code> as its most significant bit, and <code>EXPECTED</code> is written row 7 first.</p></li>
+<li><p><em>Every row fails.</em> A likely cause: <code>EXPECTED</code> still holds <code>x</code> digits.</p></li>
+<li><p><em>Board LED does not follow the table.</em> Check the pin assignments and whether your board’s switches or LEDs are active low (lit by a <span class="sans-serif">0</span>); if they are, note it in the report.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The predicted truth table; the canonical and simplified expressions with the simplification steps; both modules; the simulator output of the passing run and of the deliberately broken run, with your explanation; the board test table, or a statement that no board was available; answers to the analysis questions.</p>
+</section>
+<section id="sec:lab-open-seatbelt">
+<h3><span class="num">L.2.2</span>Open-ended part: a seat-belt reminder</h3>
+<p>A two-seat utility vehicle needs a seat-belt reminder. The available signals are <code>ign</code> (ignition on), <code>belt_d</code> (driver’s belt fastened), <code>occ_p</code> (passenger seat occupied, from a pressure pad in the seat) and <code>belt_p</code> (passenger belt fastened). The output <code>warn</code> sounds a buzzer. As a minimum, the buzzer must sound when the ignition is on and any occupied seat has an unfastened belt; the driver’s seat is occupied whenever the ignition is on.</p>
+<p>The remaining decisions are yours, and must be justified in the report:</p>
+<ul>
+<li><p>A heavy bag on the passenger seat presses the pad. Is a false warning acceptable, or should the logic be changed, and at what risk?</p></li>
+<li><p>Implementation under a budget: either (a) as few two-input gates as possible, of any type, or (b) only two-input NAND gates, as few packages of four as possible. Choose one, and compare it with the other on paper.</p></li>
+<li><p>Test strategy: write the expected output column for all 16 rows from <em>your</em> specification before simulating, copy the supplied testbench, change its module and port names, its <code>EXPECTED</code> constant (16 bits, <code>16'b</code>, row 15 first), the loop limit (<code>row &lt; 8</code> becomes <code>row &lt; 16</code>) and the input bits (<code>row[2:0]</code> becomes <code>row[3:0]</code>), keep one module instance and its check, count one check per row (<code>checks + 2</code> becomes <code>checks + 1</code>), and run it; a correct run reports 16 checks.</p></li>
+</ul>
+<p>More than one design is acceptable. Report the specification you chose, the truth table, the expression and its derivation, the gate count, the module, the simulator output, and a short discussion of the bag question.</p>
+</section>
+</section>
+<section id="sec:lab-minimisation">
+<h2><span class="num">L.3</span>Laboratory: minimising with impossible inputs</h2>
+<p>This laboratory minimises a function in which most input combinations cannot occur, checks the result by simulation, and then asks what the circuit does when the impossible happens. It needs a SystemVerilog simulator and, for the last part, an FPGA board with four switches and four LEDs (only <code>led[0]</code> is used). The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-tank">
+<h3><span class="num">L.3.1</span>Core experiment: a water-tank pump</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to map a function with don’t-cares, derive and compare its minimal forms with and without them, describe both in SystemVerilog, check them in every specified row with a supplied testbench, and judge the consequences of a don’t-care choice when an input fails.</p>
+<p><strong>Prerequisite concepts.</strong>  Karnaugh maps, prime implicants and don’t-cares (<a href="../chapter-03/#sec:kmap" class="xref">Sections 3.3</a>, <a href="../chapter-03/#sec:prime-implicants" class="xref">3.4</a> and <a href="../chapter-03/#sec:dont-cares" class="xref">3.6</a>); checking a minimised design (<a href="../chapter-03/#sec:checking-minimised" class="xref">Section 3.8</a>).</p>
+<p><strong>Engineering context.</strong>  A water tank on a roof has four level sensors mounted one above the other, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>0</mn></msub></math> at the bottom and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>3</mn></msub></math> at the top. Each sensor outputs 1 when it is under water. A pump fills the tank from a well.</p>
+<p><strong>Design specification.</strong>  Because water fills the tank from the bottom, a working set of sensors can show only five patterns <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>S</mi><mn>3</mn></msub><msub><mi>S</mi><mn>2</mn></msub><msub><mi>S</mi><mn>1</mn></msub><msub><mi>S</mi><mn>0</mn></msub></mrow></math>:</span> <span class="sans-serif">0000</span>, <span class="sans-serif">0001</span>, <span class="sans-serif">0011</span>, <span class="sans-serif">0111</span> and <span class="sans-serif">1111</span>. The output <code>pump</code> must be 1 while the water has not reached <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>2</mn></msub></math> (patterns <span class="sans-serif">0000</span>, <span class="sans-serif">0001</span>, <span class="sans-serif">0011</span>) and 0 when the water reaches <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>2</mn></msub></math> (<span class="sans-serif">0111</span>, <span class="sans-serif">1111</span>). The other eleven patterns cannot occur while the sensors work.</p>
+<p><strong>Required HDL modules.</strong>  Two modules with inputs <code>s3</code>, <code>s2</code>, <code>s1</code>, <code>s0</code> and output <code>pump</code>: <code>pump_canonical</code>, the canonical sum of products of the three 1-rows with every impossible pattern treated as 0, and <code>pump_minimal</code>, the minimal form using the don’t-cares.</p>
+<p><strong>Testbench (supplied).</strong>  <code>tb_tank_pump.sv</code> holds the expected output column and a second constant, <code>SPECIFIED</code>, whose bit <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> is 1 if row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> is one of the five possible patterns. It applies all sixteen patterns to both modules but checks only the specified rows, as <a href="../chapter-03/#sec:checking-minimised" class="xref">Section 3.8</a> explains.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> Draw the map with 1, 0 and <span class="sans-serif">D</span> entries. Find the minimal SOP without and with the don’t-cares, and their costs.</p></li>
+<li><p>Write the two modules and run the supplied testbench, for example with Icarus Verilog:</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> tank.vvp pump_canonical.sv pump_minimal.sv tb_tank_pump.sv</span>
+<span class="ln"><span class="ex">vvp</span> tank.vvp</span></code></pre></div></figure></li>
+<li><p>For each of the eleven impossible patterns, predict what each module outputs, then compare with the sixteen rows the testbench prints.</p></li>
+<li><p>Draw your minimal form without don’t-cares as a NAND–NAND circuit and describe it as a third module. To check it with the same testbench, give this module the name <code>pump_canonical</code> too and keep it in a separate folder.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  Both modules pass (ten checks). In the impossible rows they disagree in several places: the canonical module switches the pump off for every impossible pattern, while the minimal one runs it for some of them. The NAND–NAND version passes as well.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The supplied wrapper <code>lab03_board_top</code> connects <code>pump_minimal</code> to <code>sw[3:0]</code> (<code>sw[3]</code> for <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>3</mn></msub></math>)</span> and <code>led[0]</code>, as in the previous laboratory. Create a project with the wrapper as top level, assign the generic ports to the board’s switch and LED pins in a constraints file, synthesise, program the board and check the five possible patterns and, out of interest, the impossible ones.</p>
+<p><strong>Verification procedure.</strong>  Simulation checks the five specified rows; the board test checks the pin assignment and the hardware. Record the LED for all sixteen switch settings and compare them with your predictions.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>How much does the minimal form save, and why is the saving so large? What does the cost measure of <a href="../chapter-03/#def:cost" class="xref">Definition 3.1</a> leave out here?</p></li>
+<li><p>Sensor <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>2</mn></msub></math> fails and reads 1 permanently. What does each module do as the tank empties, and what happens to the tank?</p></li>
+<li><p>Sensor <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mn>1</mn></msub></math> fails and reads 0 permanently. Which impossible patterns now occur, and what does each module do with them?</p></li>
+<li><p>Is treating the eleven patterns as don’t-cares safe for this pump? Propose a specification that handles a failed sensor deliberately, for example with a separate fault output.</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>A check fails in a row you expected to be skipped.</em> Compare the row number with the pattern: row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> has <code>s3</code> as its most significant bit.</p></li>
+<li><p><em>Output shown as <span class="sans-serif">X</span>.</em> The <code>logic</code> output is never assigned; check for a misspelt name on the left of <code>assign</code> and read every warning.</p></li>
+<li><p><em>The two modules agree everywhere.</em> The minimal module probably does not use the don’t-cares; redraw the groups.</p></li>
+<li><p><em>Synthesis warns that some inputs are unused.</em> A minimal form that uses the don’t-cares need not depend on every sensor, so the tool may report inputs of <code>pump_minimal</code> (and of the wrapper’s switches) as unused and remove them. This is expected and not an error; check that the unused inputs are the ones your minimal expression leaves out.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The map; both minimal forms with costs; both modules; the simulator output; the table of outputs for the impossible patterns with your predictions; the board table (or a statement that no board was available); answers to the analysis questions.</p>
+</section>
+<section id="sec:lab-open-segments">
+<h3><span class="num">L.3.2</span>Open-ended part: two segments and invalid codes</h3>
+<p>Design the logic for segments <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>e</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math> of a seven-segment digit (<a href="../chapter-03/#fig:seven-segment" class="xref">Figure 3.9</a>) driven by a BCD digit <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>B</mi><mn>3</mn></msub><msub><mi>B</mi><mn>2</mn></msub><msub><mi>B</mi><mn>1</mn></msub><msub><mi>B</mi><mn>0</mn></msub></mrow></math>.</span> For 6, 7 and 9 use the forms with a tail (this does not affect <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>e</mi></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>g</mi></math>,</span> which are the same in both forms). The decision left to you is what the digit shows for the invalid codes <span class="sans-serif">1010</span>–<span class="sans-serif">1111</span>:</p>
+<ul>
+<li><p>treat them as don’t-cares (cheapest; the display shows whatever the minimal logic produces);</p></li>
+<li><p>blank the two segments (more logic; a fault shows as missing segments); or</p></li>
+<li><p>show a distinctive pattern of your choice.</p></li>
+</ul>
+<p>For your choice, give the maps, the minimal SOPs and their costs, a module <code>seg_eg</code> with inputs <code>b3</code>, <code>b2</code>, <code>b1</code>, <code>b0</code> and outputs <code>seg_e</code>, <code>seg_g</code>, and a testbench adapted from the supplied one (change the module, the ports, the expected-output constants and <code>SPECIFIED</code>). Compare the cost of your choice with the don’t-care design, and argue which is better for a public display and which for a cheap kitchen timer. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-hdl">
+<h2><span class="num">L.4</span>Laboratory: testbench first</h2>
+<p>In this laboratory the testbench is written before the design, from the specification alone, and then itself tested against deliberately broken designs. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with six switches and four LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-lamps">
+<h3><span class="num">L.4.1</span>Core experiment: a lamp monitor for a road junction</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to write an exhaustive self-checking testbench from a specification, design a small hierarchical module with <code>always_comb</code> and <code>case</code>, use mutants to judge the strength of a testbench, and explain why the order in which rows are applied can matter.</p>
+<p><strong>Prerequisite concepts.</strong>  Vectors and operators (<a href="../chapter-04/#sec:vectors" class="xref">Sections 4.2</a> and <a href="../chapter-04/#sec:operators" class="xref">4.3</a>); self-checking testbenches (<a href="../chapter-04/#sec:first-testbench" class="xref">Section 4.4</a>); hierarchy (<a href="../chapter-04/#sec:hierarchy" class="xref">Section 4.5</a>); <code>always_comb</code>, <code>case</code> and latches (<a href="../chapter-04/#sec:always-comb" class="xref">Sections 4.6</a> and <a href="../chapter-04/#sec:latches" class="xref">4.7</a>); mutants (<a href="../chapter-04/#sec:verification" class="xref">Section 4.9</a>).</p>
+<p><strong>Engineering context.</strong>  At a junction of two roads, approach A and approach B each have a signal head with red, amber and green lamps. A current sensor on each lamp reports whether it is lit. A monitor, separate from the controller that switches the lamps, watches the sensors and raises a fault so that the junction can be switched to a safe state. The legal aspects below belong to this specification only; they are not taken from any national traffic code.</p>
+<p><strong>Design specification.</strong>  The approaches give the vectors <code>lamps_a[2:0]</code> and <code>lamps_b[2:0]</code>, each ordered <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">{</mo><mrow><mi>𝑟</mi><mi>𝑒</mi><mi>𝑑</mi></mrow><mo>,</mo><mrow><mi>𝑎</mi><mi>𝑚</mi><mi>𝑏</mi><mi>𝑒</mi><mi>𝑟</mi></mrow><mo>,</mo><mrow><mi>𝑔</mi><mi>𝑟</mi><mi>𝑒</mi><mi>𝑒</mi><mi>𝑛</mi></mrow><mo stretchy="false" form="postfix">}</mo></mrow></math>.</span> The legal aspects (lamp combinations that a signal head may show) are red (<span class="sans-serif">100</span>), red and amber together (<span class="sans-serif">110</span>), amber (<span class="sans-serif">010</span>) and green (<span class="sans-serif">001</span>). The outputs are:</p>
+<ul>
+<li><p><code>conflict</code>: the green lamps of both approaches are lit, or the green lamp of one approach is lit while the red lamp of the other approach is unlit;</p></li>
+<li><p><code>dark</code>: at least one approach shows no lamp (<span class="sans-serif">000</span>);</p></li>
+<li><p><code>illegal</code>: at least one approach shows a lit combination that is not a legal aspect;</p></li>
+<li><p><code>fault</code>: any of the three.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  A module <code>lamp_check</code> with input <code>lamps[2:0]</code> and outputs <code>dark</code> and <code>illegal</code> for one approach, using <code>always_comb</code> and a <code>case</code> statement; and a module <code>lamp_monitor</code> with the ports above that instantiates <code>lamp_check</code> twice by named connection and combines the results.</p>
+<p><strong>Testbench requirements.</strong>  Write <code>tb_lamp_monitor.sv</code> <em>before</em> the design. It applies all 64 combinations of the two vectors in ascending order of <code>{lamps_a, lamps_b}</code>, computes the expected outputs from the specification without reusing your design’s expressions, compares with <code>!==</code>, prints a <code>CHECK FAIL</code> line with the inputs, actual and expected outputs for each mismatch, and ends with one <code>TB RESULT</code> line.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> Fill in the four outputs for these rows (A, B): (<span class="sans-serif">100</span>, <span class="sans-serif">001</span>), (<span class="sans-serif">001</span>, <span class="sans-serif">001</span>), (<span class="sans-serif">110</span>, <span class="sans-serif">010</span>), (<span class="sans-serif">000</span>, <span class="sans-serif">100</span>), (<span class="sans-serif">101</span>, <span class="sans-serif">100</span>) and (<span class="sans-serif">100</span>, <span class="sans-serif">011</span>).</p></li>
+<li><p>Write the testbench. Check that it compiles together with an empty <code>lamp_monitor</code> that declares only the ports; it then reports every row as failing.</p></li>
+<li><p>Write <code>lamp_check</code> and <code>lamp_monitor</code>, and run:</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> lamps.vvp lamp_check.sv lamp_monitor.sv tb_lamp_monitor.sv</span>
+<span class="ln"><span class="ex">vvp</span> lamps.vvp</span></code></pre></div></figure></li>
+<li><p>Run your testbench against each supplied mutant, replacing the corresponding file of your design: <code>lamp_monitor_m1.sv</code> and <code>lamp_monitor_m2.sv</code> replace <code>lamp_monitor</code>; <code>lamp_check_m3.sv</code> and <code>lamp_check_m4.sv</code> replace <code>lamp_check</code>. Record the first failing row of each.</p></li>
+<li><p>Read each mutant and name its change.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  Your design passes 64 checks. Each mutant produces at least one <code>CHECK FAIL</code> line and a failing summary. If a mutant passes, your testbench has a hole: find it before going on.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The supplied wrapper <code>lab04_board_top</code> connects <code>sw[5:3]</code> to approach A, <code>sw[2:0]</code> to approach B, and the outputs to <code>led[3:0]</code> in the order <code>fault</code>, <code>conflict</code>, <code>dark</code>, <code>illegal</code>. Create a project with the wrapper as top level and your two modules, assign the generic ports to the board’s switch and LED pins in a constraints file, synthesise, implement, program the board and set the switches. The design is combinational, with no clock and no reset: the LEDs follow the switches at once. Record the number of logic cells from your synthesis report; a function of six inputs and four outputs is small for any FPGA.</p>
+<figure id="lst:lab04-top" class="listing"><figcaption><span class="num">Listing L.3</span> The supplied board wrapper for the laboratory.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.3 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> lab04_board_top (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [<span class="dv">5</span>:<span class="dv">0</span>] sw,      <span class="co">// [5:3] approach A, [2:0] approach B</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">3</span>:<span class="dv">0</span>] led      <span class="co">// fault, conflict, dark, illegal</span></span>
+<span class="ln">);</span>
+<span class="ln"></span>
+<span class="ln">    lamp_monitor u_monitor (</span>
+<span class="ln">        .lamps_a(sw[<span class="dv">5</span>:<span class="dv">3</span>]),</span>
+<span class="ln">        .lamps_b(sw[<span class="dv">2</span>:<span class="dv">0</span>]),</span>
+<span class="ln">        .conflict(led[<span class="dv">2</span>]),</span>
+<span class="ln">        .dark(led[<span class="dv">1</span>]),</span>
+<span class="ln">        .illegal(led[<span class="dv">0</span>]),</span>
+<span class="ln">        .fault(led[<span class="dv">3</span>])</span>
+<span class="ln">    );</span>
+<span class="ln"></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Verification procedure.</strong>  Simulation checks all 64 rows; the board checks the pins and the device. Set the six rows of the prediction step on the switches and compare the LEDs with your table.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>For each mutant, explain why it fails first in the row you recorded.</p></li>
+<li><p>Your testbench applies the rows in ascending order. Show that some other order of the same 64 rows would let mutant M3 pass every check. What does this say about testing descriptions that may contain latches?</p></li>
+<li><p>A colleague proposes to test only the 25 rows in which each approach shows a legal aspect or is dark, “because those are the states the controller produces”. Which mutants would that testbench kill?</p></li>
+<li><p>At night some junctions switch all lamps off on purpose. How would you change the specification, and which outputs and tests would change?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>An output is <span class="sans-serif">X</span> in every row.</em> A port of an instance is unconnected or misspelt; read the warnings, and use <code>`default_nettype none</code> in design files.</p></li>
+<li><p><em>The message “sorry: constant selects in always_* processes …”.</em> Icarus Verilog 14.0 prints it for a constant bit-select such as <code>lamps[0]</code> inside <code>always_comb</code>. Test the whole vector in the <code>case</code> statement, or move the bit-select into an <code>assign</code> statement.</p></li>
+<li><p><em>Your testbench passes a mutant.</em> Check that the expected values are not computed by the same expression as the design, and that every row is checked after a delay.</p></li>
+<li><p><em>The design fails in rows with <span class="sans-serif">111</span>.</em> Check that the <code>case</code> statement has a <code>default</code>.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The prediction table; the testbench; the two modules; the simulator output for your design and for each mutant with the first failing row; answers to the analysis questions; the board table (or a statement that no board was available).</p>
+</section>
+<section id="sec:lab-open-selector">
+<h3><span class="num">L.4.2</span>Open-ended part: a request selector</h3>
+<p>A charging station has <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> ports. Each port <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> has a request <code>req[i]</code> (a vehicle is connected and wants charge) and an out-of-service flag <code>oos[i]</code>. The station charges one port at a time: design a module <code>req_select</code> with a parameter <code>N</code> that outputs the index <code>idx</code> of the lowest-numbered port that requests and is in service, and a flag <code>valid</code>. Choose <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> from 4, 8 and 16 and a description style: a <code>casez</code> table, a loop in <code>always_comb</code>, or a hierarchical chain of small modules. A width that follows a parameter can be written <code>[$clog2(N)-1:0]</code>.</p>
+<p>The decisions are yours, and you must justify them:</p>
+<ul>
+<li><p>the style, judged by readability for the next engineer and by how easily it changes with <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>;</span></p></li>
+<li><p>the test strategy: the module has <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>2</mn><mi>N</mi></mrow></math> inputs, so exhaustive testing takes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mrow><mn>2</mn><mi>N</mi></mrow></msup></math> rows; say where that stops being practical and what replaces it (directed corner cases, a vector file, a fixed-seed random set, or a mixture; <code>v = $random(seed);</code>, with an <code>int</code> variable <code>seed</code> given a fixed starting value, gives the same pseudo-random sequence on every run);</p></li>
+<li><p>how you show that two of the styles agree, if you write more than one.</p></li>
+</ul>
+<p>More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-blocks">
+<h2><span class="num">L.5</span>Laboratory: steering data in a register file</h2>
+<p>This laboratory builds the combinational steering logic of a small register file in three ways and compares them, then implements one function with a building block chosen for later change. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with seven switches and twelve light-emitting diodes (LEDs). The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-regfile">
+<h3><span class="num">L.5.1</span>Core experiment: register-file steering</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to design word-wide read multiplexers in three architectures and a write-enable decoder, check them against one another with a self-checking testbench, and compare their costs.</p>
+<p><strong>Prerequisite concepts.</strong>  Multiplexers and trees (<a href="../chapter-05/#sec:mux" class="xref">Section 5.2</a>); decoders with enable (<a href="../chapter-05/#sec:decoder" class="xref">Section 5.3</a>); the register file of <a href="../chapter-05/#sec:riscv-blocks" class="xref">Section 5.10</a>; SystemVerilog descriptions (<a href="../chapter-05/#sec:blocks-hdl" class="xref">Section 5.9</a>).</p>
+<p><strong>Engineering context.</strong>  The register file of a 32-bit processor such as the one in <a href="../chapter-05/#sec:riscv-blocks" class="xref">Section 5.10</a> has 32 registers of 32 bits, two read ports and one write port, and register 0 always reads as zero. This experiment scales it down to 8 registers of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>W</mi></math> bits (<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>W</mi><mo>=</mo><mn>8</mn></mrow></math> in simulation, 4 on the board). The storage is outside the experiment: the register contents are inputs.</p>
+<p><strong>Design specification.</strong> </p>
+<ul>
+<li><p>A read port has inputs <code>regs</code> (eight words of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>W</mi></math> bits, packed as <code>logic [7:0][W-1:0]</code>) and <code>ra</code> (3 bits), and output <code>rd</code>: the word of register <code>ra</code>, except that register 0 reads as zero.</p></li>
+<li><p>The write-enable decoder has inputs <code>wa</code> (3 bits) and <code>we</code>, and output <code>we_onehot</code> (8 bits): when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑤</mi><mi>𝑒</mi></mrow><mo>=</mo><mn>1</mn></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑤</mi><mi>𝑎</mi></mrow><mo>≠</mo><mn>0</mn></mrow></math>,</span> only bit <code>wa</code> of <code>we_onehot</code> is 1; otherwise all eight bits are 0.</p></li>
+</ul>
+<p><strong>Required hardware description language (HDL) modules.</strong>  A word-wide 2:1 multiplexer <code>mux2w</code> (parameter <code>W</code>); three read ports with the same ports, <code>rf_read_tree</code> (a tree of word-wide 2:1 multiplexers, built with generate loops), <code>rf_read_andor</code> (a 3-to-8 decoder and an AND–OR structure) and <code>rf_read_index</code> (array indexing), and the write-enable decoder <code>rf_write_dec</code>. All except <code>rf_write_dec</code> have a parameter <code>W</code>.</p>
+<p><strong>Testbench requirements.</strong>  One self-checking testbench instantiates all three read ports on the same inputs and the write decoder. It applies every read address to many random register files, compares each port with a reference written as “0 for address 0, otherwise the word at the address”, and checks all sixteen combinations of <code>wa</code> and <code>we</code>. It also writes a value change dump (VCD) while the read address steps from 0 to 7 with fixed contents.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> With register <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> holding <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mn mathvariant="normal">11</mn><mn>16</mn></msub><mo>⋅</mo><mi>k</mi><mo>+</mo><msub><mrow><mn mathvariant="normal">0</mn><mi mathvariant="normal">A</mi></mrow><mn>16</mn></msub></mrow></math> (so register 1 holds <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">1</mn><mi mathvariant="normal">B</mi></mrow><mn>16</mn></msub></math>),</span> list <code>rd</code> for <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑟</mi><mi>𝑎</mi></mrow><mo>=</mo><mn>0</mn><mo>,</mo><mi>…</mi><mo>,</mo><mn>7</mn></mrow></math>,</span> and <code>we_onehot</code> for <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mrow><mi>𝑤</mi><mi>𝑒</mi></mrow><mo>,</mo><mrow><mi>𝑤</mi><mi>𝑎</mi></mrow><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow><mo>,</mo><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>5</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>.</span></p></li>
+<li><p>Write the five modules and the testbench; with the decoder <code>decn.sv</code> of <a href="../chapter-05/#lst:decn" class="xref">Listing 5.10</a> in the same folder, run, for example,</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> rf.vvp decn.sv mux2w.sv rf_read_tree.sv rf_read_andor.sv rf_read_index.sv rf_write_dec.sv tb_regfile.sv</span>
+<span class="ln"><span class="ex">vvp</span> rf.vvp</span></code></pre></div></figure></li>
+<li><p>Open the VCD in a waveform viewer and compare the three read ports during the address sequence.</p></li>
+<li><p>Count the gates of <code>rf_read_tree</code> and <code>rf_read_andor</code> for <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>W</mi><mo>=</mo><mn>8</mn></mrow></math> with the cost measure of this chapter.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  All three read ports agree for every address and register file; address 0 reads as zero although register 0 holds a non-zero value; the write decoder never enables register 0.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The supplied wrapper <code>lab05_board_top</code> (<a href="#lst:lab05-top" class="xref">Listing L.4</a>) holds fixed register contents, connects <code>sw[2:0]</code> to the read address, <code>sw[5:3]</code> to the write address and <code>sw[6]</code> to the write enable, and shows the read word on <code>led[3:0]</code> and the write enables on <code>led[11:4]</code>. It uses your <code>rf_read_index</code> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>W</mi><mo>=</mo><mn>4</mn></mrow></math> and your <code>rf_write_dec</code>. Assign the generic ports to the board’s pins in a constraints file, synthesise, program the board and step through the addresses. No clock is involved: the LEDs follow the switches at once.</p>
+<figure id="lst:lab05-top" class="listing"><figcaption><span class="num">Listing L.4</span> The supplied board wrapper for the laboratory.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.4 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> lab05_board_top (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [<span class="dv">6</span>:<span class="dv">0</span>]  sw,     <span class="co">// [2:0] ra, [5:3] wa, [6] we</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">11</span>:<span class="dv">0</span>] led     <span class="co">// [3:0] rd, [11:4] we_onehot</span></span>
+<span class="ln">);</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">logic</span> [<span class="dv">7</span>:<span class="dv">0</span>][<span class="dv">3</span>:<span class="dv">0</span>] regs;  <span class="co">// fixed contents, reg 7 first</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">assign</span> regs = {<span class="bn">4'h9</span>, <span class="bn">4'h3</span>, <span class="bn">4'hC</span>, <span class="bn">4'h5</span>, <span class="bn">4'hE</span>, <span class="bn">4'h7</span>, <span class="bn">4'h1</span>, <span class="bn">4'hF</span>};</span>
+<span class="ln"></span>
+<span class="ln">    rf_read_index #<span class="dt">(.W</span>(<span class="dv">4</span>)) u_read <span class="dt">(.regs</span>(regs),<span class="dt"> .ra</span>(sw[<span class="dv">2</span>:<span class="dv">0</span>]),</span>
+<span class="ln">                                   .rd(led[<span class="dv">3</span>:<span class="dv">0</span>]));</span>
+<span class="ln">    rf_write_dec u_write <span class="dt">(.wa</span>(sw[<span class="dv">5</span>:<span class="dv">3</span>]),<span class="dt"> .we</span>(sw[<span class="dv">6</span>]),</span>
+<span class="ln">                          .we_onehot(led[<span class="dv">11</span>:<span class="dv">4</span>]));</span>
+<span class="ln"></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Verification procedure.</strong>  Simulation checks every address and the decoder exhaustively; the board checks the pin assignment. Record the LEDs for all eight read addresses, which show the wrapper’s fixed 4-bit contents of <a href="#lst:lab05-top" class="xref">Listing L.4</a>, not the words of the prediction step, and for the three write cases of the prediction step.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Compare the costs of the tree and the AND–OR read port for <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>W</mi><mo>=</mo><mn>8</mn></mrow></math>.</span> Which is cheaper by the cost measure, and why might the measure mislead?</p></li>
+<li><p>What do the costs become for 32 registers of 32 bits (<a href="../chapter-05/#wex:rf-cost" class="xref">Worked Example 5.8</a>)? How many read multiplexers does a register file with two read ports need?</p></li>
+<li><p>Register 0 can be made to read zero in the read path (as here) or by never writing it and clearing it at start-up. What does each choice require, and which is safer if a fault ever writes to register 0?</p></li>
+<li><p>Why does <code>rf_read_index</code> contain no explicit multiplexer, and what does a synthesis tool have to build for it?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Address 0 reads the register’s value.</em> The zero has been forgotten in one architecture; check input 0 of the tree and the AND–OR loop bounds.</p></li>
+<li><p><em>An error such as “assert: … failed assertion packed_dims.size() == 1” or “sorry: packed array parameters are not supported yet”.</em> Icarus Verilog 12.0 and some 14.0 builds stop with a message like these when a packed two-dimensional <code>localparam</code> is connected to a port; other builds accept it. Declare a signal, assign the constant to it and connect the signal, as the wrapper does: this works in every version.</p></li>
+<li><p><em>All outputs are <span class="sans-serif">X</span>.</em> A select is unknown or a register word was never assigned in the testbench.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The prediction table; the five modules; the testbench and its output; the waveform; the cost comparison; answers to the analysis questions; the board table (or a statement that no board was available).</p>
+</section>
+<section id="sec:lab-open-function">
+<h3><span class="num">L.5.2</span>Open-ended part: one function, four building blocks</h3>
+<p>A plant engineer gives a five-input control function <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mtable><mtr><mtd columnalign="center" style="text-align: center"><mi>F</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>V</mi><mo>,</mo><mi>W</mi><mo>,</mo><mi>U</mi><mo>,</mo><mi>Y</mi><mo>,</mo><mi>Z</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mo>∑</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>2</mn><mo>,</mo><mn>3</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo>,</mo><mn>7</mn><mo>,</mo><mn>8</mn><mo>,</mo><mn>10</mn><mo>,</mo><mn>12</mn><mo>,</mo><mn>14</mn><mo>,</mo><mn>17</mn><mo>,</mo><mn>20</mn><mo>,</mo><mn>21</mn><mo>,</mo><mn>24</mn><mo>,</mo><mn>26</mn><mo>,</mo><mn>29</mn><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr><mtr><mtd columnalign="center" style="text-align: center"><mi>+</mi><mo>∑</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>11</mn><mo>,</mo><mn>18</mn><mo>,</mo><mn>22</mn><mo>,</mo><mn>31</mn><mo stretchy="true" form="postfix">)</mo></mrow></mtd></mtr></mtable></math> and expects to change it after commissioning. Implement it with one of: a decoder and OR gates; a multiplexer by Shannon expansion on variables of your choice; a multiplexer used as a lookup table; or a minimal two-level circuit from Karnaugh maps. Justify your choice by cost, by regularity and by how much of the circuit must change when one row of the function changes. Decide whether to use the don’t-cares, and what that does to a later change. Write a self-checking testbench that checks the 28 specified rows. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-arith">
+<h2><span class="num">L.6</span>Laboratory: building the ALU</h2>
+<p>This laboratory builds the arithmetic chain of the chapter, from one full adder to an ALU for a processor, and then asks how fast an adder must be. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with twelve switches and seven LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-alu">
+<h3><span class="num">L.6.1</span>Core experiment: from full adder to ALU</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to design and exhaustively test a parameterised adder from generate and propagate signals, predict the four signals of an adder–subtractor, design an ALU with a structure of your own to a given specification, verify it with a regression testbench, and show by simulation that it agrees with the chapter’s ALU.</p>
+<p><strong>Prerequisite concepts.</strong>  Full adders and ripple carry (<a href="../chapter-06/#sec:one-column" class="xref">Sections 6.2</a> and <a href="../chapter-06/#sec:ripple" class="xref">6.3</a>); generate and propagate (<a href="../chapter-06/#sec:cla" class="xref">Section 6.8</a>); subtraction and N, Z, C, V (<a href="../chapter-06/#sec:subtract" class="xref">Sections 6.4</a> and <a href="../chapter-06/#sec:overflow" class="xref">6.5</a>); comparison (<a href="../chapter-06/#sec:compare" class="xref">Section 6.6</a>); shifts (<a href="../chapter-06/#sec:shifters" class="xref">Section 6.9</a>); the ALU (<a href="../chapter-06/#sec:alu" class="xref">Section 6.10</a>).</p>
+<p><strong>Engineering context.</strong>  The ALU of <a href="../chapter-06/#sec:alu" class="xref">Section 6.10</a> is a component that a processor uses without change. A second team now proposes a differently organised ALU to the same specification; before it may replace the chapter’s, it must pass the same regression and agree with the chapter’s ALU on every row you can apply. The board version is a 4-bit instance, small enough to set by hand.</p>
+<p><strong>Design specification.</strong>  The chapter’s listings show one structure for each of these blocks. Your modules must use a different structure, given below; copying a listing does not meet the specification.</p>
+<ul>
+<li><p>Part 1: an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit adder <code>gp_adder</code> (parameter <code>N</code>; inputs <code>a</code>, <code>b</code>, <code>cin</code>; outputs <code>s</code>, <code>cout</code> and <code>c_msb</code>, the carry into the most significant column) written from the column signals <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>b</mi><mi>i</mi></msub></mrow></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><mo>⊕</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></math> of <a href="../chapter-06/#sec:cla" class="xref">Section 6.8</a>: in a generate loop of <code>assign</code> statements, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>c</mi><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow></msub><mo>=</mo><msub><mi>g</mi><mi>i</mi></msub><mo>+</mo><msub><mi>p</mi><mi>i</mi></msub><msub><mi>c</mi><mi>i</mi></msub></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>s</mi><mi>i</mi></msub><mo>=</mo><msub><mi>p</mi><mi>i</mi></msub><mo>⊕</mo><msub><mi>c</mi><mi>i</mi></msub></mrow></math>.</span> It contains no full-adder instances and no <code>+</code>.</p></li>
+<li><p>Part 2: an adder–subtractor <code>addsub_gp</code> with the ports of <a href="../chapter-06/#lst:addsub" class="xref">Listing 6.5</a> (inputs <code>a</code>, <code>b</code>, <code>sub</code>; outputs <code>y</code>, <code>n</code>, <code>z</code>, <code>c</code>, <code>v</code>), built on one <code>gp_adder</code>, with V taken from the carries, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="normal">V</mi><mo>=</mo><msub><mi>c</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub><mo>⊕</mo><msub><mi>c</mi><mi>N</mi></msub></mrow></math> (<a href="../chapter-06/#sec:overflow" class="xref">Section 6.5</a>), not from the signs of the operands.</p></li>
+<li><p>Part 3: an ALU <code>alu_onehot</code> with the interface of <a href="../chapter-06/#fig:alu" class="xref">Figure 6.8</a>(a) and the codes of <a href="../chapter-06/#tab:alu-ctrl" class="xref">Table 6.4</a>, organised as an explicit <em>operation decoder</em>, which turns <code>alu_ctrl</code> into one select signal per operation (all 0 for an unused code), one <code>addsub_gp</code> for all arithmetic and comparison, and an AND–OR <em>result multiplexer</em> driven by the one-hot selects, the decoder-and-AND–OR form of the previous chapter. It contains no <code>case</code> statement.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  <code>gp_adder</code>, <code>addsub_gp</code> and <code>alu_onehot</code>, in separate files, each starting with <code>`timescale 1ns/1ps</code> and <code>`default_nettype none</code>. The supplied file <code>alu_onehot_as_alu.sv</code> presents <code>alu_onehot</code> under the name <code>alu</code>, so that the regression testbench and the board wrapper can be used unchanged; compile it instead of the chapter’s <code>alu.sv</code>, never together with it. The supplied files are in <code>code/week06/rtl/</code> and <code>code/week06/tb/</code>.</p>
+<p><strong>Testbench requirements.</strong>  For Part 1 write a self-checking testbench that applies all 512 input combinations of a 4-bit <code>gp_adder</code>, compares <code>{cout, s}</code> with <code>a + b + cin</code> computed in the testbench, and compares it with the chapter’s <code>rca</code> (<a href="../chapter-06/#lst:rca" class="xref">Listing 6.3</a>) instantiated on the same inputs. For Part 2 extend it to <code>addsub_gp</code> at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>=</mo><mn>4</mn></mrow></math>,</span> with the expected N, Z, C and V computed from integer arithmetic and the ranges, not from the design’s expressions, and compare every output with the chapter’s <code>addsub</code>. For Part 3 run the supplied regression testbench <code>tb_alu.sv</code> unchanged on your ALU (through <code>alu_onehot_as_alu.sv</code>); then extend your testbench to instantiate <code>alu_onehot</code> and the chapter’s <code>alu</code> (<a href="../chapter-06/#lst:alu" class="xref">Listing 6.10</a>) side by side and compare all four outputs for every code with all 256 operand pairs at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑋</mi><mi>𝐿</mi><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>4</mn></mrow></math> and for many pseudo-random rows at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑋</mi><mi>𝐿</mi><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>32</mn></mrow></math>.</span></p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> For the 4-bit adder–subtractor, fill in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math>,</span> N, Z, C and V for these values of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mi>a</mi><mo>,</mo><mi>b</mi><mo>,</mo><mrow><mi>𝑠</mi><mi>𝑢</mi><mi>𝑏</mi></mrow><mo stretchy="true" form="postfix">)</mo></mrow></math>:</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mn>𝟢𝟣𝟣𝟣</mn><mo>,</mo><mn>𝟢𝟢𝟢𝟣</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mn>𝟣𝟣𝟣𝟣</mn><mo>,</mo><mn>𝟢𝟢𝟢𝟣</mn><mo>,</mo><mn>0</mn><mo stretchy="true" form="postfix">)</mo></mrow></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mn>𝟢𝟢𝟣𝟢</mn><mo>,</mo><mn>𝟢𝟣𝟢𝟣</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mn>𝟣𝟢𝟢𝟢</mn><mo>,</mo><mn>𝟢𝟢𝟢𝟣</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="true" form="prefix">(</mo><mn>𝟢𝟣𝟢𝟢</mn><mo>,</mo><mn>𝟢𝟣𝟢𝟢</mn><mo>,</mo><mn>1</mn><mo stretchy="true" form="postfix">)</mo></mrow></math>.</span> Say for each row whether the unsigned and the signed result is correct.</p></li>
+<li><p>Write Part 1 and its testbench; run, for example,</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> p1.vvp full_adder.sv rca.sv gp_adder.sv tb_lab06.sv</span>
+<span class="ln"><span class="ex">vvp</span> p1.vvp</span></code></pre></div></figure></li>
+<li><p>Write Part 2, extend the testbench, and compare the simulation with your predictions.</p></li>
+<li><p>Write Part 3 and run <code>tb_alu.sv</code> on it until it passes:</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> reg.vvp gp_adder.sv addsub_gp.sv alu_onehot.sv alu_onehot_as_alu.sv tb_alu.sv</span>
+<span class="ln"><span class="ex">vvp</span> reg.vvp</span></code></pre></div></figure><p>Then run your comparison with the chapter’s <code>alu.sv</code>, without the adapter:</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> cmp.vvp full_adder.sv rca.sv addsub.sv alu.sv gp_adder.sv addsub_gp.sv alu_onehot.sv tb_lab06.sv</span>
+<span class="ln"><span class="ex">vvp</span> cmp.vvp</span></code></pre></div></figure></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The adder and the adder–subtractor pass every row and agree with the chapter’s modules. The regression testbench prints one <code>TB RESULT: PASS</code> line; any mismatch prints the operation, the operands and the expected result. The two ALUs agree on every row, including the six unused codes.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The supplied wrapper <code>lab06_board_top</code> (<a href="#lst:lab06-top" class="xref">Listing L.5</a>) instantiates a module named <code>alu</code>; compiled with the adapter <code>alu_onehot_as_alu.sv</code>, that module is your ALU. With <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑋</mi><mi>𝐿</mi><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>4</mn></mrow></math>,</span> <code>sw[3:0]</code> is <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math>,</span> <code>sw[7:4]</code> is <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math>,</span> <code>sw[11:8]</code> is <code>alu_ctrl</code>, <code>led[3:0]</code> shows <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math>,</span> and <code>led[4]</code>, <code>led[5]</code> and <code>led[6]</code> show <code>zero</code>, <code>lt</code> and <code>ltu</code>. Assign the generic ports to the board’s pins in a constraints file, synthesise, program the board, and repeat three rows of your prediction table, comparing <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> and Z (<code>zero</code>; N, C and V are not brought out to the LEDs), and two shifts (at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑋</mi><mi>𝐿</mi><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>4</mn></mrow></math> the shift amount is <code>sw[5:4]</code>). The design has no clock: once programmed, the LEDs show the result for the switches as they are set.</p>
+<figure id="lst:lab06-top" class="listing"><figcaption><span class="num">Listing L.5</span> The supplied board wrapper for the laboratory.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.5 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> lab06_board_top (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [<span class="dv">11</span>:<span class="dv">0</span>] sw,  <span class="co">// [11:8] alu_ctrl, [7:4] b, [3:0] a</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">6</span>:<span class="dv">0</span>]  led  <span class="co">// [6] ltu, [5] lt, [4] zero, [3:0] y</span></span>
+<span class="ln">);</span>
+<span class="ln">    alu #<span class="dt">(.XLEN</span>(<span class="dv">4</span>)) u_alu (</span>
+<span class="ln">        .a(sw[<span class="dv">3</span>:<span class="dv">0</span>]),<span class="dt"> .b</span>(sw[<span class="dv">7</span>:<span class="dv">4</span>]),<span class="dt"> .alu_ctrl</span>(sw[<span class="dv">11</span>:<span class="dv">8</span>]),</span>
+<span class="ln">        .y(led[<span class="dv">3</span>:<span class="dv">0</span>]),<span class="dt"> .zero</span>(led[<span class="dv">4</span>]),<span class="dt"> .lt</span>(led[<span class="dv">5</span>]),<span class="dt"> .ltu</span>(led[<span class="dv">6</span>])</span>
+<span class="ln">    );</span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Verification procedure.</strong>  Simulation checks the adder and the adder–subtractor exhaustively at four bits, the ALU with the regression, and all three modules against the chapter’s versions; the board checks the pin assignment and the wrapper.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>In which rows of your prediction table is exactly one interpretation correct? How do C and V show it for an addition, and how for a subtraction?</p></li>
+<li><p>At <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑋</mi><mi>𝐿</mi><mi>𝐸</mi><mi>𝑁</mi></mrow><mo>=</mo><mn>32</mn></mrow></math>,</span> why does SRA with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>b</mi><mo>=</mo><mn>33</mn></mrow></math> give the same result as with <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>b</mi><mo>=</mo><mn>1</mn></mrow></math>?</span> What would a shifter that used all of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> do?</p></li>
+<li><p>A branch unit needs three signals from the ALU. Which, and why is no flag register needed?</p></li>
+<li><p>The regression testbench checks the six unused codes. Why does a processor designer care what an ALU does with a code that no instruction should produce?</p></li>
+<li><p>Your ALU and the chapter’s agree on every row you applied. What does this agreement show, what would it fail to show if both had the same mistake, and which of your checks does not depend on the chapter’s ALU at all? Which of the two structures is easier to extend with an eleventh operation, and why?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>The message “sorry: constant selects in always_* processes …”.</em> Icarus Verilog 14.0, the version used to validate this laboratory, prints this “sorry” message for a constant bit-select such as <code>sum[3]</code> inside <code>always_comb</code>; the book’s validation rule treats any such message as a failure. Move the selection into an <code>assign</code> statement, as <a href="../chapter-06/#lst:alu" class="xref">Listing 6.10</a> does.</p></li>
+<li><p><em>Two modules named <code>alu</code>.</em> The chapter’s <code>alu.sv</code> and <code>alu_onehot_as_alu.sv</code> both define <code>alu</code>; compile exactly one of them in each run.</p></li>
+<li><p><em>SLT fails for some operands only.</em> <code>lt</code> is probably taken from N alone; it must be <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi mathvariant="normal">N</mi><mo>⊕</mo><mi mathvariant="normal">V</mi></mrow></math>.</span></p></li>
+<li><p><em>SRA fills with zeros.</em> The operand of <code>&gt;&gt;&gt;</code> is unsigned; use <code>$signed(a) &gt;&gt;&gt; shamt</code>.</p></li>
+<li><p><em>The carry is always 0.</em> The sum is assigned to a signal of the operand width; widen the destination to keep the carry.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The prediction table; the three modules; the testbench with its comparisons against the chapter’s modules, and its output; the regression output; answers to the analysis questions; the board table (or a statement that no board was available).</p>
+</section>
+<section id="sec:lab-open-adder">
+<h3><span class="num">L.6.2</span>Open-ended part: how fast is fast enough?</h3>
+<p>A 16-bit adder must deliver its sum and carry-out within 15 gate delays, in the gate-delay model with one time unit per gate whatever its number of inputs, and with no more than 120 gates. Choose an architecture (ripple carry, lookahead blocks of a size of your choice, lookahead on two levels, or a mixture) and justify it. Describe it as a simulation-only timing model with a delay of one unit on every gate, written either as a primitive, <code>and #1 g0 (g[0], a[0], b[0]);</code>, or as one <code>assign #1</code> per gate as in the third chapter, kept apart from synthesisable RTL. Find input rows that make it settle as late as possible, by argument, by search or both, and measure the settling time in simulation; count its gates from your own description. Say what you trust more, the gate-delay model or a synthesis report, and why. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-storage">
+<h2><span class="num">L.7</span>Laboratory: latches, flip-flops and button synchronisation</h2>
+<p>This laboratory first looks inside the storage elements of the chapter, in simulation, and then builds the path that every later laboratory uses to read a push button. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with a clock, two push buttons and two LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-storage">
+<h3><span class="num">L.7.1</span>Core experiment: a latch, a flip-flop and a clean button press</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to predict and explain the behaviour of an SR latch, a D latch and a two-latch flip-flop at gate level; design a synchronised, edge-detected push-button input; and explain what simulation can and cannot show about it.</p>
+<p><strong>Prerequisite concepts.</strong>  The SR and D latches (<a href="../chapter-07/#sec:sr-latch" class="xref">Sections 7.2</a> and <a href="../chapter-07/#sec:d-latch" class="xref">7.3</a>); the D flip-flop (<a href="../chapter-07/#sec:dff" class="xref">Section 7.4</a>); resets (<a href="../chapter-07/#sec:enable-reset" class="xref">Section 7.5</a>); synchronisers and edge detectors (<a href="../chapter-07/#sec:sync-design" class="xref">Section 7.8</a>); <code>always_ff</code> (<a href="../chapter-07/#sec:sv-state" class="xref">Section 7.9</a>) and clocked testbenches (<a href="../chapter-07/#sec:clocked-tb" class="xref">Section 7.10</a>, <a href="../chapter-07/#wex:enreg-tb" class="xref">Worked Example 7.8</a>).</p>
+<p><strong>Engineering context.</strong>  A push button is the first input from the outside world that a clocked design meets. It changes at any moment, and it bounces. The path built here, a synchroniser followed by an edge detector, is how the later laboratories read buttons; the bounce it leaves in place is removed by a circuit of the next chapter (for further study).</p>
+<p><strong>Design specification.</strong> </p>
+<ul>
+<li><p>Part 1 (simulation only, supplied): gate models of the NOR and NAND latches, the D latch and the two-latch flip-flop (modules <code>sr_latch_nor</code>, <code>sr_latch_nand</code>, <code>d_latch_gates</code>, <code>dff_gates</code>), with one time unit of 1 ns per gate, and the testbenches <code>tb_sr_latch.sv</code> and <code>tb_storage_gates.sv</code>. These models describe loops of gates with delays; they are not synthesisable designs. <code>tb_storage_gates.sv</code> also uses the behavioural <code>d_latch</code> and <code>dff</code> of <a href="../chapter-07/#lst:dff" class="xref">Listings 7.5</a> and <a href="../chapter-07/#lst:d-latch" class="xref">7.10</a>. The supplied files are in <code>code/week07/models/</code>, <code>code/week07/rtl/</code> and <code>code/week07/tb/</code>; in <code>tb_sr_latch.sv</code> the instance <code>eq</code> is the NOR latch whose gate delays are the parameters <code>D1</code> and <code>D2</code>.</p></li>
+<li><p>Part 2: a module <code>lab07_button</code> with inputs <code>clk</code>, <code>rst_n</code> (asynchronous, active-low) and <code>btn</code>, and output <code>led[1:0]</code>. <code>led[1]</code> shows the synchronised button; <code>led[0]</code> changes state once for each rising edge of the synchronised button; <code>rst_n</code> clears both.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  <code>sync2</code>, <code>edge_detect</code> and <code>tff</code> from the chapter (or your own versions), and <code>lab07_button</code>, which you write, each in its own file starting with <code>`timescale 1ns/1ps</code> and <code>`default_nettype none</code>.</p>
+<p><strong>Testbench requirements.</strong>  Part 1 uses the supplied testbenches. For Part 2 use the supplied <code>tb_lab07_button.sv</code> unchanged; it models a press and a release that bounce, then a clean press. Add a testbench of your own with two further cases: a press held for twenty clock cycles, and a press of 3 ns that begins and ends between two rising edges.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> For the NOR latch, write <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>Q</mi><mo accent="true">¯</mo></mover></math> for the sequence set, hold, reset, hold, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><mo>=</mo><mi>R</mi><mo>=</mo><mn>1</mn></mrow></math>,</span> release of both together. For the waveform of <code>tb_storage_gates.sv</code> (read its stimulus), sketch the outputs of the D latch and of the flip-flop.</p></li>
+<li><p>Run Part 1, for example</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> sr.vvp sr_latch_nor.sv <span class="dt">\</span></span>
+<span class="ln">         sr_latch_nand.sv tb_sr_latch.sv</span>
+<span class="ln"><span class="ex">vvp</span> sr.vvp</span>
+<span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> st.vvp sr_latch_nor.sv d_latch_gates.sv <span class="dt">\</span></span>
+<span class="ln">         dff_gates.sv d_latch.sv dff.sv tb_storage_gates.sv</span>
+<span class="ln"><span class="ex">vvp</span> st.vvp</span></code></pre></div></figure><p>open the waveform files in a waveform viewer, and compare them with your predictions.</p></li>
+<li><p>In <code>tb_sr_latch.sv</code>, give the instance <code>eq</code> the delays <code>.D1(2), .D2(2)</code> and then <code>.D1(3), .D2(1)</code>, and observe the release of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><mo>=</mo><mi>R</mi><mo>=</mo><mn>1</mn></mrow></math> each time. The testbench’s checks assume equal delays of one unit, so it now reports failures; read the waveform, not the verdict.</p></li>
+<li><p>Write <code>lab07_button</code> and run the supplied testbench until it passes. Note how many times the LED changes in each phase.</p></li>
+<li><p>Run your own testbench and explain its results.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The released NOR latch oscillates when its two gates are equally fast and settles when they are not; which state it settles in depends on which gate is faster. The D latch follows <code>d</code> while <code>clk</code> is 1; the flip-flop changes only after rising edges. In Part 2, the supplied testbench prints how often the LED changed in each phase; a bouncing press changes it more than once.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  Connect the generic ports to the board in a constraints file: <code>clk</code> to the board’s oscillator, <code>btn</code> to one push button, <code>rst_n</code> to a second button (or another input that is 1 when not pressed), <code>led[0]</code> and <code>led[1]</code> to two LEDs. Declare the clock period in the constraints, so that the tools check every path against <a href="../chapter-07/#eq:setup" class="xref">Equation (7.2)</a>. Synthesise, program the board and press the button twenty times, counting how often <code>led[0]</code> fails to change or changes twice. Record the board and the counts; the result depends on the button, and no particular count is expected.</p>
+<p><strong>Verification procedure.</strong>  Simulation checks the design against its specification, including a modelled bounce. It cannot show metastability, and it shows only the bounce that the testbench models; the board shows the real button.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Why does the release of the button change the LED, although the LED was meant to change on presses only?</p></li>
+<li><p>The synchroniser is in place. Why does it not remove the bounce?</p></li>
+<li><p>What would happen if <code>btn</code> were connected to the clock input of the T flip-flop? Which rule of <a href="../chapter-07/#pri:synchronous" class="xref">Principle 7.11</a> would that break?</p></li>
+<li><p>What happened to the 3 ns press of your own testbench, and would the same happen on the board?</p></li>
+<li><p>The simulation never shows metastability. What in your design deals with it anyway, and why can the simulation not prove that it is enough?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>The LED changes at every clock cycle while the button is held.</em> The T input is driven by the synchronised level instead of the edge pulse.</p></li>
+<li><p><em><code>led</code> is <span class="sans-serif">X</span>.</em> A flip-flop has no reset, or <code>rst_n</code> is never applied in the testbench.</p></li>
+<li><p><em>Nothing ever changes.</em> <code>rst_n</code> is held at 0: it is active-low.</p></li>
+<li><p><em>The LED changes one cycle too early or too late.</em> Count the stages: two in the synchroniser, one in the edge detector’s memory, and the T flip-flop.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The predictions and the simulated waveforms of Part 1, with an explanation of every difference; <code>lab07_button</code> and your testbench with their output; the answers to the analysis questions; the board table (or a statement that no board was available).</p>
+</section>
+<section id="sec:lab-open-event">
+<h3><span class="num">L.7.2</span>Open-ended part: catching a short event</h3>
+<p>A sensor produces pulses that can be much shorter than the clock period, as short as 0.5 ns with a 10 ns clock, and at least six clock periods apart. Design a circuit that sets a synchronous flag <code>event_flag</code> for each pulse and keeps it set until the consumer answers with <code>ack</code>, a pulse of one clock cycle. No pulse may be missed or counted twice within the stated rate, and a pulse that arrives before the previous one has been acknowledged must be reported. Choose the architecture, for example a latch set by the pulse, a flip-flop with an asynchronous set, a faster sampling clock or a combination, and the protocol between capture and acknowledgement. Argue why your design is reliable, including metastability and the minimum spacing of pulses; state what it uses in resources; and write a testbench that models short pulses at random phases. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-counters">
+<h2><span class="num">L.8</span>Laboratory: completing the register file</h2>
+<p>The laboratory of the fifth chapter built the steering logic of a register file, its read multiplexers and its write decoder, without anything to store. This laboratory adds the storage, checks the result against the register file of the chapter, and adds the program counter. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with a clock, at least eleven switches, two push buttons and sixteen LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-counters">
+<h3><span class="num">L.8.1</span>Core experiment: completing the register file and program counter</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to build a register file from registers, a decoder and multiplexers; verify it against a reference model with a random self-checking testbench; explain what a read returns in the cycle in which the same register is written; and connect push buttons to a clocked design through a synchroniser, a debouncer and an edge detector.</p>
+<p><strong>Prerequisite concepts.</strong>  The enabled register of the previous chapter; the register file and the program counter (<a href="../chapter-08/#sec:regfile-pc" class="xref">Section 8.8</a>); prescalers (<a href="../chapter-08/#sec:timers" class="xref">Section 8.6</a>) and the counter-based debouncer (<a href="../chapter-08/#sec:debouncer" class="xref">Section 8.6.1</a>, read before the session); clocked testbenches (<a href="../chapter-08/#sec:sv-counters" class="xref">Section 8.7</a>); the read multiplexers and the write decoder of the fifth chapter’s laboratory.</p>
+<p><strong>Engineering context.</strong>  The register file of a 32-bit processor, as in <a href="../chapter-08/#sec:regfile-pc" class="xref">Section 8.8</a>, has 32 registers of 32 bits. Here it is built at a size that fits on a board, 8 registers of 8 bits, from parts that are already tested, and then compared with the parameterised register file of <a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a> at that size.</p>
+<p><strong>Design specification.</strong> </p>
+<ul>
+<li><p>A module <code>regfile_struct</code> with the ports of <a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a> for 8 registers of 8 bits (<code>clk</code>, <code>we</code>, <code>wa[2:0]</code>, <code>wd[7:0]</code>, <code>ra1[2:0]</code>, <code>ra2[2:0]</code>, <code>rd1[7:0]</code>, <code>rd2[7:0]</code>), and an asynchronous active-low reset <code>rst_n</code> that clears the stored registers (a laboratory convenience, so that the LEDs start at 0; the register file of <a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a> has none), built from your write decoder and read multiplexers of the fifth chapter and seven enabled registers of the previous chapter. Register 0 is not stored and reads as zero; a write to it is ignored.</p></li>
+<li><p>A board top <code>lab08_top</code> with the generic ports <code>clk</code>, <code>rst_n</code>, <code>btn[1:0]</code>, <code>sw[15:0]</code> and <code>led[15:0]</code>. <code>sw[7:0]</code> is the write data and <code>sw[10:8]</code> the register address, used both as the write address and as read address 1 (read port 2 is not used: tie <code>ra2</code> to 0; <code>sw[15:11]</code> are spare); each press of <code>btn[0]</code> writes once, and each press of <code>btn[1]</code> advances a program counter (<code>pc_reg</code> and a +4 adder) by 4. <code>led[7:0]</code> shows read port 1, and <code>led[15:8]</code> shows <code>pc[9:2]</code>, the instruction index, so that <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> presses show <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math>.</span></p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  <code>regfile_struct</code> and <code>lab08_top</code>, which you write; your read multiplexer and write decoder of the fifth chapter; <code>enreg</code>, <code>sync2</code> and <code>edge_detect</code> of the previous chapter; <code>modn</code>, <code>debounce</code> and <code>pc_reg</code> of this chapter. Each module is in its own file starting with <code>`timescale 1ns/1ps</code> and <code>`default_nettype none</code>.</p>
+<p><strong>Testbench requirements.</strong>  Write a testbench that compares <code>regfile_struct</code> with <code>regfile</code> (<a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a>) at the same size, cycle by cycle, over at least 1000 random cycles from a fixed seed: first write every register once, so that neither design holds <span class="sans-serif">X</span>, then random writes and reads, including writes to register 0 and reads of the register being written. For the top, use the supplied <code>tb_lab08.sv</code> unchanged; it drives the board ports with bouncing buttons and scaled-down debounce times. The supplied files are in <code>code/week08/</code>: <code>tb/tb_lab08.sv</code>, and <code>modn</code>, <code>debounce</code>, <code>pc_reg</code> and <code>regfile</code> in <code>rtl/</code>; <code>enreg</code>, <code>sync2</code> and <code>edge_detect</code> are your files of the previous chapter’s laboratory, or those of <code>code/week07/rtl/</code>.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> For the sequence “write <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">3</mn><mi mathvariant="normal">C</mi></mrow><mn>16</mn></msub></math> to register 5, then read register 5 in the same cycle as writing <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">A</mi><mn mathvariant="normal">1</mn></mrow><mn>16</mn></msub></math> to it, then read it again”, write what <code>rd1</code> shows in each cycle. Do the same for a write to register 0.</p></li>
+<li><p>Write <code>regfile_struct</code> and your comparison testbench; run them until they pass, for example</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> rf.vvp enreg.sv decn.sv <span class="dt">\</span></span>
+<span class="ln">         rf_write_dec.sv rf_read_index.sv regfile.sv <span class="dt">\</span></span>
+<span class="ln">         regfile_struct.sv tb_rf.sv</span>
+<span class="ln"><span class="ex">vvp</span> rf.vvp</span></code></pre></div></figure></li>
+<li><p>Write <code>lab08_top</code> and run the supplied testbench until it passes.</p></li>
+<li><p>Count the flip-flops and the multiplexer inputs of your design at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>8</mn><mo>×</mo><mn>8</mn></mrow></math> and at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>32</mn><mo>×</mo><mn>32</mn></mrow></math>.</span></p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The two register files agree in every cycle. In the cycle of a write, a read of the same register shows the old value; after the edge it shows the new one. Register 0 always reads 0. In the supplied testbench each bouncing press writes once, and the program counter advances by 4 for each press of the second button.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  Connect the generic ports in a constraints file: <code>clk</code> to the board’s oscillator, the two buttons, the switches and the LEDs. Declare the clock period in the constraints. Set the prescaler and debounce parameters for the board’s clock frequency: with a 100 MHz clock, a tick every 100 000 cycles (1 ms) and a debounce count of 8 ticks (8 ms). Synthesise, program the board, write a few registers, read them back and step the program counter. Press <code>btn[1]</code> a counted number of times and compare the count with the instruction index on <code>led[15:8]</code>; note how many presses gave exactly one step.</p>
+<p><strong>Verification procedure.</strong>  The comparison testbench checks the structural design against the reference model at every cycle; the supplied testbench checks the top through its ports, with modelled bounce. Neither shows the board’s real buttons, and simulation cannot show metastability. The board run checks the real buttons.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Why does a read in the cycle of a write show the old value, and why is that what a processor executing <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>R</mi><mn>5</mn></msub><mo>←</mo><msub><mi>R</mi><mn>5</mn></msub><mo>+</mo><msub><mi>R</mi><mn>6</mn></msub></mrow></math> in one cycle needs?</p></li>
+<li><p>How many flip-flops and how many multiplexer data inputs does your design need at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>32</mn><mo>×</mo><mn>32</mn></mrow></math>?</span> Which grows faster as the register file grows?</p></li>
+<li><p>The register file of <a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a> has no reset, and yours has one only as a laboratory convenience. Without it, what would a never-written register read in simulation, and on the board?</p></li>
+<li><p>What would happen on the board without the debouncer? Without the synchroniser?</p></li>
+<li><p>Why is the +4 adder outside <code>pc_reg</code>?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Register 0 reads <span class="sans-serif">X</span>.</em> Input 0 of a read multiplexer is not tied to zero.</p></li>
+<li><p><em>A write lands in two registers, or in none.</em> Check the write decoder’s enable and the width of the address.</p></li>
+<li><p><em>The comparison fails only at the start.</em> A register is read before it is first written; write every register in the first phase of the testbench.</p></li>
+<li><p><em>One press writes several times.</em> The edge detector is missing, the debouncer’s count is too small for the testbench’s bounce, or the prescaler parameters are still the simulation values.</p></li>
+<li><p><em>Nothing changes on the board.</em> The design is held in reset (<code>rst_n</code> is active-low, so a button or switch that gives 0 at rest keeps it at 0), or the prescaler parameters are far too large.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  Your predictions with the simulated values; <code>regfile_struct</code>, <code>lab08_top</code> and your comparison testbench with their output; the answers to the analysis questions; the board notes, or a statement that no board was available.</p>
+</section>
+<section id="sec:lab-open-stopwatch">
+<h3><span class="num">L.8.2</span>Open-ended part: a stopwatch with a clean button</h3>
+<p>Design a stopwatch for the board: one button starts and stops it, another resets it, and it shows at least seconds and tenths of a second (or minutes and seconds) on the board’s displays or LEDs. It runs from the board’s clock. You decide the prescaler structure and the tick rates; the debounce time and method; whether to count in binary and convert for display or to count in cascaded decimal digits (the sixth chapter compared decimal and binary arithmetic); and, if the board has multiplexed seven-segment displays, how to drive them, for example with a counter that selects one digit at a time. Real time is far too slow to simulate directly: decide how your testbench shortens it, and argue why the shortened design still says something about the real one. State the accuracy of your stopwatch and what limits it. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-fsm">
+<h2><span class="num">L.9</span>Laboratory: sequence detection and FSM minimisation</h2>
+<p>This laboratory takes two state machines from paper to simulation and to a board: a detector designed from a specification, and a machine handed over by someone else and reduced to its essentials. In both cases the question is the same: how do you know that two descriptions behave identically? It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with a clock, a switch, two push buttons (or a second switch for the reset) and four LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-fsm">
+<h3><span class="num">L.9.1</span>Core experiment: detect, minimise, prove</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to design a Moore and a Mealy detector for a bit pattern with overlap, by hand and in SystemVerilog; minimise a supplied state table by partition refinement, with a witness for every split; show by simulation, with an independent model and lockstep comparison, that two implementations behave identically; and step a state machine on a board one input bit at a time.</p>
+<p><strong>Prerequisite concepts.</strong>  State diagrams and tables (<a href="../chapter-09/#sec:fsm-spec" class="xref">Section 9.2</a>), Moore and Mealy machines (<a href="../chapter-09/#sec:moore-mealy" class="xref">Section 9.3</a>), detector design (<a href="../chapter-09/#sec:fsm-design" class="xref">Section 9.5</a>), partition refinement (<a href="../chapter-09/#sec:minimisation" class="xref">Section 9.6</a>), SystemVerilog state machines and their testbenches (<a href="../chapter-09/#sec:fsm-sv" class="xref">Section 9.8</a>); the synchroniser and edge detector of the seventh chapter and the debouncer of the eighth, used as supplied modules.</p>
+<p><strong>Engineering context.</strong>  A serial data stream marks the start of each message with a fixed bit pattern, and a receiver must recognise it however it is preceded. Each group receives its own four-bit pattern from the instructor.</p>
+<p><strong>Design specification.</strong> </p>
+<ul>
+<li><p><em>Part A.</em> Modules <code>det_moore</code> and <code>det_mealy</code> detect the group’s pattern with overlap. Ports: <code>clk</code>, <code>reset</code> (synchronous, active high), <code>en</code> (the machine moves only at edges where <code>en</code> = 1), <code>x</code> and <code>found</code>; <code>det_mealy</code> also outputs its state code <code>q[1:0]</code>. The Moore <code>found</code> is 1 after the enabled edge that reads the last bit of the pattern; the Mealy <code>found</code> while that bit is at the input.</p></li>
+<li><p><em>Part B.</em> The supplied module <code>fsm_orig</code> (<code>rtl/fsm_orig.sv</code>) is a first draft with eight states, reset state A, input <code>x</code> and Moore output <code>z</code>:</p>
+<div class="center">
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">present</th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi><mo>=</mo><mn>0</mn></mrow></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi><mo>=</mo><mn>1</mn></mrow></math></th>
+<th style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>z</mi></math></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">A</td>
+<td style="text-align: center;">H</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">B</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">C</td>
+<td style="text-align: center;">D</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">D</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">F</td>
+<td style="text-align: center;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">E</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">H</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">F</td>
+<td style="text-align: center;">B</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">G</td>
+<td style="text-align: center;">G</td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">0</td>
+</tr>
+<tr>
+<td style="text-align: left;">H</td>
+<td style="text-align: center;">C</td>
+<td style="text-align: center;">E</td>
+<td style="text-align: center;">0</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Minimise it by hand by partition refinement and describe the reduced machine as <code>fsm_min</code>, with the same ports.</p></li>
+<li><p><em>Board.</em> The supplied top <code>lab09_board_top</code> (<code>rtl/lab09_board_top.sv</code>) has the generic ports <code>clk</code>, <code>rst_n</code>, <code>sw[3:0]</code>, <code>btn</code> and <code>led[3:0]</code>. <code>sw[0]</code>, through a synchroniser, is the input bit. Each press of <code>btn</code> passes through the synchroniser, the debouncer and the edge detector and becomes a one-cycle pulse that is the detectors’ <code>en</code>: one press, one input bit. <code>led[0]</code> shows the Moore <code>found</code>, <code>led[1]</code> the Mealy <code>found</code>, and <code>led[3:2]</code> the Mealy state code.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  <code>det_moore</code>, <code>det_mealy</code> and <code>fsm_min</code>, which you write; <code>fsm_orig</code> and <code>lab09_board_top</code>, supplied; <code>sync2</code> and <code>edge_detect</code> of the seventh chapter, <code>modn</code> and <code>debounce</code> of the eighth. Each module is in its own file starting with <code>`default_nettype none</code>. The supplied files are in <code>code/week09/rtl/</code> and <code>code/week09/tb/</code>, the earlier modules in <code>code/week07/rtl/</code> and <code>code/week08/rtl/</code>.</p>
+<p><strong>Testbench requirements.</strong>  Write one testbench that</p>
+<ul>
+<li><p>checks both detectors against an independent model, a shift register of the last four inputs, on every cycle;</p></li>
+<li><p>checks that the Mealy <code>found</code>, delayed by a register that loads only when <code>en</code> = 1, equals the Moore <code>found</code>;</p></li>
+<li><p>runs <code>fsm_orig</code> and <code>fsm_min</code> in lockstep and counts the cycles in which their outputs differ;</p></li>
+<li><p>applies each witness sequence of your minimisation from the states it separates (drive <code>fsm_orig</code> there from reset first);</p></li>
+<li><p>applies a reset in the middle of a run, and at least 3000 random inputs from a fixed seed, some with <code>en</code> = 0;</p></li>
+<li><p>prints <code>CHECK FAIL</code> lines and one <code>TB RESULT</code> line.</p></li>
+</ul>
+<p>For further study: add counters of the states visited and the transitions taken by <code>fsm_orig</code>. For the board top, use the supplied <code>tb/tb_lab09_top.sv</code>, setting its parameters <code>PATTERN</code> and <code>STREAM</code> to your pattern and your prediction stream.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> Choose a 16-bit input stream that contains your pattern at least twice, once overlapping, and write the expected Moore and Mealy <code>found</code> for every bit.</p></li>
+<li><p>Draw both detectors, derive their tables and write them in SystemVerilog.</p></li>
+<li><p>Minimise <code>fsm_orig</code>: give every partition, the signatures, a witness for every split and the reduced table. Write <code>fsm_min</code>.</p></li>
+<li><p>Write the testbench and run it until it passes, for example</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> lab.vvp fsm_orig.sv fsm_min.sv <span class="dt">\</span></span>
+<span class="ln">         det_moore.sv det_mealy.sv tb_lab.sv</span>
+<span class="ln"><span class="ex">vvp</span> lab.vvp</span></code></pre></div></figure><p>(The <code>\</code> continues the command on the next line in a Unix shell; on Windows type the command on one line.)</p></li>
+<li><p><em>Break it.</em> Introduce one wrong entry into <code>fsm_min</code>, for example one successor in the wrong block, and record which check catches it and after how many cycles. Then undo the change.</p></li>
+<li><p>Run the supplied board testbench with your pattern.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The Mealy <code>found</code> is 1 one cycle before the Moore <code>found</code>, and equal to it after a register. The original and the reduced machines never differ. Each witness sequence makes the outputs of the two states it separates differ in <code>fsm_orig</code>, and the wrong reduced machine is caught.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  Connect the generic ports in a constraints file: <code>clk</code> to the board’s oscillator, <code>rst_n</code> to a button that reads low while pressed (for example the CPU RESET button of the Nexys A7) or to a switch held up for normal running, <code>sw[0]</code>, <code>btn</code> and <code>led[3:0]</code>; declare the clock period. Set the prescaler and debounce parameters of the top for the board’s clock: with a 100 MHz clock the defaults give a 1 ms tick and an 8 ms debounce. Synthesise, program the board, reset, and step through your prediction stream: set <code>sw[0]</code>, press <code>btn</code>, and compare the LEDs with your prediction. If the tool reports the encoding it chose for your state machines, note it.</p>
+<p><strong>Verification procedure.</strong>  The testbench checks the detectors against the model and the two Part-B machines against each other at every cycle; the board testbench checks the top through its ports with modelled bounce. The board run checks the real button and the LEDs, and nothing more.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Why does <code>led[1]</code> change as soon as you move <code>sw[0]</code>, before you press the button, while <code>led[0]</code> changes only after a press?</p></li>
+<li><p>How many flip-flops do <code>fsm_orig</code> and <code>fsm_min</code> need with binary codes? What does the reduction save, then?</p></li>
+<li><p>Why does <code>fsm_min</code> pass every lockstep check, whatever the input sequence? What would a passing simulation alone not prove?</p></li>
+<li><p>How many flip-flops does your design use for each encoding your tool offers (from its report, or by hand if no tool is available)?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Outputs are <span class="sans-serif">X</span> at the start.</em> The state is unknown until the first reset; apply <code>reset</code> before the first check.</p></li>
+<li><p><em>A latch warning, or a machine that keeps a stale next state.</em> The <code>always_comb</code> block does not assign <code>next</code> on every path; start it with <code>next = state;</code>.</p></li>
+<li><p><em>“This assignment requires an explicit cast”.</em> An enumerated state is assigned from a conditional expression; use <code>if</code> and <code>else</code> (<a href="../chapter-09/#sec:fsm-sv" class="xref">Section 9.8</a>).</p></li>
+<li><p><em>The Moore output is one cycle late in the testbench.</em> It is checked before the edge instead of after it.</p></li>
+<li><p><em>Nothing happens on the board.</em> <code>rst_n</code> is active-low, or the prescaler parameters are still the simulation values.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  Your prediction with the simulated values; the diagrams, tables and equations of both detectors; the minimisation trace with witnesses and the reduced table; <code>det_moore</code>, <code>det_mealy</code>, <code>fsm_min</code> and your testbench with its output; the result of the “break it” step; the answers to the analysis questions; the board notes, or a statement that no board was available.</p>
+</section>
+<section id="sec:lab-open-receiver">
+<h3><span class="num">L.9.2</span>Open-ended part: a serial frame receiver</h3>
+<p>Design a receiver for the serial frames of the previous chapter’s link (idle 1, a start bit 0, eight data bits least significant first, a stop bit 1) on a single line. It presents each received byte with a one-cycle <code>valid</code> pulse and reports a frame whose stop bit is 0 with a framing-error output. Oversampling means sampling the line several times per bit period, on a tick faster than the bit rate, so that each bit can be read near its middle; a framing error is a frame whose stop bit is 0. The line reaches your design through the synchroniser of the seventh chapter. You decide the oversampling ratio and the sampling point within a bit (its middle, or a majority of three samples); the states of the controller and how it uses counters and a shift register (<a href="../chapter-09/#sec:controller-bridge" class="xref">Section 9.9</a>); the state encoding; and what to do with a start bit that turns out to be a glitch, and with a framing error. Test without a real transmitter: write a behavioural transmitter in the testbench whose bit rate differs slightly from the receiver’s, and find by simulation how large a difference your design tolerates. Treat this measurement as an experiment. Before simulating, predict from your sampling point and the length of a frame the largest rate error that your receiver tolerates in each direction, and write the prediction down. Plan the sweep: its range and step, the number of random start phases at each step, the data you send and what counts as a failure. Tabulate the results, compare them with your prediction and with the tolerance stated in one manufacturer’s application note on the clock accuracy that serial ports need, cite the note in full, and explain each difference. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-mem">
+<h2><span class="num">L.10</span>Laboratory: memories for a processor</h2>
+<p>This laboratory builds the two memories that a single-cycle processor uses, places them in a memory map, and tests them as a processor will use them: with byte, halfword and word accesses at byte addresses. It needs a SystemVerilog simulator and, for the last part of the core experiment, an FPGA board with a clock, eight switches, two push buttons (or a switch for the reset) and eight LEDs. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-mem">
+<h3><span class="num">L.10.1</span>Core experiment: instruction and data memories</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to describe a ROM loaded from a file and a RAM with byte lanes in SystemVerilog, each addressed by a byte address; explain and observe the difference between a combinational and a registered read; design the address decoding of a small memory map; predict the bytes stored and the values loaded by a sequence of processor accesses; verify a memory against a reference model; and read a synthesis report to see how a memory was built.</p>
+<p><strong>Prerequisite concepts.</strong>  The memory interface and the array (<a href="../chapter-10/#sec:mem-interface" class="xref">Sections 10.2</a> and <a href="../chapter-10/#sec:mem-array" class="xref">10.3</a>), memory maps (<a href="../chapter-10/#sec:mem-maps" class="xref">Section 10.7</a>), byte addressing, endianness and byte lanes (<a href="../chapter-10/#sec:mem-processor" class="xref">Section 10.8</a>), the two read modes (<a href="../chapter-10/#sec:mem-timing" class="xref">Section 10.5</a>) and their SystemVerilog descriptions (<a href="../chapter-10/#sec:mem-sv" class="xref">Section 10.9</a>); sign and zero extension from the sixth chapter; the synchroniser and edge detector of the seventh chapter and the debouncer of the eighth, used as supplied modules.</p>
+<p><strong>Engineering context.</strong>  A single-cycle processor fetches an instruction from an instruction memory and, for a load or a store, accesses a data memory in the same cycle. Both memories, and the decoder that places a memory-mapped output register beside the data memory, are built and verified now, so that a processor can use them unchanged.</p>
+<p><strong>Design specification.</strong> </p>
+<ul>
+<li><p><code>imem</code>: an instruction memory of <code>WORDS</code> 32-bit words (parameter, default 64), loaded with <code>$readmemh</code> from the file named by a parameter <code>FILE</code>, with a byte-address input <code>a[31:0]</code> whose two lowest bits are ignored and a combinational read <code>rd[31:0]</code>.</p></li>
+<li><p><code>dmem</code>: a data memory of <code>WORDS</code> 32-bit words in four byte lanes, with ports <code>clk</code>, <code>we</code>, <code>be[3:0]</code>, <code>a[31:0]</code> (a byte address), <code>wd[31:0]</code> and <code>rd[31:0]</code>. Lane <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> holds the byte at offset <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math> (little-endian). The write is clocked and changes only the enabled lanes. A parameter <code>REG_READ</code> selects a combinational read (0, the default, as the single-cycle processor needs) or a registered read with read-first behaviour (1, as FPGA RAM blocks commonly provide).</p></li>
+<li><p>A memory map of your own design, in a top module with an instruction port (<code>ia</code>, <code>ird</code>) and a data port (<code>we</code>, <code>be</code>, <code>da</code>, <code>dwd</code>, <code>drd</code>): <code>imem</code> on the instruction port; <code>dmem</code> and an 8-bit output register driving <code>led[7:0]</code> on the data port, each in its own address range. Decide what a read of an unused data address returns and whether your decoding is full or partial.</p></li>
+<li><p><em>Board.</em> The supplied top <code>lab10_board_top</code> (<code>rtl/lab10_board_top.sv</code>) has the generic ports <code>clk</code>, <code>rst_n</code>, <code>sw[7:0]</code>, <code>btn</code> and <code>led[7:0]</code>, and uses your <code>dmem</code> with 16 words. <code>sw[7:4]</code> selects a word and <code>sw[3:0]</code> is the data; each press of <code>btn</code>, through the synchroniser, the debouncer and the edge detector, writes <code>sw[3:0]</code> into lane 0 of the selected word. <code>led[3:0]</code> shows the low four bits of the selected word and <code>led[7:4]</code> the word index.</p></li>
+</ul>
+<p><strong>Required HDL modules.</strong>  <code>imem</code>, <code>dmem</code> and your top with its decoder, which you write; <code>lab10_board_top</code>, supplied; <code>sync2</code> and <code>edge_detect</code> of the seventh chapter, <code>modn</code> and <code>debounce</code> of the eighth. Each module is in its own file starting with <code>`default_nettype none</code>.</p>
+<p><strong>Testbench requirements.</strong>  Write one testbench for your top that</p>
+<ul>
+<li><p>keeps a reference array of bytes for the data memory, updated at every write from <code>be</code> and <code>dwd</code>, and compares every read with it, one cycle after the address when <code>REG_READ</code> is 1;</p></li>
+<li><p>runs the prediction sequence below and checks your predicted values, including the loaded values formed by sign or zero extension in the testbench;</p></li>
+<li><p>writes every byte offset, the first and the last word, and the output register, and reads an unused address;</p></li>
+<li><p>reads a location in the same cycle as it is written, in both read modes, and checks the read-first result of the registered read;</p></li>
+<li><p>reads several words of <code>imem</code> and compares them with the file;</p></li>
+<li><p>applies at least 2000 random accesses from a fixed seed;</p></li>
+<li><p>prints <code>CHECK FAIL</code> lines and one <code>TB RESULT</code> line.</p></li>
+</ul>
+<p>Run it twice, with <code>REG_READ</code> 0 and 1. For the board top, use the supplied <code>tb/tb_lab10_top.sv</code>. The supplied files are in <code>code/week10/rtl/</code> and <code>code/week10/tb/</code>.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p><em>Predict.</em> Your instructor gives your group a word <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>V</mi></math>,</span> a byte <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math> and a halfword <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>H</mi></math>.</span> For the data memory starting at your base address <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math>,</span> with the words at <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>4</mn></mrow></math> first written with 0, write down for each step the byte enables, the bytes that change and, for the loads, the 32-bit value: store word <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>V</mi></math> at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math>;</span> store byte <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math> at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>2</mn></mrow></math>;</span> store halfword <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>H</mi></math> at <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>6</mn></mrow></math>;</span> load byte, signed, from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math>;</span> load byte, unsigned, from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>2</mn></mrow></math>;</span> load halfword, signed, from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>2</mn></mrow></math>;</span> load halfword, unsigned, from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>6</mn></mrow></math>;</span> load word from <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> and from <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>+</mo><mn>4</mn></mrow></math>.</span></p></li>
+<li><p>Write <code>imem</code>, <code>dmem</code> and your top, and a small <code>imem.hex</code> with a comment line.</p></li>
+<li><p>Write the testbench and run it until it passes in both read modes, for example</p>
+<figure class="listing"><div class="code-wrap"><pre tabindex="0" aria-label="Code (shell)"><code><span class="ln"><span class="ex">iverilog</span> <span class="at">-g2012</span> <span class="at">-Wall</span> <span class="at">-o</span> lab.vvp imem.sv dmem.sv top.sv tb_top.sv</span>
+<span class="ln"><span class="ex">vvp</span> lab.vvp</span></code></pre></div></figure></li>
+<li><p><em>Break it.</em> Reverse the lanes in <code>dmem</code>, so that byte <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> of <code>wd</code> is written into lane <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>3</mn><mo>−</mo><mi>k</mi></mrow></math>,</span> and record which check catches it first. Then undo the change.</p></li>
+<li><p>Run the supplied board testbench with your <code>dmem</code>.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The stores change only the enabled bytes, and the loads agree with your predictions. With the combinational read the data of an address appear in the same cycle; with the registered read they appear one edge later, and a read of a location in the cycle that writes it returns the old contents. The reversed-lane memory fails at the first read-back of a word, which returns its bytes in reverse order.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  Connect the generic ports in a constraints file: <code>clk</code> to the board’s oscillator, <code>rst_n</code> to a button that reads low while pressed (for example the CPU RESET button of the Nexys A7) or to a switch held up for normal running, <code>sw[7:0]</code>, <code>btn</code> and <code>led[7:0]</code>; declare the clock period. Set the prescaler and debounce parameters of the top for the board’s clock: with a 100 MHz clock the defaults give a 1 ms tick and an 8 ms debounce. Synthesise twice, with <code>REG_READ</code> 0 and 1, and find in the synthesis report how the memory was built in each case: as flip-flops, as lookup-table RAM or as a RAM block. Program the board and write and read back a few words. Words never written show whatever the device holds after configuration; do not rely on it.</p>
+<p><strong>Verification procedure.</strong>  The testbench checks every access against the reference array, and the prediction and directed cases against values derived by hand; the board testbench checks the top through its ports with modelled bounce. The board run checks the real buttons, switches and LEDs, and nothing more.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>A single-cycle processor uses the loaded value in the same cycle in which it presents the address. Which read mode can it use, and what would have to change in the processor to use the other?</p></li>
+<li><p>How many storage bits does a 64-word <code>dmem</code> have? How many flip-flops, and how many one-bit multiplexers with how many inputs each, would the register-file structure of the eighth chapter need for it?</p></li>
+<li><p>What did the synthesis report show for each read mode, and why?</p></li>
+<li><p>Which addresses reach your output register? If your decoding is partial, list its aliases.</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Every read of the data memory is <span class="sans-serif">X</span>.</em> The location was never written.</p></li>
+<li><p><em>Reads return a word written at another address.</em> The word index includes the byte offset (<a href="../chapter-10/#sec:byte-addressing" class="xref">Section 10.8.1</a>).</p></li>
+<li><p><em>The instruction memory reads <span class="sans-serif">X</span> or the simulator warns about the file.</em> The file is not in the directory where the simulation runs, or a line is not a hexadecimal word.</p></li>
+<li><p><em>The registered read always shows the previous address’s word.</em> The testbench checks in the cycle of the address instead of one cycle later.</p></li>
+<li><p><em>A byte store changes the whole word.</em> The lane enables are ignored, or every lane is written from <code>wd[7:0]</code>.</p></li>
+<li><p><em>Nothing happens on the board.</em> <code>rst_n</code> is active-low, or the prescaler parameters are still the simulation values.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  Your predictions with the simulated values; the memory map and the decoder equations; <code>imem</code>, <code>dmem</code>, your top and your testbench with its output in both read modes; the result of the “break it” step; the answers to the analysis questions; the synthesis and board notes, or a statement that no board was available.</p>
+</section>
+<section id="sec:lab-open-logger">
+<h3><span class="num">L.10.2</span>Open-ended part: an event logger</h3>
+<p>Design a logger that records changes of four switches and plays them back. Each time the switch pattern changes, the logger stores an entry: the new pattern and a time stamp. A request plays the stored entries back, oldest first, one entry per press of a button, on the LEDs. The entries live in a RAM used as a circular buffer (<a href="../chapter-10/#exr:fifo" class="xref">Exercise 10.12</a>; <a href="../appendix-i/#app:further-topics" class="xref">Appendix I</a> describes it), controlled by a state machine of the previous chapter with counters of the eighth as pointers. You decide the width of the time stamp and its resolution against the number of entries the RAM holds; what happens when the buffer is full (overwrite the oldest entry, or stop recording); how the controller deals with a registered-read RAM’s latency; what happens to changes during playback; and how to verify the logger in simulation with parameters scaled down from those of the board. Your test must make the buffer overflow and must check the played-back entries against a model written independently of your design. Discuss whether the entries should survive a power cut, which memory that would need, and how many changes a day it could then record over its life. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-phys">
+<h2><span class="num">L.11</span>Laboratory: gates from switches</h2>
+<p>This laboratory builds logic gates from transistor switches in simulation, watches what happens when the rules of <a href="../chapter-11/#sec:cmos-gates" class="xref">Section 11.3</a> are broken, and then sees what an FPGA makes of the same functions. It needs a SystemVerilog simulator; the FPGA part needs a synthesis tool and, optionally, a board with a free pin and a resistor. An optional bench track needs a CMOS transistor-array chip, a breadboard, a 5 V supply and a multimeter. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-phys">
+<h3><span class="num">L.11.1</span>Core experiment: CMOS gates at switch level</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to describe static CMOS and transmission-gate circuits with the switch-level primitives of SystemVerilog; predict their tables of transistor states; verify them exhaustively against behavioural references; recognise in simulation the floating and contending outputs of incorrect networks; explain what switch-level simulation does and does not model; and explain why a synthesis tool maps the same functions to lookup tables.</p>
+<p><strong>Prerequisite concepts.</strong>  The switch model and the strong and weak levels (<a href="../chapter-11/#sec:mosfet-switch" class="xref">Section 11.2</a>), static CMOS gates and dual networks (<a href="../chapter-11/#sec:cmos-gates" class="xref">Section 11.3</a>), transmission gates and open-drain outputs (<a href="../chapter-11/#sec:pass-switches" class="xref">Section 11.4</a>), FPGA architecture and the path from HDL to FPGA resources (<a href="../chapter-11/#sec:implementation" class="xref">Section 11.9</a>); the values <span class="sans-serif">X</span> and <span class="sans-serif">Z</span> of the fourth chapter.</p>
+<p><strong>Engineering context.</strong>  Before a gate is fabricated, its transistor network is checked against its intended function. Switch-level simulation is the simplest such check: each transistor is an ideal switch, and the simulator resolves which supply, if any, reaches each node.</p>
+<p><strong>Switch-level SystemVerilog.</strong>  Four constructs are enough. <code>supply1 vdd;</code> and <code>supply0 gnd;</code> declare the rails. <code>nmos n1 (out, in, g);</code> is a switch that passes <code>in</code> to <code>out</code> while <code>g</code> is 1, and <code>pmos</code> one that passes while <code>g</code> is 0; the first terminal is the one being driven, so the second must be on the side of the rail. <code>cmos tg (out, in, gn, gp);</code> is a transmission gate whose nMOS gate is <code>gn</code> and whose pMOS gate is <code>gp</code>. A node that no closed switch reaches is <span class="sans-serif">Z</span>; a node that closed switches connect to both rails is <span class="sans-serif">X</span>. <a href="#lst:inv-sw" class="xref">Listings L.6</a> and <a href="#lst:nand2-sw" class="xref">L.7</a> show the inverter and the NAND2; these files are for simulation only, and synthesis tools generally do not accept them.</p>
+<figure id="lst:inv-sw" class="listing"><figcaption><span class="num">Listing L.6</span> The CMOS inverter at switch level (simulation only).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.6 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> inv_sw (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">wire</span> a,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">wire</span> y</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">supply1</span> vdd;</span>
+<span class="ln">    <span class="kw">supply0</span> gnd;</span>
+<span class="ln">    <span class="kw">pmos</span> p1 (y, vdd, a);    <span class="co">// pull-up: closed when a = 0</span></span>
+<span class="ln">    <span class="kw">nmos</span> n1 (y, gnd, a);    <span class="co">// pull-down: closed when a = 1</span></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><figure id="lst:nand2-sw" class="listing"><figcaption><span class="num">Listing L.7</span> The CMOS NAND2 at switch level (simulation only). The internal node <code>x</code> joins the two series nMOS transistors.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.7 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> nand2_sw (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">wire</span> a, b,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">wire</span> y</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">supply1</span> vdd;</span>
+<span class="ln">    <span class="kw">supply0</span> gnd;</span>
+<span class="ln">    <span class="kw">wire</span>    x;              <span class="co">// node between the two series nMOS</span></span>
+<span class="ln">    <span class="kw">pmos</span> pa (y, vdd, a);    <span class="co">// pull-up: pa and pb in parallel</span></span>
+<span class="ln">    <span class="kw">pmos</span> pb (y, vdd, b);</span>
+<span class="ln">    <span class="kw">nmos</span> na (y, x, a);      <span class="co">// pull-down: na and nb in series</span></span>
+<span class="ln">    <span class="kw">nmos</span> nb (x, gnd, b);</span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Design specification.</strong>  Using the supplied inverter and NAND2 as models, write switch-level modules for:</p>
+<ul>
+<li><p>a NOR2 gate;</p></li>
+<li><p>the complex gate <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>K</mi><mo>=</mo><mover><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow><mspace width="0.167em"></mspace><mrow><mo stretchy="true" form="prefix">(</mo><mi>D</mi><mo>+</mo><mi>E</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow><mo accent="true">¯</mo></mover></mrow></math>,</span> with your own pull-down network and its dual;</p></li>
+<li><p>a 2:1 transmission-gate multiplexer, including the inverter for the select;</p></li>
+<li><p>the six-transistor transmission-gate XOR: an inverter makes <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math>,</span> a transmission gate controlled by <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math> passes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math> when <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>=</mo><mn>0</mn></mrow></math>,</span> and an inverter of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math> whose pMOS source is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> and whose nMOS source is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math> drives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>B</mi><mo accent="true">¯</mo></mover></math> when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>=</mo><mn>1</mn></mrow></math> (<a href="../appendix-i/#app:further-topics" class="xref">Appendix I</a> draws it);</p></li>
+<li><p>two deliberately faulty gates: a NOR2 whose pull-down transistor for one input is missing, and a NAND2 whose pull-down transistors are in parallel instead of in series.</p></li>
+</ul>
+<p><strong>Prediction (before simulating).</strong>  For every gate, write the table of transistor states: for each input combination, which transistors conduct, whether each network conducts, and the output as 0, 1, <span class="sans-serif">Z</span> or <span class="sans-serif">X</span>. Count the transistors of each gate, and of a NAND–NAND realisation of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>K</mi></math>,</span> in a table.</p>
+<p><strong>Testbench requirements.</strong>  One self-checking testbench applies every input combination to every gate and compares each output with a behavioural expression using <code>!==</code>, so that <span class="sans-serif">X</span> and <span class="sans-serif">Z</span> are never mistaken for 0 or 1. For the correct gates it checks that the output equals the expression; for the faulty gates it checks that the output is <span class="sans-serif">Z</span> or <span class="sans-serif">X</span> exactly in the rows your prediction says. It counts the checks and ends with <code>TB RESULT: PASS</code> or <code>TB RESULT: FAIL</code>.</p>
+<p><strong>Simulation procedure.</strong> </p>
+
+<ol class="steps">
+<li><p>Simulate the supplied inverter and NAND2 with a short testbench of your own, and confirm the expected tables.</p></li>
+<li><p>Add your gates one at a time, running the testbench after each.</p></li>
+<li><p>Add the faulty gates. If a row disagrees with your prediction, decide whether the prediction or the circuit is wrong before changing either.</p></li>
+<li><p>Write a waveform file and display one correct gate, the multiplexer and the two faulty gates over all input combinations.</p></li>
+<li><p>Break a correct gate on purpose (swap one series pair to parallel) and confirm that the testbench reports the failure.</p></li>
+</ol>
+
+<p><strong>Expected observations.</strong>  The correct gates match their expressions in every row, and their outputs are never <span class="sans-serif">X</span> or <span class="sans-serif">Z</span>. The faulty NOR2 floats in the row where only the input with the missing transistor is 1. The faulty NAND2 contends in the two rows where its inputs differ.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  The switch-level files cannot be synthesised. Write the six correct functions behaviourally in one module with <code>assign</code> statements, synthesise it for any FPGA, and record from the synthesis report the number of LUTs and the absence of transistors or gates. Explain the count with <a href="../chapter-11/#sec:hdl-to-fpga" class="xref">Section 11.9.3</a>: how many inputs does each function have, and how many LUTs of your device’s size does each need? Then drive one pin as an open-drain output (<a href="#lst:od-pin" class="xref">Listing L.8</a>; <code>inout</code> declares a pin that can both drive and be read), with a pull-up resistor on the board to the pin’s bank supply, and observe the pin with a multimeter while <code>drive_low</code> is set and released. If no board is available, simulate the pin with the net type <code>tri1</code>, which models a pull-up.</p>
+<figure id="lst:od-pin" class="listing"><figcaption><span class="num">Listing L.8</span> An open-drain output pin.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.8 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> od_pin (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> drive_low,</span>
+<span class="ln">    <span class="kw">inout</span>  <span class="kw">wire</span>  pin</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">assign</span> pin = drive_low ? <span class="bn">1'b0</span> : <span class="bn">1'bz</span>;</span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Optional bench track.</strong>  A CD4007UB contains three nMOS and three pMOS transistors whose terminals reach the package pins [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>]. Wire one pair as an inverter on a 5 V supply, following the terminal diagram of the datasheet, and measure the output with the input at 0 V and at 5 V, then at input steps of 0.25 V to sketch the transfer characteristic. Wire two pairs as a NAND2 and check its table. Observe the handling rules of <a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>: tie unused inputs to a rail, handle the chip on a grounded surface, and keep every input between the rails. Compare your <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub></math> and switching threshold (the input voltage at which the output passes <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub><mi>/</mi><mn>2</mn></mrow></math>)</span> with <a href="../chapter-11/#fig:vtc" class="xref">Figure 11.15</a>, remembering that the chip’s transistors and supply are not those of <a href="../chapter-11/#tab:process" class="xref">Table 11.1</a>.</p>
+<p><strong>Verification procedure.</strong>  The testbench covers every input of every gate and compares against expressions that are not derived from the networks. The “break it” step shows that the testbench can fail.</p>
+<p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Your simulation shows a pass transistor’s output as a full 1. Why, and what would a circuit simulator show instead (<a href="../chapter-11/#sec:threshold-drop" class="xref">Section 11.4.1</a>)?</p></li>
+<li><p>SystemVerilog defines resistive switches, <code>rnmos</code> and <code>rpmos</code>, that should reduce the strength of the value they pass. Try one in your simulator and report what strength it prints (format %v). What does this tell you about what switch-level simulation can verify?</p></li>
+<li><p>How many transistors does <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>K</mi></math> need as one complex gate, and as NAND–NAND logic with an inverter?</p></li>
+<li><p>Why does the synthesis report count LUTs and not transistors, and why is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>K</mi></math> one LUT on a device whose LUTs have five or more inputs?</p></li>
+<li><p>What would happen on the board if two pins configured as ordinary push-pull outputs were connected and drove opposite values?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Every output is <span class="sans-serif">Z</span>.</em> The terminals of a switch are reversed: the driven node comes first, the rail side second.</p></li>
+<li><p><em>An internal series node is undeclared.</em> With <code>`default_nettype none</code> every node must be declared as a <code>wire</code>.</p></li>
+<li><p><em>“Unresolved net/uwire y cannot have multiple drivers.”</em> A node driven by several switches must be a net: declare it <code>output wire y</code>, not <code>output logic y</code> (the one-driver rule of the fourth chapter).</p></li>
+<li><p><em>A check passes for <span class="sans-serif">X</span>.</em> The comparison uses <code>!=</code> instead of <code>!==</code>.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  The predicted tables of transistor states and transistor counts; your switch-level modules; the testbench and its output; the waveform; the result of the “break it” step; the answers to the analysis questions; the synthesis notes and the open-drain observation, or a statement that no board was available; the bench measurements if you took the optional track.</p>
+</section>
+<section id="sec:lab-open-alarm">
+<h3><span class="num">L.11.2</span>Open-ended part: a shared alarm line across two supply domains</h3>
+<p>Several modules of a machine must share one active-low alarm line that any of them can assert and all of them can read. Two modules run from 5 V and one is an FPGA whose pins run at 3.3 V. Design the line and the logic of a module. You decide: open-drain drivers with a pull-up (a wired-AND) or tristate push-pull drivers with an arbitration rule; the pull-up value, against rise time, current and noise margin (<a href="../chapter-11/#sec:level-conversion" class="xref">Section 11.6</a>); how each module’s levels are converted (<a href="../chapter-11/#sec:level-conversion" class="xref">Section 11.6</a>); what the line does when a module is unpowered or a driver is stuck low, and how the modules detect it; and how you will test all of this. Simulate the line in SystemVerilog with <code>tri1</code> for the pull-up and open-drain drivers, with a testbench that covers every pattern of assertion and release and an injected stuck-low fault, compared against an independent model of the line. Justify every electrical choice by calculation; simulation cannot check voltages. More than one design is acceptable.</p>
+</section>
+</section>
+<section id="sec:lab-sap">
+<h2><span class="num">L.12</span>Laboratory: tracing a program on SAP-1</h2>
+<p>This laboratory runs the book’s SAP-1 model (<a href="../chapter-12/#sec:sap-rtl" class="xref">Section 12.12</a>), first in a simulator and then, optionally, on an FPGA board. It needs a SystemVerilog simulator with a waveform viewer and, for the board part, an FPGA board with a clock, two push buttons and at least fifteen LEDs. The MAVILERA steps of stage 1 need only a web browser. The testbenches need Icarus Verilog 14.0 or later.</p>
+<section id="sec:lab-core-sap">
+<h3><span class="num">L.12.1</span>Core experiment: running SAP-1</h3>
+<p><strong>Objectives.</strong>  After the experiment you should be able to predict and observe the execution of a SAP-1 program, identify in a waveform the fetch and execute states of each instruction and the one bus source of every T-state, write and run a program of your own, and verify the machine with a self-checking testbench against an instruction-level reference model.</p>
+<p><strong>Prerequisite concepts.</strong>  The lecture part of this chapter; for stages 2 to 4, <a href="../chapter-12/#sec:sap-control-words" class="xref">Sections 12.8</a> to <a href="../chapter-12/#sec:sap-programming" class="xref">12.10</a> and <a href="../chapter-12/#sec:sap-rtl" class="xref">12.12</a>; testbenches from the fourth chapter; clocked testbenches and the synchroniser of the seventh; the prescaler of the eighth; the reference-model testbench of the ninth.</p>
+<p><strong>Engineering context.</strong>  Before a processor design is trusted, its behaviour is compared, instruction by instruction, with a model of what the instruction set specifies. This laboratory does that for the smallest complete computer.</p>
+<p><strong>Supplied files.</strong>  The book’s model in <code>code/week12/rtl/</code> (<code>sap1</code> and its modules), the program <code>lab12.hex</code>, the starter testbench <code>tb/tb_lab12_starter.sv</code>, and the board top <code>lab12_board_top</code> (<a href="#lst:lab12-top" class="xref">Listing L.9</a>). The program is <code>LDA 7</code>, <code>SUB 8</code>, <code>OUT</code>, <code>SUB 8</code>, <code>ADD 9</code>, <code>OUT</code>, <code>HLT</code> with <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mrow><mn mathvariant="normal">3</mn><mi mathvariant="normal">C</mi></mrow><mn>16</mn></msub></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>8</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mn mathvariant="normal">29</mn><mn>16</mn></msub></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>9</mn><mo stretchy="true" form="postfix">]</mo></mrow><mo>=</mo><msub><mn mathvariant="normal">50</mn><mn>16</mn></msub></mrow></math>:</span> it displays two results, the second after an 8-bit wrap-around.</p>
+<p><strong>Design specification.</strong>  The machine is SAP-1 exactly as specified in this chapter: five instructions, sixteen bytes of memory, six T-states per instruction and three for the fetch of <code>HLT</code>, at most one bus source per T-state, and one clock with enables. In stage 3 you write a program for it; in stage 4 you write a testbench that checks it against an instruction-level model of that specification.</p>
+<p><strong>Required HDL modules.</strong>  Supplied and not to be changed: <code>sap1</code> and the six modules it instantiates (register, program counter, memory, adder–subtractor, bus and controller, all in <code>code/week12/rtl/</code>), and for the board the synchroniser <code>sync2</code> of the seventh chapter, the counter <code>modn</code> of the eighth and <code>lab12_board_top</code>. Written by you: the program of stage 3 (a 16-byte <code>.hex</code> file) and the extended testbench of stage 4.</p>
+<p><strong>Stage 1: simulate (needs only the lecture part of this chapter).</strong>  Before simulating, assemble the program by hand and predict A and OUT after each instruction, the values displayed and the number of clock cycles to the halt. Then run <code>tb_lab12_starter.sv</code>, which loads the program, runs the machine to the halt, checks the final output and reports the cycle count, and compare.</p>
+<p>Finally, run the same program in the SAP-1 laboratory of MAVILERA (<a href="https://sajidlab.org/mavilera/sap-1/" class="uri" rel="noopener">https://sajidlab.org/mavilera/sap-1/</a>) [<a href="../references/#ref-choudhury2026mavilera" class="cite">6</a>]:</p>
+<ol>
+<li><p>Type the program, one instruction per line, then the three data bytes as <code>DB</code> lines (<code>DB 3CH</code>, <code>DB 29H</code>, <code>DB 50H</code>); MAVILERA reads a plain number as decimal, so an address above 9 is written in decimal (<code>ADD 10</code>, not <code>ADD A</code>). Assemble it and check the Listing and Data tabs against your hand assembly, byte by byte; <a href="#fig:lab-mavilera" class="xref">Figure L.1</a> shows the Listing tab for program P1.</p></li>
+<li><p>In the Instructions view, step one instruction at a time and write down A and OUT after each. Compare them with your prediction.</p></li>
+<li><p>In the Bus view (<a href="../chapter-12/#fig:sap-mavilera" class="xref">Figure 12.13</a>), step one T-state at a time through the second instruction. For every state, note the unit that drives the W bus and the register that loads. Keep this record for stage 2. Then run to the halt and compare the cycle count with your prediction.</p></li>
+</ol>
+<figure class="figure" id="fig:lab-mavilera"><div class="fig-art raster"><img src="../assets/figures/FIG-0153.png" alt="" loading="lazy" decoding="async"></div><figcaption><span class="num">Figure L.1</span>The Instructions view of the MAVILERA SAP-1 laboratory after program P1 of <a href="../chapter-12/#sec:sap-trace" class="xref">Section 12.4</a> has run: the assembled listing (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">05</mn><mn>16</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">16</mn><mn>16</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">27</mn><mn>16</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">E</mi><mn mathvariant="normal">0</mn></mrow><mn>16</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">F</mi><mn mathvariant="normal">0</mn></mrow><mn>16</mn></msub></math>),</span> each word beside its source line, and the registers, with A and OUT holding <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">34</mn><mn>16</mn></msub></math> (52). MAVILERA writes hexadecimal as 0x34 or 34H.</figcaption></figure><p><strong>Stage 2: inspect.</strong>  Open the waveform and display the clock, <code>t</code>, <code>pc</code>, <code>mar</code>, <code>w</code>, <code>ir</code>, <code>acc</code>, <code>breg</code>, <code>out</code> and the control word <code>con</code> (every bit 1 when asserted, <a href="../chapter-12/#sec:sap-rtl" class="xref">Section 12.12</a>). For the second instruction, mark its fetch and execute states and, for every T-state, the unit that drives the bus and the register that loads at the edge that ends the state. Check that no T-state has two bus sources, and compare the bus sources and loading registers with your Bus-view record of stage 1.</p>
+<p><strong>Stage 3: your own program.</strong>  Write and assemble a program that displays <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>2</mn><mi>p</mi><mo>−</mo><mi>q</mi><mo>+</mo><mi>r</mi></mrow></math> for <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>p</mi><mo>=</mo><mn>23</mn></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>q</mi><mo>=</mo><mn>70</mn></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>r</mi><mo>=</mo><mi>−</mi><mn>6</mn></mrow></math>,</span> with the data after the program. Predict every value of A, put the program in place of the supplied one (in the starter, the constant <code>prog</code> and the expected output), run it and explain any surprise with the waveform.</p>
+<p><strong>Stage 4: verify.</strong>  Extend the starter testbench so that it</p>
+<ul>
+<li><p>executes the same program in an instruction-level reference model (a task that applies one instruction to model copies of PC, A, OUT and the memory);</p></li>
+<li><p>compares PC, IR, A and OUT with the model at the start of every instruction;</p></li>
+<li><p>checks in every clock cycle that at most one bus source is enabled;</p></li>
+<li><p>checks six clock cycles per instruction and three for the fetch of <code>HLT</code>, and that nothing changes after the halt;</p></li>
+<li><p>runs your stage-3 program, the supplied one and a program with an 8-bit wrap-around, and ends with <code>TB RESULT: PASS</code> or <code>TB RESULT: FAIL</code>.</p></li>
+</ul>
+<p>Then break a copy of the supplied RTL on purpose (for example, remove one term from the equation of <code>la</code> in <code>sap1_controller.sv</code>) and confirm that your testbench fails.</p>
+<p><strong>Expected observations.</strong>  Every instruction except <code>HLT</code> takes six clock cycles, and <code>HLT</code> three before the machine stops; the bus carries the PC in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>1</mn></msub></math>,</span> nothing in <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>2</mn></msub></math> and an instruction in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>3</mn></msub></math>;</span> the IR’s address field, a memory word, A or a sum appears in the execute states; registers change only at the edge that ends a T-state.</p>
+<p><strong>FPGA implementation procedure (vendor-neutral).</strong>  Synthesise the supplied board top, <code>lab12_board_top</code>, with <code>sap1</code> and its modules, the synchroniser of the seventh chapter and the counter <code>modn</code> of the eighth, and the initialisation file <code>lab12.hex</code>. Map <code>clk</code> to the board clock, <code>rst_n</code> to a button that reads low while pressed (for example the CPU RESET button of the Nexys A7) or to a switch held up for normal running, <code>btn</code> to a button, <code>led</code> to eight LEDs (OUT), <code>led_t</code> to six LEDs (the T-state) and <code>led_halt</code> to one LED, with the I/O standard of the board’s banks. The default <code>STEP_CYCLES</code> advances the machine about two T-states a second with a 100 MHz clock; for another clock, set it to the same rate. Record from the synthesis report how the memory and the bus were implemented, and how many LUTs and flip-flops the design uses. Watch one run and restart it with <code>btn</code>. That button passes through the synchroniser only: while it is held, SAP-1 stays in reset, and the program starts again from address 0 when it is released; a bounce only repeats the reset.</p>
+<figure id="lst:lab12-top" class="listing"><figcaption><span class="num">Listing L.9</span> The supplied board top: SAP-1 stepped by a prescaler on the board clock.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing L.9 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> lab12_board_top #(<span class="kw">parameter</span> <span class="kw">int</span> STEP_CYCLES = <span class="dv">50</span>_000_000,</span>
+<span class="ln">                         <span class="kw">parameter</span>     INIT = <span class="st">"lab12.hex"</span>) (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>       clk,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>       rst_n,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>       btn,              <span class="co">// restart</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">7</span>:<span class="dv">0</span>] led,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">5</span>:<span class="dv">0</span>] led_t,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span>       led_halt</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">logic</span>       <span class="kw">step</span>, restart;</span>
+<span class="ln">    <span class="kw">logic</span> [<span class="dv">3</span>:<span class="dv">0</span>] pc, mar;</span>
+<span class="ln">    <span class="kw">logic</span> [<span class="dv">7</span>:<span class="dv">0</span>] ir, acc, breg, w;</span>
+<span class="ln">    <span class="kw">logic</span> [<span class="dv">11</span>:<span class="dv">0</span>] con;</span>
+<span class="ln"></span>
+<span class="ln">    modn #<span class="dt">(.M</span>(STEP_CYCLES)) u_pre <span class="dt">(.clk</span>(clk),<span class="dt"> .rst_n</span>(rst_n),<span class="dt"> .en</span>(<span class="bn">1'b1</span>),</span>
+<span class="ln">                                   .q(),<span class="dt"> .tc</span>(<span class="kw">step</span>));</span>
+<span class="ln">    sync2 u_b <span class="dt">(.clk</span>(clk),<span class="dt"> .rst_n</span>(rst_n),<span class="dt"> .a</span>(btn),<span class="dt"> .y</span>(restart));</span>
+<span class="ln"></span>
+<span class="ln">    sap1 #<span class="dt">(.INIT</span>(INIT)) u_sap1 (</span>
+<span class="ln">        .clk(clk),<span class="dt"> .reset</span>(restart | ~rst_n),<span class="dt"> .run</span>(<span class="kw">step</span>),</span>
+<span class="ln">        .prog_we(<span class="bn">1'b0</span>),<span class="dt"> .prog_addr</span>(<span class="bn">4'h0</span>),<span class="dt"> .prog_data</span>(<span class="bn">8'h00</span>),</span>
+<span class="ln">        .out(led),<span class="dt"> .halted</span>(led_halt),<span class="dt"> .pc</span>(pc),<span class="dt"> .mar</span>(mar),<span class="dt"> .ir</span>(ir),</span>
+<span class="ln">        .acc(acc),<span class="dt"> .breg</span>(breg),<span class="dt"> .w</span>(w),<span class="dt"> .t</span>(led_t),<span class="dt"> .con</span>(con));</span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p><strong>Analysis questions.</strong> </p>
+
+<ol class="steps">
+<li><p>Why does the board top advance the machine with a run enable instead of a slower clock?</p></li>
+<li><p>In the waveform, which T-states of your program have no bus source, and why?</p></li>
+<li><p>What would your stage-3 program display if <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>r</mi></math> were stored as the unsigned number 6 by mistake?</p></li>
+<li><p>How does the reference model in your testbench differ from the RTL, and why is that difference what makes the comparison useful?</p></li>
+</ol>
+
+<p><strong>Troubleshooting.</strong> </p>
+<ul>
+<li><p><em>Everything stays 0 or X.</em> The memory was not loaded before the reset was released, or <code>run</code> is 0.</p></li>
+<li><p><em>The machine halts at once.</em> The byte at address 0 has the upper nibble <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi mathvariant="normal">F</mi><mn>16</mn></msub></math>,</span> the <code>HLT</code> opcode. Either a <code>HLT</code> was written there, or the program was loaded at the wrong addresses and address 0 holds a data byte that happens to start with <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi mathvariant="normal">F</mi><mn>16</mn></msub></math>.</span> Address 0 must hold the first instruction.</p></li>
+<li><p><em>A result that is wrong by twice a constant.</em> A negative constant was stored as its magnitude instead of its two’s complement, so it was added where it should have been subtracted.</p></li>
+</ul>
+<p><strong>Deliverables.</strong>  Predictions and observations of stage 1; the annotated waveform of stage 2; the assembled program, predicted trace and result of stage 3; the testbench, its output and the result of the “break it” step of stage 4; the answers to the analysis questions; the synthesis and board notes, or a statement that no board was available.</p>
+</section>
+<section id="sec:lab-open-sap">
+<h3><span class="num">L.12.2</span>Open-ended part: changing the machine</h3>
+<p>Choose one change to the book’s SAP-1 model, implement it, and show that it works and what it costs.</p>
+<ul>
+<li><p>A variable machine cycle (<a href="../chapter-12/#sec:sap-controller" class="xref">Section 12.11</a>): no change to the instruction set, and the architectural state at every instruction boundary must be unchanged.</p></li>
+<li><p>A store instruction <code>STA</code> in a SAP-1-derived variant (<a href="../chapter-12/#exr:sap-store" class="xref">Exercise 12.22</a>): a memory write path and a new control signal. The result is no longer SAP-1 and must be labelled as derived.</p></li>
+<li><p>Single-step and run modes for an FPGA board, with the bus visible on LEDs, using enables and never a gated clock.</p></li>
+<li><p>A program mode that loads the memory from switches through the program port, as the historical machine did.</p></li>
+</ul>
+<p>Decide the control-signal additions, the T-state budget, the effect on the bus schedule and the test plan, and show that the five original instructions still behave as specified. More than one design is acceptable.</p>
+<p><em>Team variant (only if your instructor sets it).</em> Work in a team of three on options (c) and (d) together. Before writing any code, agree in writing who owns the controller change (the step, run and program-mode logic), who owns the comparison testbench and who owns the board-level integration, and fix the signals that pass between these parts, their timing and the reset behaviour. Each member keeps a dated log of their own decisions and test results. At the end, each member explains to the instructor one decision a teammate made and how it constrained their own part. Each member’s own part, log and explanation are assessed for that member, and the integrated machine and the kept agreement for the team. If you work alone, take the individual route above.</p>
+</section>
+</section>
+</section>
+<section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes" aria-label="Footnotes">
+<h2 class="opener-head">Notes</h2><ol>
+<li id="fn1"><p>Every HDL file of the book begins with the line <code>`timescale 1ns/1ps</code>, which sets the unit of time for the simulator. It has no effect on the hardware described and is omitted from the printed listings.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-k/"><span>Previous</span>Appendix K. Code and verification catalogue</a><a class="next" rel="next" href="../references/"><span>Next</span>References</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

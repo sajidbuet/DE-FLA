@@ -1,0 +1,740 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix K. Code and verification catalogue — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-k/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/" aria-current="page">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-k/" aria-current="page"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a><ol class="sn-secs"><li><a href="#sec:code-reading"><span class="num">K.1</span><span class="sn-t">How to read the catalogue</span></a></li><li><a href="#sec:code-week02"><span class="num">K.2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a href="#sec:code-week03"><span class="num">K.3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a href="#sec:code-week04"><span class="num">K.4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a href="#sec:code-week05"><span class="num">K.5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a href="#sec:code-week06"><span class="num">K.6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a href="#sec:code-week07"><span class="num">K.7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a href="#sec:code-week08"><span class="num">K.8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a href="#sec:code-week09"><span class="num">K.9</span><span class="sn-t">Finite-state machines</span></a></li><li><a href="#sec:code-week10"><span class="num">K.10</span><span class="sn-t">Memory</span></a></li><li><a href="#sec:code-week11"><span class="num">K.11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a href="#sec:code-week12"><span class="num">K.12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li><li><a href="#sec:code-appendix-c"><span class="num">K.13</span><span class="sn-t">SystemVerilog desk reference</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix K</p>
+<h1>Code and verification catalogue</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:code-reading"><span class="num">K.1</span>How to read the catalogue</a></li><li><a href="#sec:code-week02"><span class="num">K.2</span>Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li><li><a href="#sec:code-week03"><span class="num">K.3</span>Minimising logic functions: Karnaugh maps and two-level design</a></li><li><a href="#sec:code-week04"><span class="num">K.4</span>Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li><li><a href="#sec:code-week05"><span class="num">K.5</span>Combinational building blocks: multiplexers, decoders and encoders</a></li><li><a href="#sec:code-week06"><span class="num">K.6</span>Arithmetic circuits and the ALU</a></li><li><a href="#sec:code-week07"><span class="num">K.7</span>Storing a bit: latches, flip-flops and clocked design</a></li><li><a href="#sec:code-week08"><span class="num">K.8</span>Registers, shift registers and counters</a></li><li><a href="#sec:code-week09"><span class="num">K.9</span>Finite-state machines</a></li><li><a href="#sec:code-week10"><span class="num">K.10</span>Memory</a></li><li><a href="#sec:code-week11"><span class="num">K.11</span>Physical implementation of logic</a></li><li><a href="#sec:code-week12"><span class="num">K.12</span>A simple stored-program computer: SAP-1</a></li><li><a href="#sec:code-appendix-c"><span class="num">K.13</span>SystemVerilog desk reference</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:code-catalogue">
+<p>The supplied hardware descriptions are checked by self-checking testbenches, and each test listed here has a recorded run. This appendix lists, chapter by chapter, the modules of the supplied code, the testbench that checks each one and the result of its recorded run. Use it to find a file, or to see exactly what “tested” means for a given module.</p>
+<section id="sec:code-reading">
+<h2><span class="num">K.1</span>How to read the catalogue</h2>
+<p>Each section covers the code of one chapter and opens with the folder that holds it. A row may group several modules; each result belongs to the named testbench, not to each module of the row separately.</p>
+<dl>
+<dt>Module and file</dt>
+<dd>
+<p>The module that the testbench checks, and the file that holds it, relative to the chapter’s folder. Where one testbench checks several modules together, all of them are named. A row marked <em>testbench only</em> is a testbench that checks a language rule by itself, without a separate design file.</p>
+</dd>
+<dt>Purpose</dt>
+<dd>
+<p>The caption of the listing that prints the module, or its testbench, in the book, with the listing number. A module that no listing prints has no caption; its purpose is given as <em>Not stated</em> rather than in words written for this table. In a row of several modules the caption is preceded by the name of the module it prints.</p>
+</dd>
+<dt>Testbench and recorded result</dt>
+<dd>
+<p>The top-level testbench and the verdict it printed. <em>PASS, n checks</em> means that the testbench compared the outputs of the design with its reference <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> times and found no mismatch. For a deliberately faulty file in a <code>pitfalls/</code> folder, PASS means that the testbench observed the faulty behaviour that the book describes, not that the file is correct.</p>
+</dd>
+</dl>
+<p>A <em>recorded result</em> is copied from the validation record of the chapter’s folder, <code>hdl-validation.json</code>. The runner <code>code/verify_hdl.py</code> compiles each test with <code>iverilog -g2012 -Wall</code>, rejects any warning, runs the simulation and accepts the test only if the testbench prints its verdict line. The record stores that line together with a SHA-256 hash of every source file, so that a record which no longer matches the files is reported as stale. The opening line of each section gives the simulator version, the date of the run and the commit of the repository at that run; every record was made with the same development build of Icarus Verilog 14.0. The build string is the one the simulator reports for itself; in the usual naming of builds made from a Git source tree, the suffix <code>-dirty</code> means that the source tree had uncommitted changes when the simulator was built. It says nothing about the recorded runs. For some chapters that line also says that every test of the folder gave the same verdict line when run through <span class="sans-serif">SIMILERA</span> (<a href="../appendix-e/#app:similera" class="xref">Appendix E</a>). <span class="sans-serif">SIMILERA</span> calls the same Icarus Verilog build, so such a run checks the companion software’s simulation flow, not a second simulator; it compiles without <code>-Wall</code>, so it does not repeat the warning check.</p>
+<p>A recorded result is simulation evidence. It shows that the design behaves as its testbench expects in the simulator; it says nothing about timing on a real device, and it is not a result obtained on an FPGA board. <a href="../appendix-j/#app:lab-practice" class="xref">Appendix J</a> sets out what counts as evidence in the laboratory.</p>
+</section>
+<section id="sec:code-week02">
+<h2><span class="num">K.2</span>Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</h2>
+<p>Code of <a href="../chapter-02/#ch:logic-functions" class="xref">Chapter 2</a>, folder <code>code/</code><code>week02/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>and_gate</code><br> <code>rtl/</code><code>and_gate.sv</code></td>
+<td style="text-align: left;">A two-input AND gate described in SystemVerilog. (<a href="../chapter-02/#lst:and-gate" class="xref">Listing 2.1</a>)</td>
+<td style="text-align: left;"><code>tb_and_gate</code>: PASS, 4 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>and_or</code><br> <code>rtl/</code><code>and_or.sv</code></td>
+<td style="text-align: left;">Two continuous assignments joined by the internal wire <code>t</code>. The order of the two statements does not matter. (<a href="../chapter-02/#lst:and-or" class="xref">Listing 2.3</a>)</td>
+<td style="text-align: left;"><code>tb_and_or</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>circuit_f</code><br> <code>rtl/</code><code>circuit_f.sv</code></td>
+<td style="text-align: left;">The function of <a href="../chapter-02/#fig:circuit-f" class="xref">Figure 2.3</a>, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>F</mi><mo>=</mo><mi>A</mi><mi>B</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mspace width="0.167em"></mspace><mover><mi>C</mi><mo accent="true">¯</mo></mover></mrow></math>,</span> in SystemVerilog. (<a href="../chapter-02/#lst:circuit-f" class="xref">Listing 2.2</a>)</td>
+<td style="text-align: left;"><code>tb_circuit_f</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>or_and_not</code><br> <code>rtl/</code><code>or_and_not.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_or_and_not</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>vote2of3</code><br> <code>rtl/</code><code>vote2of3.sv</code></td>
+<td style="text-align: left;">The two-of-three vote of <a href="../chapter-02/#wex:vote" class="xref">Worked Example 2.6</a>. (<a href="../chapter-02/#lst:vote2of3" class="xref">Listing 2.4</a>)</td>
+<td style="text-align: left;"><code>tb_vote2of3</code>: PASS, 8 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week03">
+<h2><span class="num">K.3</span>Minimising logic functions: Karnaugh maps and two-level design</h2>
+<p>Code of <a href="../chapter-03/#ch:minimisation" class="xref">Chapter 3</a>, folder <code>code/</code><code>week03/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>bcd_prime</code><br> <code>rtl/</code><code>bcd_prime.sv</code><br> <code>bcd_prime_canonical</code><br> <code>rtl/</code><code>bcd_prime_canonical.sv</code></td>
+<td style="text-align: left;"><code>bcd_prime</code> (<a href="../chapter-03/#lst:bcd-prime" class="xref">Listing 3.2</a>): The minimal BCD prime-digit detector, using the don’t-cares.</td>
+<td style="text-align: left;"><code>tb_bcd_prime</code>: PASS, 20 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>f_sop</code><br> <code>rtl/</code><code>f_sop.sv</code><br> <code>f_nand</code><br> <code>rtl/</code><code>f_nand.sv</code></td>
+<td style="text-align: left;"><code>f_nand</code> (<a href="../chapter-03/#lst:f-nand" class="xref">Listing 3.1</a>): The NAND–NAND circuit of <a href="../chapter-03/#wex:nand-nand" class="xref">Worked Example 3.8</a>. Each internal signal is the output of one NAND gate. Complemented inputs are taken as available, as in <a href="../chapter-03/#def:cost" class="xref">Definition 3.1</a>.</td>
+<td style="text-align: left;"><code>tb_f_nand</code>: PASS, 32 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>f_hazard</code><br> <code>rtl/</code><code>f_hazard.sv</code></td>
+<td style="text-align: left;">The minimal circuit (<code>f_min</code>) and the circuit with the consensus term (<code>f_cov</code>), each gate with a model delay of 1 ns. (<a href="../chapter-03/#lst:f-hazard" class="xref">Listing 3.4</a>)</td>
+<td style="text-align: left;"><code>tb_f_hazard</code>: PASS, 4 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week04">
+<h2><span class="num">K.4</span>Describing hardware in SystemVerilog: structure, behaviour and testbenches</h2>
+<p>Code of <a href="../chapter-04/#ch:hdl" class="xref">Chapter 4</a>, folder <code>code/</code><code>week04/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>tb/</code><code>tb_widths.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_widths</code>: PASS, 7 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>tb/</code><code>tb_operators.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_operators</code>: PASS, 15 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>negate4</code><br> <code>rtl/</code><code>negate4.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_negate4</code>: PASS, 32 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>tb/</code><code>tb_precedence.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_precedence</code>: PASS, 24 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>dock_status</code><br> <code>rtl/</code><code>dock_status.sv</code></td>
+<td style="text-align: left;">One dock of the station. (<a href="../chapter-04/#lst:dock-status" class="xref">Listing 4.1</a>)</td>
+<td style="text-align: left;"><code>tb_dock_status</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>station</code><br> <code>rtl/</code><code>station.sv</code><br> <code>station4</code><br> <code>rtl/</code><code>station4.sv</code></td>
+<td style="text-align: left;"><code>station4</code> (<a href="../chapter-04/#lst:station4" class="xref">Listing 4.4</a>): A four-dock station with named instances.</td>
+<td style="text-align: left;"><code>tb_station</code>: PASS, 12 288 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>first_free</code><br> <code>rtl/</code><code>first_free.sv</code><br> <code>first_free_loop</code><br> <code>rtl/</code><code>first_free_loop.sv</code></td>
+<td style="text-align: left;"><code>first_free_loop</code> (<a href="../chapter-04/#lst:first-free-loop" class="xref">Listing 4.8</a>): The same search as a loop. The loop describes four copies of its body; the last iteration that assigns <code>dock</code> wins.</td>
+<td style="text-align: left;"><code>tb_first_free</code>: PASS, 32 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>station_lamp</code><br> <code>rtl/</code><code>station_lamp.sv</code><br> <code>status_latch</code><br> <code>rtl/</code><code>status_latch.sv</code></td>
+<td style="text-align: left;"><code>status_latch</code> (<a href="../chapter-04/#lst:status-latch" class="xref">Listing 4.9</a>): An incomplete description: <code>status</code> is not assigned when no condition is true.</td>
+<td style="text-align: left;"><code>tb_status_latch</code>: PASS, 12 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>tri_driver</code><br> <code>rtl/</code><code>tri_driver.sv</code></td>
+<td style="text-align: left;">A tristate driver. (<a href="../chapter-04/#lst:tri-driver" class="xref">Listing 4.10</a>)</td>
+<td style="text-align: left;"><code>tb_xz</code>: PASS, 28 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>station_lamp</code><br> <code>rtl/</code><code>station_lamp.sv</code></td>
+<td style="text-align: left;">The station’s status lamp: priority with <code>if</code>, decoding with <code>case</code>. (<a href="../chapter-04/#lst:station-lamp" class="xref">Listing 4.6</a>)</td>
+<td style="text-align: left;"><code>tb_station_lamp</code>: PASS, 16 checks<br> <code>tb_station_lamp_weak</code>: PASS, 3 checks<br> <code>tb_station_lamp_task</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>dock_status_v2001</code><br> <code>rtl/</code><code>dock_status_v2001.v</code><br> <code>dock_status_gates</code><br> <code>rtl/</code><code>dock_status_gates.v</code><br> <code>dock_err_sens</code><br> <code>rtl/</code><code>dock_err_sens.v</code><br> <code>dock_err</code><br> <code>rtl/</code><code>dock_err.sv</code></td>
+<td style="text-align: left;"><code>dock_err_sens</code> (<a href="../chapter-04/#lst:err-sens" class="xref">Listing 4.15</a>): A Verilog-2001 block with an incomplete sensitivity list.</td>
+<td style="text-align: left;"><code>tb_v2001</code>: PASS, 28 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week05">
+<h2><span class="num">K.5</span>Combinational building blocks: multiplexers, decoders and encoders</h2>
+<p>Code of <a href="../chapter-05/#ch:blocks" class="xref">Chapter 5</a>, folder <code>code/</code><code>week05/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>mux4</code><br> <code>rtl/</code><code>mux4.sv</code><br> <code>mux16_tree</code><br> <code>rtl/</code><code>mux16_tree.sv</code></td>
+<td style="text-align: left;"><code>mux16_tree</code> (<a href="../chapter-05/#lst:mux16" class="xref">Listing 5.1</a>): The 16:1 tree of <a href="../chapter-05/#wex:mux-tree" class="xref">Worked Example 5.1</a>, built from instances of a 4:1 multiplexer by a generate loop. <code>d[4*j +: 4]</code> is the four bits that start at bit <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>4</mn><mi>j</mi></mrow></math>;</span> <code>mux4</code> is the 4:1 multiplexer of <a href="../chapter-05/#def:mux" class="xref">Definition 5.2</a>, written like <a href="../chapter-05/#lst:muxn" class="xref">Listing 5.9</a>, and <code>decn</code>, used in the next listings, is <a href="../chapter-05/#lst:decn" class="xref">Listing 5.10</a>.</td>
+<td style="text-align: left;"><code>tb_mux16</code>: PASS, 8064 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>muxn</code><br> <code>rtl/</code><code>muxn.sv</code><br> <code>decn</code><br> <code>rtl/</code><code>decn.sv</code></td>
+<td style="text-align: left;"><code>decn</code> (<a href="../chapter-05/#lst:decn" class="xref">Listing 5.10</a>): An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math>-to-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>n</mi></msup></math> decoder with enable.</td>
+<td style="text-align: left;"><code>tb_muxn_decn</code>: PASS, 3267 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>dec6to64</code><br> <code>rtl/</code><code>dec6to64.sv</code><br> <code>demux4</code><br> <code>rtl/</code><code>demux4.sv</code></td>
+<td style="text-align: left;"><code>dec6to64</code> (<a href="../chapter-05/#lst:dec6to64" class="xref">Listing 5.3</a>): The 6-to-64 decoder tree of <a href="../chapter-05/#wex:dec-tree" class="xref">Worked Example 5.2</a>.</td>
+<td style="text-align: left;"><code>tb_dec_tree</code>: PASS, 8224 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>two_outputs</code><br> <code>rtl/</code><code>two_outputs.sv</code></td>
+<td style="text-align: left;">Two functions from one decoder, the second in complement form. (<a href="../chapter-05/#lst:two-outputs" class="xref">Listing 5.4</a>)</td>
+<td style="text-align: left;"><code>tb_two_outputs</code>: PASS, 8 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>shannon_d</code><br> <code>rtl/</code><code>shannon_d.sv</code><br> <code>shannon_a</code><br> <code>rtl/</code><code>shannon_a.sv</code><br> <code>lut8</code><br> <code>rtl/</code><code>lut8.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_shannon</code>: PASS, 48 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>prio4</code><br> <code>rtl/</code><code>prio4.sv</code><br> <code>prio8</code><br> <code>rtl/</code><code>prio8.sv</code></td>
+<td style="text-align: left;"><code>prio8</code> (<a href="../chapter-05/#lst:prio8" class="xref">Listing 5.6</a>): Two 4-input priority encoders cascaded.</td>
+<td style="text-align: left;"><code>tb_prio</code>: PASS, 274 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>gray2bin</code><br> <code>rtl/</code><code>gray2bin.sv</code></td>
+<td style="text-align: left;">4-bit Gray-to-binary converter. (<a href="../chapter-05/#lst:gray2bin" class="xref">Listing 5.8</a>)</td>
+<td style="text-align: left;"><code>tb_gray2bin</code>: PASS, 16 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>hex7seg</code><br> <code>rtl/</code><code>hex7seg.sv</code></td>
+<td style="text-align: left;">Hexadecimal-to-seven-segment converter; the segments are active high (a 1 lights a segment). (<a href="../chapter-05/#lst:hex7seg" class="xref">Listing 5.7</a>)</td>
+<td style="text-align: left;"><code>tb_hex7seg</code>: PASS, 16 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>therm2bin</code><br> <code>rtl/</code><code>therm2bin.sv</code></td>
+<td style="text-align: left;">A thermometer-to-binary converter built around a function. (<a href="../chapter-05/#lst:therm2bin" class="xref">Listing 5.12</a>)</td>
+<td style="text-align: left;"><code>tb_therm2bin</code>: PASS, 129 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>tri_mux4</code><br> <code>rtl/</code><code>tri_mux4.sv</code></td>
+<td style="text-align: left;">A 4:1 multiplexer from tristate drivers. The decoder makes contention impossible: exactly one enable is 1. (<a href="../chapter-05/#lst:tri-mux4" class="xref">Listing 5.2</a>)</td>
+<td style="text-align: left;"><code>tb_tri_mux4</code>: PASS, 64 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week06">
+<h2><span class="num">K.6</span>Arithmetic circuits and the ALU</h2>
+<p>Code of <a href="../chapter-06/#ch:arithmetic" class="xref">Chapter 6</a>, folder <code>code/</code><code>week06/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>full_adder</code><br> <code>rtl/</code><code>full_adder.sv</code><br> <code>full_adder_ha</code><br> <code>rtl/</code><code>full_adder_ha.sv</code><br> <code>rca4</code><br> <code>rtl/</code><code>rca4.sv</code><br> <code>rca</code><br> <code>rtl/</code><code>rca.sv</code><br> <code>add_plus</code><br> <code>rtl/</code><code>add_plus.sv</code></td>
+<td style="text-align: left;"><code>add_plus</code> (<a href="../chapter-06/#lst:add-plus" class="xref">Listing 6.4</a>): The same adder with the <code>+</code> operator.</td>
+<td style="text-align: left;"><code>tb_adders</code>: PASS, 263 696 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>add_ovf</code><br> <code>rtl/</code><code>add_ovf.sv</code><br> <code>addsub</code><br> <code>rtl/</code><code>addsub.sv</code></td>
+<td style="text-align: left;"><code>addsub</code> (<a href="../chapter-06/#lst:addsub" class="xref">Listing 6.5</a>): The adder–subtractor with its four signals.</td>
+<td style="text-align: left;"><code>tb_overflow</code>: PASS, 328 960 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>rca_gates</code><br> <code>timing/</code><code>rca_gates.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_ripple</code>: PASS, 9 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>cla4</code><br> <code>rtl/</code><code>cla4.sv</code><br> <code>cla_add</code><br> <code>rtl/</code><code>cla_add.sv</code></td>
+<td style="text-align: left;"><code>cla4</code> (<a href="../chapter-06/#lst:cla4" class="xref">Listing 6.7</a>): A 4-bit carry-lookahead block.</td>
+<td style="text-align: left;"><code>tb_cla</code>: PASS, 20 515 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>shifter</code><br> <code>rtl/</code><code>shifter.sv</code></td>
+<td style="text-align: left;">A logarithmic shifter: one stage of 2:1 multiplexers per bit of the shift amount. (<a href="../chapter-06/#lst:shifter" class="xref">Listing 6.8</a>)</td>
+<td style="text-align: left;"><code>tb_shifter</code>: PASS, 198 144 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>alu4f</code><br> <code>rtl/</code><code>alu4f.sv</code></td>
+<td style="text-align: left;">A four-function ALU with the final control codes. (<a href="../chapter-06/#lst:alu4f" class="xref">Listing 6.9</a>)</td>
+<td style="text-align: left;"><code>tb_alu4f</code>: PASS, 4096 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>alu</code><br> <code>rtl/</code><code>alu.sv</code></td>
+<td style="text-align: left;">The 32-bit ALU, <code>code/</code><code>week06/</code><code>rtl/</code><code>alu.sv</code>. (<a href="../chapter-06/#lst:alu" class="xref">Listing 6.10</a>)</td>
+<td style="text-align: left;"><code>tb_alu</code>: PASS, 25 696 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mult_array</code><br> <code>rtl/</code><code>mult_array.sv</code><br> <code>div_array</code><br> <code>rtl/</code><code>div_array.sv</code></td>
+<td style="text-align: left;"><code>div_array</code> (<a href="../chapter-06/#lst:div" class="xref">Listing 6.12</a>): An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit restoring array divider.</td>
+<td style="text-align: left;"><code>tb_muldiv</code>: PASS, 131 584 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>bcd_digit_add</code><br> <code>rtl/</code><code>bcd_digit_add.sv</code></td>
+<td style="text-align: left;">A BCD digit adder. (<a href="../chapter-06/#lst:bcd" class="xref">Listing 6.13</a>)</td>
+<td style="text-align: left;"><code>tb_bcd</code>: PASS, 20 200 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>alu</code><br> <code>rtl/</code><code>alu.sv</code><br> <code>lab06_board_top</code><br> <code>rtl/</code><code>lab06_board_top.sv</code></td>
+<td style="text-align: left;"><code>lab06_board_top</code> (<a href="../appendix-l/#lst:lab06-top" class="xref">Listing L.5</a>): The supplied board wrapper for the laboratory.</td>
+<td style="text-align: left;"><code>tb_lab06_board_top</code>: PASS, 4104 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week07">
+<h2><span class="num">K.7</span>Storing a bit: latches, flip-flops and clocked design</h2>
+<p>Code of <a href="../chapter-07/#ch:storage" class="xref">Chapter 7</a>, folder <code>code/</code><code>week07/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>sr_latch_nor</code><br> <code>models/</code><code>sr_latch_nor.sv</code><br> <code>sr_latch_nand</code><br> <code>models/</code><code>sr_latch_nand.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_sr_latch</code>: PASS, 29 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>d_latch_gates</code><br> <code>models/</code><code>d_latch_gates.sv</code><br> <code>dff_gates</code><br> <code>models/</code><code>dff_gates.sv</code><br> <code>d_latch</code><br> <code>rtl/</code><code>d_latch.sv</code><br> <code>dff</code><br> <code>rtl/</code><code>dff.sv</code></td>
+<td style="text-align: left;"><code>dff</code> (<a href="../chapter-07/#lst:dff" class="xref">Listing 7.5</a>): A D flip-flop.</td>
+<td style="text-align: left;"><code>tb_storage_gates</code>: PASS, 92 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>d_latch_gates</code><br> <code>models/</code><code>d_latch_gates.sv</code><br> <code>dff_gates</code><br> <code>models/</code><code>dff_gates.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_latch_race</code>: PASS, 5 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>dff_gates</code><br> <code>models/</code><code>dff_gates.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_hold_gates</code>: PASS, 4 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>dff</code><br> <code>rtl/</code><code>dff.sv</code><br> <code>dff_sync_rst</code><br> <code>rtl/</code><code>dff_sync_rst.sv</code><br> <code>dff_async_rst</code><br> <code>rtl/</code><code>dff_async_rst.sv</code><br> <code>tff</code><br> <code>rtl/</code><code>tff.sv</code><br> <code>jkff</code><br> <code>rtl/</code><code>jkff.sv</code><br> <code>enreg</code><br> <code>rtl/</code><code>enreg.sv</code><br> <code>d_latch</code><br> <code>rtl/</code><code>d_latch.sv</code></td>
+<td style="text-align: left;"><code>d_latch</code> (<a href="../chapter-07/#lst:d-latch" class="xref">Listing 7.10</a>): A D latch, recognised but not used in this book’s designs.</td>
+<td style="text-align: left;"><code>tb_flops</code>: PASS, 3785 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sync2</code><br> <code>rtl/</code><code>sync2.sv</code><br> <code>edge_detect</code><br> <code>rtl/</code><code>edge_detect.sv</code><br> <code>sync2_blocking</code><br> <code>pitfalls/</code><code>sync2_blocking.sv</code></td>
+<td style="text-align: left;"><code>sync2_blocking</code> (<a href="../chapter-07/#lst:sync2-blocking" class="xref">Listing 7.9</a>): The synchroniser written with blocking assignments: wrong.</td>
+<td style="text-align: left;"><code>tb_sync_edge</code>: PASS, 6001 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>enreg</code><br> <code>rtl/</code><code>enreg.sv</code></td>
+<td style="text-align: left;">An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit register with an asynchronous reset and an enable. (<a href="../chapter-07/#lst:enreg" class="xref">Listing 7.8</a>)</td>
+<td style="text-align: left;"><code>tb_enreg</code>: PASS, 303 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sync2</code><br> <code>rtl/</code><code>sync2.sv</code></td>
+<td style="text-align: left;">A two-flip-flop synchroniser. (<a href="../chapter-07/#lst:sync2" class="xref">Listing 7.3</a>)</td>
+<td style="text-align: left;"><code>tb_two_clocks</code>: PASS, 731 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week08">
+<h2><span class="num">K.8</span>Registers, shift registers and counters</h2>
+<p>Code of <a href="../chapter-08/#ch:registers-counters" class="xref">Chapter 8</a>, folder <code>code/</code><code>week08/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>bfb798a</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>ldreg</code><br> <code>rtl/</code><code>ldreg.sv</code></td>
+<td style="text-align: left;">An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit register with an asynchronous reset, a synchronous clear and a load enable. (<a href="../chapter-08/#lst:ldreg" class="xref">Listing 8.1</a>)</td>
+<td style="text-align: left;"><code>tb_ldreg</code>: PASS, 320 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>shift_sipo</code><br> <code>rtl/</code><code>shift_sipo.sv</code><br> <code>shift_piso</code><br> <code>rtl/</code><code>shift_piso.sv</code><br> <code>ushreg</code><br> <code>rtl/</code><code>ushreg.sv</code></td>
+<td style="text-align: left;"><code>ushreg</code> (<a href="../chapter-08/#lst:ushreg" class="xref">Listing 8.4</a>): A universal shift register.</td>
+<td style="text-align: left;"><code>tb_shift</code>: PASS, 1227 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>counter</code><br> <code>rtl/</code><code>counter.sv</code></td>
+<td style="text-align: left;">An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit synchronous counter with clear, load, enable and terminal count. (<a href="../chapter-08/#lst:counter" class="xref">Listing 8.5</a>)</td>
+<td style="text-align: left;"><code>tb_counter</code>: PASS, 1203 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>updown</code><br> <code>rtl/</code><code>updown.sv</code></td>
+<td style="text-align: left;">An <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit up/down counter with parallel load. (<a href="../chapter-08/#lst:updown" class="xref">Listing 8.12</a>)</td>
+<td style="text-align: left;"><code>tb_updown</code>: PASS, 503 checks<br> <code>tb_updown_file</code>: PASS, 83 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>modn</code><br> <code>rtl/</code><code>modn.sv</code><br> <code>bcd2</code><br> <code>rtl/</code><code>bcd2.sv</code></td>
+<td style="text-align: left;"><code>bcd2</code> (<a href="../chapter-08/#lst:bcd2" class="xref">Listing 8.7</a>): A two-digit BCD counter from two modulo-10 counters.</td>
+<td style="text-align: left;"><code>tb_modn_bcd</code>: PASS, 1888 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ring</code><br> <code>rtl/</code><code>ring.sv</code><br> <code>johnson</code><br> <code>rtl/</code><code>johnson.sv</code><br> <code>lfsr4</code><br> <code>rtl/</code><code>lfsr4.sv</code></td>
+<td style="text-align: left;"><code>lfsr4</code> (<a href="../chapter-08/#lst:lfsr4" class="xref">Listing 8.10</a>): A 4-bit linear-feedback shift register.</td>
+<td style="text-align: left;"><code>tb_sequences</code>: PASS, 930 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sync2</code><br> <code>../</code><code>week07/</code><code>rtl/</code><code>sync2.sv</code><br> <code>modn</code><br> <code>rtl/</code><code>modn.sv</code><br> <code>debounce</code><br> <code>rtl/</code><code>debounce.sv</code></td>
+<td style="text-align: left;"><code>debounce</code> (<a href="../chapter-08/#lst:debounce" class="xref">Listing 8.11</a>): A counter-based debouncer for a synchronised input.</td>
+<td style="text-align: left;"><code>tb_debounce</code>: PASS, 289 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>regfile</code><br> <code>rtl/</code><code>regfile.sv</code></td>
+<td style="text-align: left;">A register file with two read ports and one write port; register 0 reads as zero. (<a href="../chapter-08/#lst:regfile" class="xref">Listing 8.14</a>)</td>
+<td style="text-align: left;"><code>tb_regfile_rv</code>: PASS, 9976 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>pc_reg</code><br> <code>rtl/</code><code>pc_reg.sv</code></td>
+<td style="text-align: left;">The program counter register; the next address comes from the datapath. (<a href="../chapter-08/#lst:pc-reg" class="xref">Listing 8.15</a>)</td>
+<td style="text-align: left;"><code>tb_pc_reg</code>: PASS, 644 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>pitfalls/</code><code>read_feof_bug.sv</code></td>
+<td style="text-align: left;">A test-vector reader, as first written (an excerpt; the guard that stops the loop is not part of the mistake). (<a href="../chapter-08/#lst:feof-bug" class="xref">Listing 8.16</a>)</td>
+<td style="text-align: left;"><code>read_feof_bug</code>: PASS, 5 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ripple4_model</code><br> <code>models/</code><code>ripple4_model.sv</code><br> <code>sync4_model</code><br> <code>models/</code><code>sync4_model.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_count_models</code>: PASS, 39 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>modn_async</code><br> <code>pitfalls/</code><code>modn_async.sv</code><br> <code>modn</code><br> <code>rtl/</code><code>modn.sv</code></td>
+<td style="text-align: left;"><code>modn</code> (<a href="../chapter-08/#lst:modn" class="xref">Listing 8.6</a>): A modulo-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> counter by synchronous clear.</td>
+<td style="text-align: left;"><code>tb_modn_async</code>: PASS, 40 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>modn</code><br> <code>rtl/</code><code>modn.sv</code></td>
+<td style="text-align: left;">A modulo-<math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>M</mi></math> counter by synchronous clear. (<a href="../chapter-08/#lst:modn" class="xref">Listing 8.6</a>)</td>
+<td style="text-align: left;"><code>tb_tick_div</code>: PASS, 48 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week09">
+<h2><span class="num">K.9</span>Finite-state machines</h2>
+<p>Code of <a href="../chapter-09/#ch:fsm" class="xref">Chapter 9</a>, folder <code>code/</code><code>week09/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>det1011_moore</code><br> <code>rtl/</code><code>det1011_moore.sv</code><br> <code>det1011_mealy</code><br> <code>rtl/</code><code>det1011_mealy.sv</code></td>
+<td style="text-align: left;"><code>det1011_mealy</code> (<a href="../chapter-09/#lst:det-mealy" class="xref">Listing 9.2</a>): The Mealy detector of <a href="../chapter-09/#wex:det-mealy" class="xref">Worked Example 9.4</a>. The output is assigned in the same block as the next state, with its own default.</td>
+<td style="text-align: left;"><code>tb_det1011</code>: PASS, 7305 checks<br> <code>tb_det_timing</code>: PASS, 38 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>wex_fsm9</code><br> <code>rtl/</code><code>wex_fsm9.sv</code><br> <code>wex_fsm5</code><br> <code>rtl/</code><code>wex_fsm5.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_wex_lockstep</code>: PASS, 5029 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>decode_glitch</code><br> <code>models/</code><code>decode_glitch.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_decode_glitch</code>: PASS, 7 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>fsm_bugs</code><br> <code>pitfalls/</code><code>fsm_bugs.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_fsm_bugs</code>: PASS, 5 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week10">
+<h2><span class="num">K.10</span>Memory</h2>
+<p>Code of <a href="../chapter-10/#ch:memory" class="xref">Chapter 10</a>, folder <code>code/</code><code>week10/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>ram_cr</code><br> <code>rtl/</code><code>ram_cr.sv</code><br> <code>ram_rr</code><br> <code>rtl/</code><code>ram_rr.sv</code></td>
+<td style="text-align: left;"><code>ram_rr</code> (<a href="../chapter-10/#lst:ram-rr" class="xref">Listing 10.2</a>): The same RAM with a registered read.</td>
+<td style="text-align: left;"><code>tb_ram_styles</code>: PASS, 6022 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ram_be</code><br> <code>rtl/</code><code>ram_be.sv</code></td>
+<td style="text-align: left;">A 32-bit RAM with four byte lanes and a combinational read. (<a href="../chapter-10/#lst:ram-be" class="xref">Listing 10.4</a>)</td>
+<td style="text-align: left;"><code>tb_ram_be</code>: PASS, 6130 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>rom_case</code><br> <code>rtl/</code><code>rom_case.sv</code><br> <code>rom_file</code><br> <code>rtl/</code><code>rom_file.sv</code></td>
+<td style="text-align: left;"><code>rom_file</code> (<a href="../chapter-10/#lst:rom-file" class="xref">Listing 10.3</a>): A ROM whose contents are read from a file.</td>
+<td style="text-align: left;"><code>tb_rom</code>: PASS, 16 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sap_mem</code><br> <code>rtl/</code><code>sap_mem.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_sap_mem</code>: PASS, 17 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>mem_bugs</code><br> <code>pitfalls/</code><code>mem_bugs.sv</code></td>
+<td style="text-align: left;">A faulty memory model for <a href="../chapter-10/#exr:mem-bugs" class="xref">Exercise 10.10</a>. (<a href="../chapter-10/#lst:mem-bugs" class="xref">Listing 10.5</a>)</td>
+<td style="text-align: left;"><code>tb_mem_bugs</code>: PASS, 3 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week11">
+<h2><span class="num">K.11</span>Physical implementation of logic</h2>
+<p>Code of <a href="../chapter-11/#ch:physical" class="xref">Chapter 11</a>, folder <code>code/</code><code>week11/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>inv_sw</code><br> <code>rtl/</code><code>inv_sw.sv</code><br> <code>nand2_sw</code><br> <code>rtl/</code><code>nand2_sw.sv</code><br> <code>nor2_sw</code><br> <code>rtl/</code><code>nor2_sw.sv</code><br> <code>cgate_sw</code><br> <code>rtl/</code><code>cgate_sw.sv</code><br> <code>tgmux2_sw</code><br> <code>rtl/</code><code>tgmux2_sw.sv</code><br> <code>tgxor_sw</code><br> <code>rtl/</code><code>tgxor_sw.sv</code><br> <code>nor2_nopd</code><br> <code>rtl/</code><code>nor2_nopd.sv</code><br> <code>nand2_nondual</code><br> <code>rtl/</code><code>nand2_nondual.sv</code></td>
+<td style="text-align: left;"><code>nand2_sw</code> (<a href="../appendix-l/#lst:nand2-sw" class="xref">Listing L.7</a>): The CMOS NAND2 at switch level (simulation only). The internal node <code>x</code> joins the two series nMOS transistors.</td>
+<td style="text-align: left;"><code>tb_gates_sw</code>: PASS, 256 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>gates_beh</code><br> <code>rtl/</code><code>gates_beh.sv</code><br> <code>od_pin</code><br> <code>rtl/</code><code>od_pin.sv</code></td>
+<td style="text-align: left;"><code>od_pin</code> (<a href="../appendix-l/#lst:od-pin" class="xref">Listing L.8</a>): An open-drain output pin.</td>
+<td style="text-align: left;"><code>tb_beh_od</code>: PASS, 196 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-week12">
+<h2><span class="num">K.12</span>A simple stored-program computer: SAP-1</h2>
+<p>Code of <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a>, folder <code>code/</code><code>week12/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>sap1_controller</code><br> <code>rtl/</code><code>sap1_controller.sv</code></td>
+<td style="text-align: left;">The SAP-1 controller. (<a href="../chapter-12/#lst:sap-controller" class="xref">Listing 12.2</a>)</td>
+<td style="text-align: left;"><code>tb_sap1_controller</code>: PASS, 196 checks<br> <code>tb_sap1_appd</code>: PASS, 292 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>sap1</code><br> <code>rtl/</code><code>sap1.sv</code></td>
+<td style="text-align: left;">The SAP-1 top level. (<a href="../chapter-12/#lst:sap-top" class="xref">Listing 12.3</a>)</td>
+<td style="text-align: left;"><code>tb_sap1</code>: PASS, 653 checks<br> <code>tb_lab12_starter</code>: PASS, 2 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>lab12_board_top</code><br> <code>rtl/</code><code>lab12_board_top.sv</code></td>
+<td style="text-align: left;">The supplied board top: SAP-1 stepped by a prescaler on the board clock. (<a href="../appendix-l/#lst:lab12-top" class="xref">Listing L.9</a>)</td>
+<td style="text-align: left;"><code>tb_lab12_board_top</code>: PASS, 3 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>legacy_ring</code><br> <code>pitfalls/</code><code>legacy_ring.sv</code></td>
+<td style="text-align: left;">A legacy-style fragment with at least three defects (deliberately faulty). (<a href="../chapter-12/#lst:sap-legacy" class="xref">Listing 12.4</a>)</td>
+<td style="text-align: left;"><code>tb_legacy_ring</code>: PASS, 7 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:code-appendix-c">
+<h2><span class="num">K.13</span>SystemVerilog desk reference</h2>
+<p>Code of <a href="../appendix-c/#app:systemverilog" class="xref">Appendix C</a>, folder <code>code/</code><code>appendix-</code><code>c/</code>. Recorded run: <code>Icarus Verilog version 14.0 (devel) ()</code>, 20 December 2026, commit <code>a295ce0</code>.</p>
+<figure class="table uncaptioned"><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:93%;">
+<thead>
+<tr>
+<th style="text-align: left;">Module and file</th>
+<th style="text-align: left;">Purpose (listing caption)</th>
+<th style="text-align: left;">Testbench and recorded result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>skeleton</code><br> <code>rtl/</code><code>skeleton.sv</code></td>
+<td style="text-align: left;">A complete RTL file (<code>skeleton.sv</code>). Later listings omit at least the first five lines and the last; <a href="../appendix-c/#lst:appc-comb" class="xref">Listings C.2</a> and <a href="../appendix-c/#lst:appc-fsm" class="xref">C.5</a> show only the module body. (<a href="../appendix-c/#lst:appc-skeleton" class="xref">Listing C.1</a>)</td>
+<td style="text-align: left;"><code>tb_skeleton</code>: PASS, 32 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>tb/</code><code>tb_values.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_values</code>: PASS, 13 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>testbench only</em><br> <code>tb/</code><code>tb_operators.sv</code></td>
+<td style="text-align: left;"><em>Not stated</em></td>
+<td style="text-align: left;"><code>tb_operators</code>: PASS, 20 485 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>alarm_panel</code><br> <code>rtl/</code><code>alarm_panel.sv</code></td>
+<td style="text-align: left;"><code>assign</code>, <code>casez</code> and <code>case</code> (<code>alarm_panel.sv</code>). (<a href="../appendix-c/#lst:appc-comb" class="xref">Listing C.2</a>)</td>
+<td style="text-align: left;"><code>tb_alarm_panel</code>: PASS, 64 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>match_count</code><br> <code>rtl/</code><code>match_count.sv</code></td>
+<td style="text-align: left;">A parameter, a width from <code>$clog2</code>, a generate loop of named instances and a loop in <code>always_comb</code> (<code>match_count.sv</code>). (<a href="../appendix-c/#lst:appc-hierarchy" class="xref">Listing C.3</a>)</td>
+<td style="text-align: left;"><code>tb_match_count</code>: PASS, 564 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>count_en</code><br> <code>rtl/</code><code>count_en.sv</code></td>
+<td style="text-align: left;">A counter with an asynchronous reset, a synchronous clear and an enable (<code>count_en.sv</code>). (<a href="../appendix-c/#lst:appc-seq" class="xref">Listing C.4</a>)</td>
+<td style="text-align: left;"><code>tb_count_en</code>: PASS, 603 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>edge_fsm</code><br> <code>rtl/</code><code>edge_fsm.sv</code></td>
+<td style="text-align: left;">A Moore machine: one pulse per rising edge of <code>x</code> (<code>edge_fsm.sv</code>). (<a href="../appendix-c/#lst:appc-fsm" class="xref">Listing C.5</a>)</td>
+<td style="text-align: left;"><code>tb_edge_fsm</code>: PASS, 307 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>ram_init</code><br> <code>rtl/</code><code>ram_init.sv</code></td>
+<td style="text-align: left;">A RAM loaded from a file, with a synchronous write and a registered read (<code>ram_init.sv</code>). (<a href="../appendix-c/#lst:appc-mem" class="xref">Listing C.6</a>)</td>
+<td style="text-align: left;"><code>tb_ram_init</code>: PASS, 218 checks</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>count_en</code><br> <code>rtl/</code><code>count_en.sv</code><br> <code>count_en_v2001</code><br> <code>rtl/</code><code>count_en_v2001.v</code></td>
+<td style="text-align: left;"><code>count_en_v2001</code> (<a href="../appendix-c/#lst:appc-v2001" class="xref">Listing C.8</a>): The counter of <a href="../appendix-c/#lst:appc-seq" class="xref">Listing C.4</a> in Verilog-2001 style (<code>count_en_v2001.v</code>).</td>
+<td style="text-align: left;"><code>tb_v2001</code>: PASS, 1201 checks</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-j/"><span>Previous</span>Appendix J. Laboratory safety, records and evidence</a><a class="next" rel="next" href="../appendix-l/"><span>Next</span>Appendix L. Laboratory Companion</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

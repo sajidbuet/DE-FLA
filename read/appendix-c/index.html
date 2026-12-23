@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix C. SystemVerilog desk reference — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-c/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/" aria-current="page">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-c/" aria-current="page"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a><ol class="sn-secs"><li><a href="#sec:appc-skeleton"><span class="num">C.1</span><span class="sn-t">An RTL file template</span></a></li><li><a href="#sec:appc-signals"><span class="num">C.2</span><span class="sn-t">Signals, vectors and literals</span></a></li><li><a href="#sec:appc-operators"><span class="num">C.3</span><span class="sn-t">Operators</span></a></li><li><a href="#sec:appc-comb"><span class="num">C.4</span><span class="sn-t">Combinational logic</span></a></li><li><a href="#sec:appc-hierarchy"><span class="num">C.5</span><span class="sn-t">Hierarchy and parameters</span></a></li><li><a href="#sec:appc-seq"><span class="num">C.6</span><span class="sn-t">Sequential logic</span></a></li><li><a href="#sec:appc-fsm"><span class="num">C.7</span><span class="sn-t">State machines</span></a></li><li><a href="#sec:appc-mem"><span class="num">C.8</span><span class="sn-t">Memories</span></a></li><li><a href="#sec:appc-tb"><span class="num">C.9</span><span class="sn-t">Testbenches</span></a></li><li><a href="#sec:appc-rules"><span class="num">C.10</span><span class="sn-t">SystemVerilog coding rules at a glance</span></a></li><li><a href="#sec:appc-v2001"><span class="num">C.11</span><span class="sn-t">Reading Verilog-2001</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix C</p>
+<h1>SystemVerilog desk reference</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:appc-skeleton"><span class="num">C.1</span>An RTL file template</a></li><li><a href="#sec:appc-signals"><span class="num">C.2</span>Signals, vectors and literals</a></li><li><a href="#sec:appc-operators"><span class="num">C.3</span>Operators</a></li><li><a href="#sec:appc-comb"><span class="num">C.4</span>Combinational logic</a></li><li><a href="#sec:appc-hierarchy"><span class="num">C.5</span>Hierarchy and parameters</a></li><li><a href="#sec:appc-seq"><span class="num">C.6</span>Sequential logic</a></li><li><a href="#sec:appc-fsm"><span class="num">C.7</span>State machines</a></li><li><a href="#sec:appc-mem"><span class="num">C.8</span>Memories</a></li><li><a href="#sec:appc-tb"><span class="num">C.9</span>Testbenches</a></li><li><a href="#sec:appc-rules"><span class="num">C.10</span>SystemVerilog coding rules at a glance</a></li><li><a href="#sec:appc-v2001"><span class="num">C.11</span>Reading Verilog-2001</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<p class="unit-actions unit-extras"><a class="dl dl-pending dl-extra" href="../../#downloads">Code for this appendix: DE-FLA-code-appC.zip <span class="dl-note">(the code follows with the release)</span></a></p>
+<p class="unit-note">Open in SIMILERA: unzip the code file, then open one example folder as a project and run its simulation; each folder's testbench prints a <code>TB RESULT</code> line to compare with the README.</p><section id="app:systemverilog">
+<p>This appendix collects the part of SystemVerilog that the book uses and the rules it attaches to each construct. Keep it open while you write RTL and testbenches in the laboratories. It summarises and does not teach: each section names the chapter where the construct is explained. Constructs the book does not use are not listed, except a few that the chapters name only to warn against them (<a href="#sec:appc-not-covered" class="xref">Section C.10</a>).</p>
+<p>Every fragment below is part of a real file in <code>code/appendix-c/</code>. Each file is compiled with <code>iverilog -g2012 -Wall</code> and run with its self-checking testbench by <code>code/verify_hdl.py</code>, which records the result in <code>code/appendix-c/hdl-validation.json</code>. As in the chapters, a passing run shows agreement in simulation only (<a href="../chapter-04/#pri:pass" class="xref">Principle 4.13</a>).</p>
+<section id="sec:appc-skeleton">
+<h2><span class="num">C.1</span>An RTL file template</h2>
+<p><a href="#lst:appc-skeleton" class="xref">Listing C.1</a> is a complete file. Its form is the book’s rule for every file (<a href="../chapter-04/#sec:first-testbench" class="xref">Section 4.4</a>).</p>
+<ul>
+<li><p>The first line is <code>`timescale 1ns/1ps</code>: one unit of a <code>#</code> delay is one nanosecond. Every file carries it; with <code>-Wall</code>, Icarus Verilog warns when some files have a timescale and others do not.</p></li>
+<li><p>The second line is <code>`default_nettype none</code>, so that a misspelt or undeclared name is a compile error instead of a new, unconnected wire. The last line, <code>`default_nettype wire</code>, restores the default for files compiled after this one. Both lines belong in every RTL file <em>and every testbench</em>. Code supplied with the earlier chapters is brought to this rule when it is next edited, so not every supplied testbench follows it yet.</p></li>
+<li><p>One module per file, named after the module, with its ports declared in the header (ANSI style), each with direction and type.</p></li>
+<li><p>The ports of a top-level module have generic names, such as <code>clk</code>, <code>reset</code> or <code>rst_n</code>, <code>sw</code>, <code>btn</code>, <code>led</code> and <code>seg</code>, never the pin names of a board; the board’s constraints file maps them to pins.</p></li>
+</ul>
+<figure id="lst:appc-skeleton" class="listing"><figcaption><span class="num">Listing C.1</span> A complete RTL file (<code>skeleton.sv</code>). Later listings omit at least the first five lines and the last; <a href="#lst:appc-comb" class="xref">Listings C.2</a> and <a href="#lst:appc-fsm" class="xref">C.5</a> show only the module body.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.1 (SystemVerilog)"><code><span class="ln"><span class="ot">`timescale</span> <span class="dv">1</span>ns/<span class="dv">1</span>ps</span>
+<span class="ln"><span class="ot">`default_nettype</span> none</span>
+<span class="ln"><span class="co">// skeleton.sv -- Appendix C.1: the skeleton of every RTL file.</span></span>
+<span class="ln"><span class="co">// Copyright (c) 2026 Sajid Muhaimin Choudhury. All rights reserved.</span></span>
+<span class="ln"><span class="co">// One module per file; the file is named after the module.</span></span>
+<span class="ln"><span class="kw">module</span> skeleton (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [<span class="dv">3</span>:<span class="dv">0</span>] sw,    <span class="co">// generic names, never pin names</span></span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>       btn,   <span class="co">// 1: show the complement</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="dv">3</span>:<span class="dv">0</span>] led</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">assign</span> led = btn ? ~sw : sw;</span>
+<span class="ln"><span class="kw">endmodule</span></span>
+<span class="ln"><span class="ot">`default_nettype</span> <span class="kw">wire</span></span></code></pre></div></figure></section>
+<section id="sec:appc-signals">
+<h2><span class="num">C.2</span>Signals, vectors and literals</h2>
+<ul>
+<li><p>Declare signals as <code>logic</code>; a vector as <code>logic [7:0] w;</code>, most significant bit first (<a href="../chapter-04/#sec:vectors" class="xref">Section 4.2</a>). <code>w[i]</code> is a bit-select, <code>w[6:3]</code> a part-select.</p></li>
+<li><p>Give every literal its width and radix: <code>4'b1101</code>, <code>8'h9C</code>, <code>6'd45</code>. Underscores group digits and are ignored. A literal without its width, such as <code>'b101</code>, is 32 bits wide in Icarus Verilog. <code>'0</code> and <code>'1</code> fill a vector of any width.</p></li>
+<li><p>A narrower unsigned value assigned to a wider signal is zero-extended; a wider value assigned to a narrower signal is truncated, and the simulator reports neither (<a href="../chapter-04/#pri:widths" class="xref">Principle 4.4</a>).</p></li>
+<li><p>Concatenation <code>{a, b}</code> puts <code>a</code> in the high bits; replication <code>{n{a}}</code> repeats <code>a</code>. Both are wiring only.</p></li>
+<li><p>A vector is unsigned unless it is declared <code>signed</code> or converted with the system function <code>$signed(...)</code>. A signed value is sign-extended, and a comparison is signed only if both operands are signed (<a href="../chapter-06/#sec:width" class="xref">Section 6.5.3</a> and <a href="../chapter-06/#sec:compare" class="xref">Section 6.6</a>).</p></li>
+<li><p>One driver per signal: one continuous assignment, one module output or one procedural block. A net (<code>wire</code>, <code>tri</code>) is needed only where several drivers share a line (<a href="../chapter-04/#sec:tristate" class="xref">Section 4.8.1</a>).</p></li>
+</ul>
+<p>The testbench <code>tb_values.sv</code> checks the width rules and the values <span class="sans-serif">X</span> and <span class="sans-serif">Z</span> of <a href="#sec:appc-comb" class="xref">Section C.4</a> one assignment at a time.</p>
+</section>
+<section id="sec:appc-operators">
+<h2><span class="num">C.3</span>Operators</h2>
+<p><a href="#tab:appc-precedence" class="xref">Table C.1</a> condenses <a href="../chapter-04/#tab:precedence" class="xref">Table 4.1</a>. Bitwise operators work bit by bit and build hardware on bits and vectors; logical operators (<code>!</code>, <code>&amp;&amp;</code>, <code>||</code>) treat a vector as one truth value and belong in conditions (<a href="../chapter-04/#sec:operators" class="xref">Section 4.3</a>). Reduction operators (<code>&amp;v</code>, <code>|v</code>, <code>^v</code>) combine all bits of one vector. The spelling of the Boolean operators is in <a href="../chapter-02/#tab:boolean-vs-sv" class="xref">Table 2.3</a>. For <code>a = 4'b1100</code>: <code>&amp;a = 0</code>, <code>|a = 1</code>, <code>^a = 0</code>, <code>a &lt;&lt; 1 = 4'b1000</code>, <code>a &gt;&gt; 1 = 4'b0110</code>.</p>
+<figure class="table" id="tab:appc-precedence"><figcaption><span class="num">Table C.1</span>Operator precedence, highest first. Read down the left half, then the right. Operators at the same numbered level have equal precedence.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Level</th>
+<th style="text-align: left;">Operators</th>
+<th style="text-align: center;">Level</th>
+<th style="text-align: left;">Operators</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;">1</td>
+<td style="text-align: left;"><code>! ~ &amp; ~&amp; | ~| ^ ~^</code> (one operand)</td>
+<td style="text-align: center;">7</td>
+<td style="text-align: left;"><code>&amp;</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">2</td>
+<td style="text-align: left;"><code>* / %</code></td>
+<td style="text-align: center;">8</td>
+<td style="text-align: left;"><code>^ ~^</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">3</td>
+<td style="text-align: left;"><code>+ -</code> (two operands)</td>
+<td style="text-align: center;">9</td>
+<td style="text-align: left;"><code>|</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">4</td>
+<td style="text-align: left;"><code>&lt;&lt; &gt;&gt;</code></td>
+<td style="text-align: center;">10</td>
+<td style="text-align: left;"><code>&amp;&amp;</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">5</td>
+<td style="text-align: left;"><code>&lt; &lt;= &gt; &gt;=</code></td>
+<td style="text-align: center;">11</td>
+<td style="text-align: left;"><code>||</code></td>
+</tr>
+<tr>
+<td style="text-align: center;">6</td>
+<td style="text-align: left;"><code>== != === !==</code></td>
+<td style="text-align: center;">12</td>
+<td style="text-align: left;"><code>? :</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p>Equality binds more tightly than the bitwise operators, so <code>a &amp; b == c</code> means <code>a &amp; (b == c)</code>. Use parentheses whenever an expression mixes kinds of operator. The testbench <code>tb_operators.sv</code> checks this grouping and four others for all 4096 combinations of three 4-bit operands.</p>
+</section>
+<section id="sec:appc-comb">
+<h2><span class="num">C.4</span>Combinational logic</h2>
+<ul>
+<li><p>A function that is one expression reads best as an <code>assign</code>; decisions, priorities and tables read best in an <code>always_comb</code> block (<a href="../chapter-04/#sec:always-comb" class="xref">Section 4.6</a>). Inside <code>always_comb</code>, assign with <code>=</code>.</p></li>
+<li><p>Give every output a value on every path through the block, preferably by assigning defaults as the first statements; an output left unassigned on some path infers a latch (<a href="../chapter-04/#pri:complete-assignment" class="xref">Principle 4.11</a>, <a href="../chapter-04/#sec:latches" class="xref">Section 4.7</a>). Changing <code>=</code> to <code>&lt;=</code> does not remove the latch.</p></li>
+<li><p>An <code>if</code>/<code>else if</code> chain expresses priority. A <code>case</code> takes exactly one branch, with no fall-through, and needs a <code>default</code>. In a <code>casez</code> pattern, <code>?</code> marks a bit that is not compared. The book does not use <code>casex</code>, which treats <span class="sans-serif">X</span> in the case expression as a wildcard and so hides it (<a href="../chapter-04/#sec:xz" class="xref">Section 4.8</a>).</p></li>
+<li><p>In simulation a <code>logic</code> signal is 0, 1, <span class="sans-serif">X</span> (unknown) or <span class="sans-serif">Z</span> (not driven). <code>==</code> with an <span class="sans-serif">X</span> bit gives <span class="sans-serif">X</span>, and an <code>if</code> whose condition is <span class="sans-serif">X</span> takes the <code>else</code> branch; <code>===</code> and <code>!==</code> compare the four values literally (<a href="../chapter-04/#tab:x-d-wildcard" class="xref">Table 4.4</a>). <a href="../chapter-05/#sec:encoders" class="xref">Section 5.6</a> adds what <code>casez</code> does with <span class="sans-serif">X</span> and <span class="sans-serif">Z</span> inputs.</p></li>
+</ul>
+<figure id="lst:appc-comb" class="listing"><figcaption><span class="num">Listing C.2</span> <code>assign</code>, <code>casez</code> and <code>case</code> (<code>alarm_panel.sv</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.2 (SystemVerilog)"><code><span class="ln">    <span class="kw">assign</span> any = |zone;                 <span class="co">// one expression</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_comb</span> <span class="kw">begin</span>                   <span class="co">// priority: casez</span></span>
+<span class="ln">        top = <span class="bn">2'd0</span>;                     <span class="co">// default first</span></span>
+<span class="ln">        <span class="kw">casez</span> (zone)</span>
+<span class="ln">            <span class="bn">4'b1</span>???: top = <span class="bn">2'd3</span>;</span>
+<span class="ln">            <span class="bn">4'b01</span>??: top = <span class="bn">2'd2</span>;</span>
+<span class="ln">            <span class="bn">4'b001</span>?: top = <span class="bn">2'd1</span>;</span>
+<span class="ln">            <span class="kw">default</span>: top = <span class="bn">2'd0</span>;        <span class="co">// 0001 and 0000</span></span>
+<span class="ln">        <span class="kw">endcase</span></span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_comb</span> <span class="kw">begin</span>                   <span class="co">// decoding: case</span></span>
+<span class="ln">        <span class="kw">case</span> (mode)</span>
+<span class="ln">            <span class="bn">2'd0</span>:    siren = <span class="bn">1'b0</span>;</span>
+<span class="ln">            <span class="bn">2'd1</span>:    siren = any;</span>
+<span class="ln">            <span class="bn">2'd2</span>:    siren = any &amp; (top == <span class="bn">2'd3</span>);  <span class="co">// door</span></span>
+<span class="ln">            <span class="kw">default</span>: siren = <span class="bn">1'b1</span>;</span>
+<span class="ln">        <span class="kw">endcase</span></span>
+<span class="ln">    <span class="kw">end</span></span></code></pre></div></figure></section>
+<section id="sec:appc-hierarchy">
+<h2><span class="num">C.5</span>Hierarchy and parameters</h2>
+<ul>
+<li><p>Instantiate with named connections, <code>.port(signal)</code>, never positionally (<a href="../chapter-04/#def:instance" class="xref">Definition 4.7</a>).</p></li>
+<li><p>A <code>parameter</code> is declared before the ports, <code>#(parameter int N = 8)</code>, and overridden per instance with <code>#(.N(3))</code>; a <code>localparam</code> cannot be overridden (<a href="../chapter-04/#def:parameter" class="xref">Definition 4.8</a>).</p></li>
+<li><p>A <code>for</code> loop with a <code>genvar</code> at module level is a generate loop: it makes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math> copies of its body, named after the label, here <code>g_bit[0].u_eq</code> to <code>g_bit[N-1].u_eq</code> (<a href="../chapter-04/#sec:parameters" class="xref">Section 4.5.1</a>).</p></li>
+<li><p>A <code>for</code> loop inside <code>always_comb</code> creates no instances; with a fixed count it describes one copy of its body per iteration (<a href="../chapter-04/#sec:loops-functions" class="xref">Section 4.6.1</a>). <code>CW'(...)</code> is a size cast.</p></li>
+<li><p><code>$clog2(N)</code> is <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">⌈</mo><msub><mo>log</mo><mn>2</mn></msub><mi>N</mi><mo stretchy="false" form="postfix">⌉</mo></mrow></math>,</span> evaluated when the design is compiled, so it may appear in a design (<a href="../chapter-05/#sec:blocks-hdl" class="xref">Section 5.9</a>); counters use it for widths (<a href="../chapter-08/#sec:sv-counters" class="xref">Section 8.7</a>).</p></li>
+</ul>
+<figure id="lst:appc-hierarchy" class="listing"><figcaption><span class="num">Listing C.3</span> A parameter, a width from <code>$clog2</code>, a generate loop of named instances and a loop in <code>always_comb</code> (<code>match_count.sv</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.3 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> match_count #(<span class="kw">parameter</span> <span class="kw">int</span> N = <span class="dv">8</span>) (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [N<span class="dv">-1</span>:<span class="dv">0</span>]           a,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [N<span class="dv">-1</span>:<span class="dv">0</span>]           b,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span>                   same,   <span class="co">// a == b</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [<span class="kw">$clog2</span>(N+<span class="dv">1</span>)-<span class="dv">1</span>:<span class="dv">0</span>] count   <span class="co">// equal bits</span></span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">localparam</span> <span class="kw">int</span> CW = <span class="kw">$clog2</span>(N + <span class="dv">1</span>);     <span class="co">// 0..N: CW bits</span></span>
+<span class="ln">    <span class="kw">logic</span> [N<span class="dv">-1</span>:<span class="dv">0</span>] <span class="ot">eq</span>;</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">for</span> (<span class="kw">genvar</span> i = <span class="dv">0</span>; i &lt; N; i++) <span class="kw">begin :</span><span class="dt"> </span><span class="kw">g_bit</span></span>
+<span class="ln">        bit_eq u_eq <span class="dt">(.a</span>(a[i]),<span class="dt"> .b</span>(b[i]),<span class="dt"> .eq</span>(<span class="ot">eq</span>[i]));</span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">assign</span> same = &amp;<span class="ot">eq</span>;</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_comb</span> <span class="kw">begin</span></span>
+<span class="ln">        count = '<span class="dv">0</span>;</span>
+<span class="ln">        <span class="kw">for</span> (<span class="kw">int</span> i = <span class="dv">0</span>; i &lt; N; i++)</span>
+<span class="ln">            count = count + CW'(<span class="ot">eq</span>[i]);</span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure></section>
+<section id="sec:appc-seq">
+<h2><span class="num">C.6</span>Sequential logic</h2>
+<ul>
+<li><p><code>always_ff @(posedge clk)</code> describes flip-flops clocked by the rising edge; assign every variable in it with <code>&lt;=</code>, and each variable in one block only (<a href="../chapter-07/#pri:clocked-assign" class="xref">Principle 7.15</a>).</p></li>
+<li><p>A synchronous reset is an ordinary <code>if</code>, tested first. An asynchronous reset adds its edge to the event list, <code>@(posedge clk or negedge rst_n)</code>, and is also tested first in the body (<a href="../chapter-07/#sec:sv-state" class="xref">Section 7.9</a>).</p></li>
+<li><p>An enable is one more <code>if</code>: a flip-flop not assigned at an edge keeps its value. That is intended in <code>always_ff</code>; in <code>always_comb</code> it would be a latch.</p></li>
+<li><p><code>q &lt;= q + 1'b1</code> is evaluated at the width of <code>q</code> and wraps to 0. An output that depends only on the present state, such as a terminal count, is a continuous assignment outside the clocked block; inside it, it would arrive one cycle late (<a href="../chapter-08/#sec:sv-counters" class="xref">Section 8.7</a>).</p></li>
+<li><p>Blocking assignments in a clocked block merge stages: the synchroniser of <a href="../chapter-07/#lst:sync2-blocking" class="xref">Listing 7.9</a> has lost one of its two flip-flops.</p></li>
+<li><p>Follow the rules of synchronous design: one clock and one edge, the clock driven by nothing else, every loop through a flip-flop, and a synchroniser for every input from outside the clock domain (<a href="../chapter-07/#pri:synchronous" class="xref">Principle 7.11</a>).</p></li>
+</ul>
+<figure id="lst:appc-seq" class="listing"><figcaption><span class="num">Listing C.4</span> A counter with an asynchronous reset, a synchronous clear and an enable (<code>count_en.sv</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.4 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> count_en #(<span class="kw">parameter</span> <span class="kw">int</span> N = <span class="dv">4</span>) (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>         clk,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>         rst_n,   <span class="co">// asynchronous, active low</span></span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>         clr,     <span class="co">// synchronous, active high</span></span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>         en,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [N<span class="dv">-1</span>:<span class="dv">0</span>] q,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span>         tc       <span class="co">// terminal count</span></span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">always_ff</span> @(<span class="kw">posedge</span> clk <span class="kw">or</span> <span class="kw">negedge</span> rst_n)</span>
+<span class="ln">        <span class="kw">if</span> (!rst_n)   q &lt;= '<span class="dv">0</span>;    <span class="co">// reset tested first</span></span>
+<span class="ln">        <span class="kw">else</span> <span class="kw">if</span> (clr) q &lt;= '<span class="dv">0</span>;    <span class="co">// then the controls</span></span>
+<span class="ln">        <span class="kw">else</span> <span class="kw">if</span> (en)  q &lt;= q + <span class="bn">1'b1</span>;</span>
+<span class="ln">                                  <span class="co">// otherwise q holds</span></span>
+<span class="ln">    <span class="kw">assign</span> tc = en &amp; (q == '<span class="dv">1</span>);   <span class="co">// outside the clocked block</span></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure></section>
+<section id="sec:appc-fsm">
+<h2><span class="num">C.7</span>State machines</h2>
+<p>The book writes every state machine in the same parts (<a href="../chapter-09/#sec:fsm-sv" class="xref">Section 9.8</a>).</p>
+<ul>
+<li><p>A state type, <code>typedef enum logic [n-1:0] {...} state_t;</code>, and two signals of that type, <code>state</code> and <code>next</code>.</p></li>
+<li><p>A state register: an <code>always_ff</code> block that applies the reset or loads <code>next</code>. The reset belongs to the register, not to the transition table.</p></li>
+<li><p>Next-state logic: an <code>always_comb</code> block that first assigns <code>next = state;</code> and then, in a <code>case</code> on the state with a <code>default</code> branch, changes <code>next</code> where an arc leaves.</p></li>
+<li><p>Output logic: a continuous assignment from the state (Moore) or from the state and the inputs (Mealy).</p></li>
+</ul>
+<p>Inputs are tested with <code>if</code>/<code>else</code>: Icarus Verilog rejects the conditional operator with enumerated operands, and the book does not use <code>unique case</code>. The codes in the <code>enum</code> fix what the simulator shows; a synthesis tool may re-encode the machine.</p>
+<figure id="lst:appc-fsm" class="listing"><figcaption><span class="num">Listing C.5</span> A Moore machine: one pulse per rising edge of <code>x</code> (<code>edge_fsm.sv</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.5 (SystemVerilog)"><code><span class="ln">    <span class="kw">typedef</span> <span class="kw">enum</span> <span class="kw">logic</span> [<span class="dv">1</span>:<span class="dv">0</span>] {</span>
+<span class="ln">        LOW  = <span class="bn">2'b00</span>,               <span class="co">// x was 0</span></span>
+<span class="ln">        RISE = <span class="bn">2'b01</span>,               <span class="co">// x has just become 1</span></span>
+<span class="ln">        HIGH = <span class="bn">2'b10</span>                <span class="co">// x stays 1</span></span>
+<span class="ln">    } state_t;</span>
+<span class="ln">    state_t <span class="ot">state</span>, <span class="ot">next</span>;</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_ff</span> @(<span class="kw">posedge</span> clk)        <span class="co">// state register, reset row</span></span>
+<span class="ln">        <span class="kw">if</span> (reset) <span class="ot">state</span> &lt;= LOW;</span>
+<span class="ln">        <span class="kw">else</span>       <span class="ot">state</span> &lt;= <span class="ot">next</span>;</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_comb</span> <span class="kw">begin</span>               <span class="co">// next-state logic</span></span>
+<span class="ln">        <span class="ot">next</span> = <span class="ot">state</span>;               <span class="co">// default: stay</span></span>
+<span class="ln">        <span class="kw">case</span> (<span class="ot">state</span>)</span>
+<span class="ln">            LOW:     <span class="kw">if</span> (x) <span class="ot">next</span> = RISE; <span class="kw">else</span> <span class="ot">next</span> = LOW;</span>
+<span class="ln">            RISE:    <span class="kw">if</span> (x) <span class="ot">next</span> = HIGH; <span class="kw">else</span> <span class="ot">next</span> = LOW;</span>
+<span class="ln">            HIGH:    <span class="kw">if</span> (x) <span class="ot">next</span> = HIGH; <span class="kw">else</span> <span class="ot">next</span> = LOW;</span>
+<span class="ln">            <span class="kw">default</span>:        <span class="ot">next</span> = LOW;</span>
+<span class="ln">        <span class="kw">endcase</span></span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">assign</span> pulse = (<span class="ot">state</span> == RISE); <span class="co">// Moore output</span></span></code></pre></div></figure></section>
+<section id="sec:appc-mem">
+<h2><span class="num">C.8</span>Memories</h2>
+<ul>
+<li><p>A memory is an unpacked array: <code>logic [7:0] mem [0:15];</code> declares 16 words of 8 bits; <code>mem[a]</code> is a word (<a href="../chapter-10/#sec:mem-sv" class="xref">Section 10.9</a>).</p></li>
+<li><p>Write in an <code>always_ff</code> block, guarded by the write enable. Read either with a continuous assignment (combinational read) or with <code>&lt;=</code> in the same clocked block (registered read, which returns the old word when the same address is written).</p></li>
+<li><p><code>$readmemh</code> (hexadecimal) and <code>$readmemb</code> (binary) in an <code>initial</code> block load a file into the array at the start of the simulation; Icarus Verilog skips <code>//</code> comments in the file. This is the only use of <code>initial</code> in a design file. The file is loaded once: a reset does not reload it.</p></li>
+<li><p>A memory has no reset. Words never written read as <span class="sans-serif">X</span> in simulation.</p></li>
+<li><p>A part-select with a variable start needs a constant width: <code>x[8*i +: 8]</code>.</p></li>
+</ul>
+<figure id="lst:appc-mem" class="listing"><figcaption><span class="num">Listing C.6</span> A RAM loaded from a file, with a synchronous write and a registered read (<code>ram_init.sv</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.6 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> ram_init #(<span class="kw">parameter</span> <span class="kw">int</span> AW = <span class="dv">4</span>,</span>
+<span class="ln">                  <span class="kw">parameter</span> <span class="kw">int</span> DW = <span class="dv">8</span>,</span>
+<span class="ln">                  <span class="kw">parameter</span>     FILE = <span class="st">"squares.hex"</span>) (</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>          clk,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span>          we,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [AW<span class="dv">-1</span>:<span class="dv">0</span>] a,</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">logic</span> [DW<span class="dv">-1</span>:<span class="dv">0</span>] wd,</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">logic</span> [DW<span class="dv">-1</span>:<span class="dv">0</span>] rd</span>
+<span class="ln">);</span>
+<span class="ln">    <span class="kw">logic</span> [DW<span class="dv">-1</span>:<span class="dv">0</span>] mem [<span class="dv">0</span>:<span class="dv">2</span>**AW<span class="dv">-1</span>];   <span class="co">// 2^AW words, DW bits</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">initial</span> <span class="kw">$readmemh</span>(FILE, mem);     <span class="co">// once, at time 0</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always_ff</span> @(<span class="kw">posedge</span> clk) <span class="kw">begin</span>    <span class="co">// no reset</span></span>
+<span class="ln">        <span class="kw">if</span> (we) mem[a] &lt;= wd;         <span class="co">// synchronous write</span></span>
+<span class="ln">        rd &lt;= mem[a];                 <span class="co">// registered: old word</span></span>
+<span class="ln">    <span class="kw">end</span></span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure></section>
+<section id="sec:appc-tb">
+<h2><span class="num">C.9</span>Testbenches</h2>
+<p>A self-checking testbench is a module without ports that drives the design, waits, compares with an independent reference model and prints one verdict (<a href="../chapter-04/#def:self-checking" class="xref">Definition 4.6</a>). <a href="#lst:appc-tb" class="xref">Listing C.7</a> shows the clocked form (<a href="../chapter-04/#sec:first-testbench" class="xref">Sections 4.4</a>, <a href="../chapter-04/#sec:verification" class="xref">4.9</a> and <a href="../chapter-07/#sec:clocked-tb" class="xref">7.10</a>).</p>
+<ul>
+<li><p><em>Simulation-only constructs</em>: <code>initial</code>, delays <code>#n</code>, event controls <code>@(posedge clk)</code>, <code>repeat</code> and <code>while</code>, and system tasks such as <code>$display</code>, <code>$sformatf</code> and <code>$finish</code> (<a href="../chapter-04/#def:synthesisable" class="xref">Definition 4.2</a>).</p></li>
+<li><p><em>Clock and reset</em>: <code>always #5 clk = ~clk;</code> with <code>clk</code> starting at 0 gives a 10 ns period. Check the reset value before the first edge and release the reset between edges.</p></li>
+<li><p><em>Timing</em>: change inputs at the falling edge, never at the active edge; check outputs shortly after the rising edge.</p></li>
+<li><p><em>Reference model</em>: kept in the testbench, with its own state, written differently from the design and updated only from the inputs. A model computed from the design’s own output or state agrees with every mistake (<a href="../chapter-08/#sec:sv-counters" class="xref">Sections 8.7</a> and <a href="../chapter-09/#sec:fsm-sv" class="xref">9.8</a>).</p></li>
+<li><p><em>Stimulus</em>: exhaustive for small blocks; otherwise random from a fixed seed (<code>$random(seed)</code>, <code>$urandom</code>) plus directed cases, and a count of the events that random stimulus may miss.</p></li>
+<li><p><em>Checks</em>: a <code>task automatic</code> for the comparison; compare with case equality (<code>!==</code>, or a check that <code>===</code> holds), so that <span class="sans-serif">X</span> fails; print one line beginning <code>CHECK FAIL</code> per mismatch and end with exactly one <code>TB RESULT: PASS (n checks)</code> or <code>TB RESULT: FAIL (k of n checks failed)</code> line.</p></li>
+<li><p><em>Further tools</em>: <code>$dumpfile</code> and <code>$dumpvars</code> write a VCD file for a waveform viewer; vectors can be read from a file (<code>$readmemb</code>, <a href="../chapter-04/#sec:vector-files" class="xref">Section 4.9.1</a>); an immediate <code>assert (cond) else ...</code> checks a property when it is executed. Waveforms help to find a fault; the verdict comes from the checks.</p></li>
+</ul>
+<figure id="lst:appc-tb" class="listing"><figcaption><span class="num">Listing C.7</span> Stimulus and checks for <a href="#lst:appc-seq" class="xref">Listing C.4</a> from <code>tb_count_en.sv</code>, whose declarations, clock and task are not shown.</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.7 (SystemVerilog)"><code><span class="ln">    <span class="kw">initial</span> <span class="kw">begin</span></span>
+<span class="ln">        <span class="kw">$dumpfile</span>(<span class="st">"tb_count_en.vcd"</span>);</span>
+<span class="ln">        <span class="kw">$dumpvars</span>(<span class="dv">0</span>, tb_count_en);</span>
+<span class="ln">        rst_n = <span class="bn">1'b0</span>; clr = <span class="bn">1'b0</span>; en = <span class="bn">1'b0</span>;</span>
+<span class="ln">        <span class="bn">#2</span> check(q === <span class="bn">4'h0</span>, <span class="st">"reset before any edge"</span>);</span>
+<span class="ln">        model = <span class="bn">4'h0</span>;                    <span class="co">// own state</span></span>
+<span class="ln">        @(<span class="kw">negedge</span> clk) rst_n = <span class="bn">1'b1</span>;     <span class="co">// between edges</span></span>
+<span class="ln">        <span class="kw">repeat</span> (<span class="dv">300</span>) <span class="kw">begin</span></span>
+<span class="ln">            @(<span class="kw">negedge</span> clk);              <span class="co">// inputs change</span></span>
+<span class="ln">            clr = (<span class="kw">$random</span>(seed) % <span class="dv">16</span> == <span class="dv">0</span>);</span>
+<span class="ln">            en  = (<span class="kw">$random</span>(seed) % <span class="dv">4</span> != <span class="dv">0</span>);</span>
+<span class="ln">            <span class="bn">#1</span> check(tc === (en &amp;&amp; model == <span class="bn">4'hF</span>), <span class="st">"tc"</span>);</span>
+<span class="ln">            @(<span class="kw">posedge</span> clk);              <span class="co">// update the model</span></span>
+<span class="ln">            <span class="kw">if</span> (clr)     model = <span class="bn">4'h0</span>;</span>
+<span class="ln">            <span class="kw">else</span> <span class="kw">if</span> (en) <span class="kw">begin</span></span>
+<span class="ln">                <span class="kw">if</span> (model == <span class="bn">4'hF</span>) wraps++;</span>
+<span class="ln">                model = model + <span class="bn">4'd1</span>;</span>
+<span class="ln">            <span class="kw">end</span></span>
+<span class="ln">            <span class="bn">#1</span> check(q === model,</span>
+<span class="ln">                     <span class="kw">$sformatf</span>(<span class="st">"q=%h, model %h"</span>, q, model));</span>
+<span class="ln">        <span class="kw">end</span></span>
+<span class="ln">        check(wraps &gt; <span class="dv">0</span>, <span class="st">"the run never wrapped"</span>);</span>
+<span class="ln">        @(<span class="kw">negedge</span> clk) rst_n = <span class="bn">1'b0</span>;     <span class="co">// between edges</span></span>
+<span class="ln">        <span class="bn">#1</span> check(q === <span class="bn">4'h0</span>, <span class="st">"asynchronous reset"</span>);</span></code></pre></div></figure></section>
+<section id="sec:appc-rules">
+<h2><span class="num">C.10</span>SystemVerilog coding rules at a glance</h2>
+<p><a href="#tab:appc-rules" class="xref">Table C.2</a> lists the book’s coding rules with the place where each is explained.</p>
+<figure class="table" id="tab:appc-rules"><figcaption><span class="num">Table C.2</span>The book’s coding rules.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:94%;">
+<thead>
+<tr>
+<th style="text-align: left;">Rule</th>
+<th style="text-align: left;">Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>`timescale 1ns/1ps</code> and <code>`default_nettype none</code> first, <code>`default_nettype wire</code> last, in RTL and testbenches</td>
+<td style="text-align: left;"><a href="#sec:appc-skeleton" class="xref">Section C.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">One module per file; ANSI ports; generic top-level port names</td>
+<td style="text-align: left;"><a href="#sec:appc-skeleton" class="xref">Section C.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Named port connections only</td>
+<td style="text-align: left;"><a href="../chapter-04/#def:instance" class="xref">Definition 4.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Every literal has a width; read each width change as zero extension or truncation</td>
+<td style="text-align: left;"><a href="../chapter-04/#pri:widths" class="xref">Principle 4.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Bitwise operators for hardware, logical ones for conditions; parentheses when kinds mix</td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:operators" class="xref">Section 4.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">One driver per signal; each variable assigned in one block only</td>
+<td style="text-align: left;"><a href="../chapter-07/#pri:clocked-assign" class="xref">Principle 7.15</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>always_comb</code>: <code>=</code>, every output on every path, defaults first</td>
+<td style="text-align: left;"><a href="../chapter-04/#pri:complete-assignment" class="xref">Principle 4.11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Every <code>case</code> has a <code>default</code>; <code>casez</code> with <code>?</code>, never <code>casex</code></td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:always-comb" class="xref">Sections 4.6</a> and <a href="../chapter-04/#sec:xz" class="xref">4.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>for</code> loops with a fixed count in designs; <code>repeat</code> and <code>while</code> only in testbenches</td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:loops-functions" class="xref">Section 4.6.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>always_ff</code>: <code>&lt;=</code> only; reset tested first; asynchronous reset in the event list</td>
+<td style="text-align: left;"><a href="../chapter-07/#pri:clocked-assign" class="xref">Principle 7.15</a> and <a href="../chapter-07/#sec:sv-state" class="xref">Section 7.9</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">One clock, one edge; nothing but the clock on a clock input; synchronise outside inputs</td>
+<td style="text-align: left;"><a href="../chapter-07/#pri:synchronous" class="xref">Principle 7.11</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Outputs of the present state outside the clocked block</td>
+<td style="text-align: left;"><a href="../chapter-08/#sec:sv-counters" class="xref">Section 8.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">State machines in parts: <code>enum</code> type, state register, next-state block with <code>next = state;</code>, output assignment</td>
+<td style="text-align: left;"><a href="../chapter-09/#sec:fsm-sv" class="xref">Section 9.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>$readmemh</code> loads once at the start; a reset does not reload</td>
+<td style="text-align: left;"><a href="../chapter-10/#sec:mem-sv" class="xref">Section 10.9</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Reference model independent of the design; never computed from its outputs or state</td>
+<td style="text-align: left;"><a href="../chapter-08/#sec:sv-counters" class="xref">Sections 8.7</a> and <a href="../chapter-09/#sec:fsm-sv" class="xref">9.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Compare with case equality (<code>!==</code> or <code>===</code>); <code>CHECK FAIL</code> per mismatch, one <code>TB RESULT</code> line</td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:first-testbench" class="xref">Section 4.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Inputs change away from the active edge; outputs checked after it</td>
+<td style="text-align: left;"><a href="../chapter-07/#sec:clocked-tb" class="xref">Section 7.10</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Treat every warning as an error</td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:hierarchy" class="xref">Section 4.5</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">A pass shows agreement in simulation, for the rows applied</td>
+<td style="text-align: left;"><a href="../chapter-04/#pri:pass" class="xref">Principle 4.13</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p><strong>Not covered.</strong> <span id="sec:appc-not-covered" class="anchor"></span> The book does not use <code>interface</code>, <code>package</code>, <code>struct</code>, classes, <code>fork</code>, or <code>unique</code> and <code>priority</code> case. It names <code>casex</code> only as a construct to avoid (<a href="../chapter-04/#sec:xz" class="xref">Section 4.8</a>), and <code>always_latch</code> only to recognise it (<a href="../chapter-07/#sec:always-latch" class="xref">Section 7.9.2</a>).</p>
+</section>
+<section id="sec:appc-v2001">
+<h2><span class="num">C.11</span>Reading Verilog-2001</h2>
+<p>Much existing code and many textbooks use Verilog-2001 (<a href="../chapter-04/#sec:verilog2001" class="xref">Section 4.10</a>). <a href="#tab:appc-v2001" class="xref">Table C.3</a> combines <a href="../chapter-04/#tab:v2001-sv" class="xref">Tables 4.5</a> and <a href="../chapter-07/#tab:v2001-seq" class="xref">7.3</a>, and <a href="#lst:appc-v2001" class="xref">Listing C.8</a> is the counter of <a href="#lst:appc-seq" class="xref">Listing C.4</a> in the older style. It writes the net type of its inputs out (<code>wire</code>) because the file starts with <code>`default_nettype none</code>; older code usually relies on the default instead. A testbench runs both counters side by side and checks that they agree with one reference model.</p>
+<figure class="table" id="tab:appc-v2001"><figcaption><span class="num">Table C.3</span>Reading Verilog-2001 as the book’s SystemVerilog.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:94%;">
+<thead>
+<tr>
+<th style="text-align: left;">Verilog-2001</th>
+<th style="text-align: left;">SystemVerilog in this book</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">ports listed in the header, declared in the body</td>
+<td style="text-align: left;">ANSI ports</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>wire</code> (continuous) or <code>reg</code> (procedural)</td>
+<td style="text-align: left;"><code>logic</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>always @(*)</code>, <code>always @(a or b)</code></td>
+<td style="text-align: left;"><code>always_comb</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>always @(posedge clk or negedge rst_n)</code></td>
+<td style="text-align: left;"><code>always_ff</code>, same event list</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>parameter N = 4;</code> in the body, <code>defparam</code></td>
+<td style="text-align: left;"><code>#(parameter int N = 4)</code>, <code>#(.N(8))</code></td>
+</tr>
+<tr>
+<td style="text-align: left;">implicit nets by default</td>
+<td style="text-align: left;"><code>`default_nettype none</code></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>integer i;</code></td>
+<td style="text-align: left;"><code>int i</code>, declared in the loop</td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>casex</code></td>
+<td style="text-align: left;"><code>casez</code> with <code>?</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure id="lst:appc-v2001" class="listing"><figcaption><span class="num">Listing C.8</span> The counter of <a href="#lst:appc-seq" class="xref">Listing C.4</a> in Verilog-2001 style (<code>count_en_v2001.v</code>).</figcaption><div class="code-wrap"><pre tabindex="0" aria-label="Listing C.8 (SystemVerilog)"><code><span class="ln"><span class="kw">module</span> count_en_v2001 (clk, rst_n, clr, en, q, tc);</span>
+<span class="ln">    <span class="kw">parameter</span> N = <span class="dv">4</span>;</span>
+<span class="ln">    <span class="kw">input</span>  <span class="kw">wire</span>         clk, rst_n, clr, en;</span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">reg</span>  [N<span class="dv">-1</span>:<span class="dv">0</span>] q;      <span class="co">// assigned in always: reg</span></span>
+<span class="ln">    <span class="kw">output</span> <span class="kw">reg</span>          tc;     <span class="co">// combinational, still reg</span></span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always</span> @(<span class="kw">posedge</span> clk <span class="kw">or</span> <span class="kw">negedge</span> rst_n)</span>
+<span class="ln">        <span class="kw">if</span> (!rst_n)   q &lt;= {N{<span class="bn">1'b0</span>}};</span>
+<span class="ln">        <span class="kw">else</span> <span class="kw">if</span> (clr) q &lt;= {N{<span class="bn">1'b0</span>}};</span>
+<span class="ln">        <span class="kw">else</span> <span class="kw">if</span> (en)  q &lt;= q + <span class="bn">1'b1</span>;</span>
+<span class="ln"></span>
+<span class="ln">    <span class="kw">always</span> @(*)                 <span class="co">// closest to always_comb</span></span>
+<span class="ln">        tc = en &amp; (q == {N{<span class="bn">1'b1</span>}});</span>
+<span class="ln"><span class="kw">endmodule</span></span></code></pre></div></figure><p>Watch for four traps (<a href="../chapter-04/#sec:verilog2001" class="xref">Section 4.10</a>). An <em>incomplete sensitivity list</em>, a block that reads a signal its <code>always @(...)</code> list omits, makes simulation disagree with the synthesised hardware. <em>Implicit nets</em> turn a misspelt name into a new, unconnected wire. A <code>reg</code> is not necessarily a register: <code>tc</code> in <a href="#lst:appc-v2001" class="xref">Listing C.8</a> is combinational. <code>casex</code> hides unknown values. Unlike <code>always_comb</code>, <code>always @(*)</code> does not run at the start of the simulation, so its outputs can stay <span class="sans-serif">X</span> until an input changes.</p>
+</section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-b/"><span>Previous</span>Appendix B. Reference tables</a><a class="next" rel="next" href="../appendix-d/"><span>Next</span>Appendix D. SAP-1 quick reference</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

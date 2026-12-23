@@ -1,0 +1,1356 @@
+<!DOCTYPE html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><meta name="referrer" content="no-referrer"><title>DE-FLA : State Walk · Digital Electronics: From Logic to Architecture</title><style id="play-tokens">:root{--night:#061830;--navy:#10294A;--gold:#FFCE44;--ivory:#FFFBF0;--ice:#73DFEE;--accent:#1F4E79;--paper:#FFFFFF;--ink:var(--navy);--muted:#3D4F69;--teal:#0A6B78;--rule:rgba(16,41,74,.18);--path:rgba(16,41,74,.4);--on-dark-muted:rgba(255,251,240,.76);--on-dark-line:rgba(255,251,240,.5);--ice-line:rgba(115,223,238,.55);--ov:rgba(6,24,48,.9);--font:Inter,"Segoe UI Variable Text","Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif;--mono:ui-monospace,"Cascadia Mono",Consolas,"DejaVu Sans Mono",monospace;--s-1:.885rem;--s0:1.0625rem;--s1:1.275rem;--s2:1.53rem;--s3:1.836rem;--s4:2.203rem;--s5:2.644rem;--s7:3.807rem;--s8:4.568rem;--pad:clamp(1.25rem,4vw,3rem);--rad:3px;--stroke:2px;--raise:.25rem .25rem 0;--lift:.5rem .5rem 0}</style><style id="play-shell">*,*::before,*::after{box-sizing:border-box}html{-webkit-text-size-adjust:100%}body{margin:0;background:var(--ivory);color:var(--ink);font-family:var(--font);font-size:var(--s0);line-height:1.55}a{color:var(--accent);text-underline-offset:.18em}:focus-visible{outline:3px solid var(--accent);outline-offset:3px}[hidden]{display:none !important}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.wrap{max-width:76rem;margin:0 auto;padding-inline:var(--pad)}.top{background:var(--night);color:var(--ivory)}.bar{display:flex;justify-content:space-between;align-items:center;gap:0 1rem;padding-block:.65rem}.mark{display:flex;align-items:center;gap:.55rem;min-width:0;margin:0;font-size:var(--s1);font-weight:650;line-height:1.2;letter-spacing:-.01em}.logo{display:block;flex:none;width:9.75rem;height:auto}.mark-t{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.mark-sep{color:var(--ice)}.back{display:inline-flex;flex:none;align-items:center;gap:.35rem;min-height:2.75rem;min-width:2.75rem;padding:0 .8rem;border:2px solid var(--on-dark-line);border-radius:var(--rad);color:var(--ivory);font-size:var(--s-1);font-weight:600;text-decoration:none}.back:hover{border-color:var(--ivory);text-decoration:underline}.back-i{width:1.15rem;height:1.15rem;flex:none}.top :focus-visible{outline-color:var(--gold)}.intro{margin:1rem 0 0;font-size:var(--s1);max-width:40em}.nojs{padding-block:1.5rem;max-width:40em}.privacy{color:var(--muted);font-size:var(--s-1);border-top:1px solid var(--rule);padding-block:.5rem 1rem;line-height:1.45}.privacy .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:.25rem 1.5rem}.privacy p{margin:0;flex:1 1 24rem}.why-d{position:relative;color:var(--ink);font-size:var(--s0)}.why-d summary{display:inline-flex;align-items:center;min-height:2.75rem;color:var(--accent);font-weight:650;cursor:pointer}.why-d .why{border-top:0;padding:.25rem 0 .5rem}.why-d .why h2{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.why-d .why p{margin:0 0 .4rem}.btn{min-height:2.75rem;min-width:2.75rem;padding:.45rem 1rem;border:2px solid var(--navy);border-radius:var(--rad);background:transparent;color:var(--navy);font:600 var(--s-1)/1.2 var(--font);cursor:pointer}.btn[aria-pressed="true"]{background:var(--navy);color:var(--ivory);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.btn[aria-disabled="true"]{border-style:dashed;cursor:default}.row{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 .75rem;padding:0;list-style:none}.layout{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:2rem 3rem;padding-block:1.5rem 2.5rem;align-items:start}.level{margin:0 0 .6rem;color:var(--muted);font-size:var(--s-1)}.board{background:var(--navy);color:var(--ivory);padding:1.75rem;border-radius:var(--rad)}.board a{color:var(--ice)}.board .btn{border-color:var(--ivory);color:var(--ivory)}.board .btn.primary{background:var(--gold);border-color:var(--gold);color:var(--night)}.board :focus-visible{outline-color:var(--ivory)}.goal{margin:0;font-size:var(--s3);font-weight:750;line-height:1.15;letter-spacing:-.02em}.goal b{color:var(--gold);font-variant-numeric:tabular-nums}.sub{margin:.35rem 0 0;color:var(--on-dark-muted);max-width:34em}.tag{display:inline-block;margin-left:.4rem;padding:0 .45rem;border:1px solid var(--ice-line);font-size:var(--s-1);font-weight:500;color:var(--ice);vertical-align:middle;letter-spacing:0}.status{margin:1.25rem 0 0;padding:.75rem 1rem;border-left:4px solid var(--ice);background:var(--night);max-width:40em;min-height:3.2rem}.status.done{border-left-color:var(--gold)}.tools{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.25rem}.side h2{margin:0 0 .5rem;font-size:var(--s1);font-weight:700;letter-spacing:-.01em}.side section{margin:0 0 1.5rem}.side p{margin:0 0 .6rem}.hint{background:var(--paper);border:1px solid var(--rule);padding:1rem 1.1rem}.hint .step{margin:0 0 .3rem;color:var(--muted);font-size:var(--s-1)}.why{border-top:1px solid var(--rule);padding-top:1rem}.why a{padding-block:.8rem}.hub{margin:1.5rem 0 2.5rem;padding:0;list-style:none;display:grid;gap:1rem;max-width:44rem}.hub li{display:grid;gap:.15rem;padding:1rem 1.25rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}.hub a{display:inline-flex;align-items:center;min-height:2.75rem;font-size:var(--s2);font-weight:750}@media (max-width:60rem){.layout{grid-template-columns:minmax(0,1fr)}}@media (max-width:30rem){.board{padding:1.1rem}.goal{font-size:var(--s2)}.intro{font-size:var(--s0)}.logo{width:6.5rem}.mark{font-size:var(--s0);gap:.4rem}.back{padding-inline:.55rem}}@media (min-width:64rem) and (orientation:landscape){.wrap{max-width:92rem}.bar{padding-block:clamp(.3rem,1vh,.65rem)}.intro{margin:clamp(.3rem,1.2vh,.9rem) 0 0;font-size:var(--s0);max-width:none}.layout{grid-template-columns:minmax(0,11fr) minmax(0,9fr);gap:1rem 2.25rem;padding-block:clamp(.4rem,1.4vh,1.25rem)}.board{padding:clamp(.7rem,2.2vh,1.6rem) clamp(1rem,1.8vw,1.75rem)}.goal{font-size:clamp(var(--s1),3.6vh,var(--s3))}.status{margin-top:clamp(.4rem,1.3vh,1.1rem);padding:.45rem .9rem;min-height:0}.tools{margin-top:clamp(.4rem,1.3vh,1.1rem)}.level{margin-bottom:.35rem}.row{margin-bottom:clamp(.35rem,1vh,.75rem)}.side h2{font-size:var(--s0);margin-bottom:.3rem}.side section{margin-bottom:clamp(.5rem,1.5vh,1.25rem)}.side p{margin-bottom:.35rem}.hint{padding:.5rem .85rem}.hint p{margin-bottom:.2rem}.privacy{padding-block:.1rem .35rem}.why-d[open] > div{position:absolute;bottom:100%;left:0;z-index:5;width:min(42rem,80vw);padding:.75rem 1rem .5rem;background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--accent)}}@media (forced-colors:active){.board{border:2px solid CanvasText}.status{border-left:4px solid CanvasText}.btn[aria-pressed="true"]{border:4px double Highlight}.board .btn.primary{border:4px double Highlight}.back{border-color:ButtonText}.why-d[open] > div{border:2px solid CanvasText}}</style><style id="play-theme">:root{--g:.5rem;--step:.375rem;--lit:var(--gold);--lit-ink:var(--night);--unlit-line:var(--ice-line);--goal:var(--gold);--hint:var(--ice);--miss:var(--ice);--ok:var(--gold);--pixgrid:linear-gradient(90deg,rgba(115,223,238,.06) 1px,transparent 1px),linear-gradient(rgba(115,223,238,.06) 1px,transparent 1px)}.bar{gap:0 var(--g)}.mark .game-logo{flex:none;width:2rem;height:2rem;margin-left:.15rem}.switch{margin-left:auto}.switch ul{display:flex;flex-wrap:wrap;gap:.25rem;margin:0;padding:0;list-style:none}.switch a{position:relative;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2px solid transparent;color:var(--ivory)}.switch a svg{width:1.5rem;height:1.5rem}.switch a:hover,.switch a:focus-visible{border-color:var(--on-dark-line)}.switch a[aria-current="page"]{border-color:var(--ice);box-shadow:inset 0 -4px 0 var(--ice)}.switch .tip{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.switch a:hover .tip,.switch a:focus-visible .tip{top:calc(100% + .35rem);left:50%;transform:translateX(-50%);width:auto;height:auto;clip-path:none;z-index:10;padding:.2rem .5rem;background:var(--paper);color:var(--ink);border:2px solid var(--navy);box-shadow:var(--raise) var(--navy);font-size:var(--s-1);font-weight:650}.picker{display:flex;align-items:center;gap:.35rem .75rem;margin:0 0 .6rem}#play-root > .picker{margin:1rem 0 0}.pick-l{flex:none;min-width:3.1rem;margin:0;color:var(--muted);font-size:var(--s-1);font-weight:650}.pick-row{flex:1 1 auto;min-width:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:0;margin:0;padding:0;list-style:none}.pick-row.modes > li + li > .pick{border-left-width:0}.pick{position:relative;width:100%;height:100%;display:grid;align-content:center;gap:.1rem;padding:.3rem .75rem;text-align:left;background:var(--paper);border-radius:0}.pick-n{font-size:var(--s0);font-weight:750}.pick-d{font-weight:500;line-height:1.25}.pick-tag{display:inline-block;margin-left:.4rem;padding:0 .35rem;border:1px solid currentColor;font-size:.78em;font-weight:650;vertical-align:.1em}.btn.pick[aria-pressed="true"]{text-decoration:none;background:var(--navy);color:var(--ivory);box-shadow:inset 0 -.3rem 0 var(--gold)}.btn.pick[aria-pressed="true"] .pick-n{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.stepper{display:flex;align-items:center;gap:0}.stepper > .btn{min-width:2.75rem;padding-inline:.5rem;font-size:var(--s1);line-height:1;background:var(--paper)}.pick-row.levels{display:flex;flex-wrap:wrap;gap:0}.pick-row.levels > li > .pick{width:auto;min-width:2.75rem;padding-inline:.55rem;text-align:center;border-left-width:0}.stepper > .btn:last-child{border-left-width:0}.board.px{background-color:var(--navy);background-image:var(--pixgrid);background-size:1.5rem 1.5rem;clip-path:polygon(0 var(--step),var(--step) var(--step),var(--step) 0,calc(100% - var(--step)) 0,calc(100% - var(--step)) var(--step),100% var(--step),100% calc(100% - var(--step)),calc(100% - var(--step)) calc(100% - var(--step)),calc(100% - var(--step)) 100%,var(--step) 100%,var(--step) calc(100% - var(--step)),0 calc(100% - var(--step)));border-radius:0}.board.px .goal{display:flex;align-items:baseline;gap:.6rem}.board.px .goal::before{--px:.3125rem;content:"" / "";flex:none;align-self:flex-start;margin-top:.3em;width:calc(3 * var(--px));height:calc(3 * var(--px));background:linear-gradient(var(--goal),var(--goal)) 0 100% / var(--px) var(--px) no-repeat,linear-gradient(var(--ice),var(--ice)) var(--px) 100% / var(--px) calc(2 * var(--px)) no-repeat,linear-gradient(var(--ivory),var(--ivory)) 100% 100% / var(--px) 100% no-repeat}.level-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:.1rem 1.5rem;margin:0 0 .35rem}.board .level{margin:0;color:var(--on-dark-muted);font-size:var(--s-1)}.code{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.btn{border-radius:0}.btn:not([aria-disabled="true"]):hover{box-shadow:inset 0 0 0 1px currentColor}.btn.primary{background:var(--navy);color:var(--ivory);box-shadow:var(--raise) var(--gold)}.board .btn.primary{box-shadow:var(--raise) var(--night)}.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{border-style:dashed;opacity:.5;cursor:not-allowed;box-shadow:none}.status,.msg{position:relative;padding-left:2.4rem}.status::before,.msg::before{content:"›" / "";position:absolute;left:.85rem;top:.45rem;font-weight:800;color:var(--hint)}.status.miss,.msg.is-not{border-left:6px double var(--miss)}.status.miss::before,.msg.is-not::before{content:"○" / ""}.status.done,.msg.is-yes{border-left:6px solid var(--ok)}.status.done::before,.msg.is-yes::before{content:"✓" / "";color:var(--ok)}.status:empty{min-height:0;margin:0;padding:0;border:0}.status:empty::before{content:none}.readout{display:flex;flex-wrap:wrap;align-items:baseline;gap:.25rem 1rem;padding:.35rem .9rem;background:var(--night);border-left:4px solid var(--goal)}.side .hint{position:relative;border:1px solid var(--rule);border-left:4px dashed var(--accent);padding-left:2.3rem}.side .hint::before{content:"?" / "";position:absolute;left:.8rem;top:.45rem;font-weight:800;color:var(--accent)}.why-l{margin:.3rem 0 0}.why-l a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600}.howto h2{margin:0 0 .4rem}.howto-l{margin:0;padding-left:1.3rem;display:grid;gap:.3rem}.howto{border-left:4px solid var(--rule);padding-left:1rem}@media (max-width:40rem){.picker{display:block}.pick-l{margin:0 0 .3rem}.bar{flex-wrap:wrap}.mark{flex:1 1 0}.mark .game-logo{width:1.5rem;height:1.5rem}.switch{order:3;flex:1 0 100%;margin:.2rem 0 0}.stepper{align-items:stretch}.stepper > .pick-row.levels{display:grid;grid-template-columns:repeat(auto-fill,minmax(2.75rem,1fr));gap:4px;padding-inline:4px}.stepper > .pick-row.levels > li > .pick{border-left-width:2px}}@media (min-width:64rem) and (orientation:landscape){html{font-size:clamp(16px,min(2.083vh,1.171vw),20px)}body{display:flex;flex-direction:column;min-height:100vh}main{flex:1 0 auto}.picker{margin-bottom:clamp(.35rem,1vh,.7rem)}#play-root > .picker{margin:clamp(.35rem,1.2vh,.9rem) 0 0}.switch a{width:2.75rem;height:2.75rem}}@media (min-width:64rem){.privacy{padding-block:.15rem .2rem;line-height:1.3}.privacy .wrap{display:block}.privacy .wrap::after{content:"";display:block;clear:both}.privacy .why-d{float:left;margin:0 1.1rem 0 0}.privacy .why-d summary{width:7.5rem;min-height:2.75rem;line-height:1.2}.privacy .wrap > p{display:inline}.privacy .wrap > p.licence{margin-left:.45em}}.why-d summary{font-size:var(--s-1)}@media (min-width:80rem){.privacy .wrap{display:grid;grid-template-columns:7.5rem minmax(0,1fr) minmax(0,22rem);column-gap:1.5rem;align-items:center}.privacy .wrap::after{content:none}.privacy .why-d{float:none;margin:0}.privacy .wrap > p{display:block}.privacy .wrap > p:not(.licence){grid-column:2}.privacy .wrap > p.licence{grid-column:3;margin-left:0;padding-left:1.5rem;border-left:1px solid var(--rule)}}@media (prefers-reduced-motion:no-preference){.btn:not([aria-disabled="true"]):active,.switch a:active{transform:translate(2px,2px)}.btn.primary:active{box-shadow:.125rem .125rem 0 var(--gold)}}@media (forced-colors:active){.btn[aria-disabled="true"],.board .btn[aria-disabled="true"]{opacity:1;color:GrayText;border-color:GrayText}.btn.pick[aria-pressed="true"]{border:4px double Highlight}.switch a[aria-current="page"]{border:3px double Highlight}.status.done,.msg.is-yes{border-left:6px solid CanvasText}.status.miss,.msg.is-not{border-left:6px double CanvasText}}</style><style id="play-game">.sw [hidden]{display:none !important}.sw .board{display:grid;grid-template-columns:minmax(0,1fr);align-content:start}.sw .goal b{color:var(--goal);font-variant-numeric:tabular-nums}.sw-now{margin:.35rem 0 0;color:var(--ivory);font-weight:650}.sw-play{display:grid;gap:.75rem;margin-top:.6rem}.sw-dia{--ar:1;--nw:13%;position:relative;width:min(100%,calc(27rem * var(--ar)));aspect-ratio:var(--ar);margin:0 auto}.sw-svg{display:block;width:100%;height:100%;overflow:visible}.sw-nodes{position:absolute;inset:0}.sw-node{position:absolute;width:max(2.75rem,var(--nw));aspect-ratio:1;transform:translate(-50%,-50%);padding:0;border:0;border-radius:50%;background:transparent;cursor:pointer}.sw .board .sw-node:focus-visible{outline:3px solid var(--ivory);outline-offset:3px}.sw-arc{fill:none;stroke:var(--ivory);stroke-width:3;stroke-linecap:square}.sw-arc.is-sel{stroke:var(--ice);stroke-width:5}.sw-arc.is-new{stroke-dasharray:9 6}.sw-reset{stroke:var(--on-dark-muted)}.sw-head{fill:var(--ivory)}.sw-head.is-sel{fill:var(--ice)}.sw-lab rect{fill:var(--night);stroke:var(--ice-line);stroke-width:1.5;shape-rendering:crispEdges}.sw-lab text{fill:var(--ice);font:800 20px var(--mono);text-anchor:middle}.sw-lab.is-sel rect{stroke:var(--ice);stroke-width:3}.sw-ring{fill:var(--navy);stroke:var(--ivory);stroke-width:3}.sw-shadow{fill:var(--night)}.sw-name{fill:var(--ivory);font:800 27px var(--font);text-anchor:middle}.sw-name.sm{font-size:24px;letter-spacing:-.02em}.sw-star{fill:var(--ice)}.sw-q{fill:var(--ice);font:800 17px var(--mono);text-anchor:middle}.sw-tickmark{fill:none;stroke:var(--ice);stroke-width:3;stroke-linecap:square}.is-token .sw-ring{fill:var(--lit);stroke:var(--lit)}.is-token .sw-name,.is-token .sw-star,.is-token .sw-q{fill:var(--lit-ink)}.is-token .sw-tickmark{stroke:var(--lit-ink)}.is-visited:not(.is-token) .sw-ring{fill:var(--accent)}.is-missing .sw-ring{stroke-dasharray:7.85 4}.is-sel .sw-ring{stroke:var(--ice);stroke-width:5}.sw-ctl{display:grid;gap:.5rem;align-content:start}.sw-inputs{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}.sw .board .sw-in{font-size:var(--s0)}.sw .board .btn[aria-pressed="true"]{background:var(--ivory);color:var(--navy);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.3em}.sw-tick{grid-column:1 / -1;display:inline-flex;align-items:center;justify-content:center;gap:.5rem}.sw .board .sw-tick{background:var(--lit);border-color:var(--lit);color:var(--lit-ink);box-shadow:var(--raise) var(--night)}.sw-tick-i{width:1rem;height:1rem;flex:none;background:linear-gradient(currentColor,currentColor) 0 100% / 40% 25% no-repeat,linear-gradient(currentColor,currentColor) 35% 0 / 25% 100% no-repeat,linear-gradient(currentColor,currentColor) 35% 0 / 65% 25% no-repeat}.sw-innote{margin:0;color:var(--on-dark-muted);font-size:var(--s-1);line-height:1.35}.sw-read{align-items:center}.sw-read .k{color:var(--on-dark-muted);font-size:var(--s-1)}.sw-read .n{color:var(--goal);font:800 var(--s3)/1 var(--mono)}.sw-read .x{color:var(--on-dark-muted);font-size:var(--s-1)}.sw-lamp{width:1.6rem;height:1.6rem;flex:none;shape-rendering:crispEdges}.sw-lamp .on{fill:var(--lit)}.sw-lamp .off{fill:var(--ice)}.sw-trail{margin:0;color:var(--on-dark-muted);font:500 var(--s-1)/1.4 var(--mono)}.sw-coach{border-left:4px solid var(--ice-line);padding:.1rem 0 .1rem .75rem}.sw-coach h3{margin:0 0 .2rem;font-size:var(--s-1);color:var(--ice)}.sw-coach ol{margin:0;padding-left:1.2rem;font-size:var(--s-1);line-height:1.35;display:grid;gap:.15rem}.is-next{position:relative;outline:5px double var(--ivory);outline-offset:4px}.side .is-next{outline-color:var(--navy)}.is-next::after{content:"NEXT" / "";position:absolute;top:-1.45rem;right:-.3rem;z-index:4;padding:0 .35rem;background:var(--gold);color:var(--night);font:800 .7rem/1.5 var(--font);letter-spacing:.04em;outline:0}td.is-next::after{top:.1rem;right:.1rem}[data-coach]{position:relative}[data-coach]::before{content:attr(data-coach) / "";position:absolute;z-index:5;top:-.75rem;left:-.75rem;min-width:1.45rem;height:1.45rem;display:grid;place-items:center;background:var(--paper);color:var(--navy);border:2px solid var(--navy);font:800 .8rem/1 var(--font)}.sw .side .sw-status{margin:0 0 .6rem;padding:.45rem .8rem .45rem 2.4rem;background:var(--paper);color:var(--ink);border:1px solid var(--rule);border-left:4px solid var(--accent);min-height:0}.sw .side .sw-status::before{color:var(--accent)}.sw .side .sw-status.done{border-left:6px solid var(--teal)}.sw .side .sw-status.done::before{color:var(--teal)}.sw .side .sw-status.miss{border-left:6px double var(--accent)}.sw-status p{margin:0 0 .15rem}.sw-status .sw-lead{font-weight:700}.sw-status p + p{font-size:var(--s-1)}.sw-status a.sw-why{font-weight:650;padding-block:.95rem}.sw .side .sw-status.is-hint{border-left:4px dashed var(--accent)}.sw .side .sw-status.is-hint::before{content:"?" / ""}.sw-tier{margin:.2rem 0 0;font-size:var(--s-1);line-height:1.35}.sw-tier a{color:var(--ice);font-weight:650;padding-block:.85rem}.sw-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(14rem,1fr));gap:.5rem;margin:0 0 .75rem;padding:0;list-style:none}.sw-cards .card{position:relative;width:100%;height:100%;min-height:2.75rem;display:grid;gap:.1rem;text-align:left;padding:.4rem .75rem;border:2px solid var(--navy);border-radius:0;background:var(--paper);color:var(--ink);font:600 var(--s-1)/1.3 var(--font);cursor:pointer;box-shadow:var(--raise) var(--navy)}.sw-cards .card .t{font-size:var(--s0);font-weight:800}.sw-cards .card .st{display:inline-block;padding:0 .3rem;border:1px solid currentColor;color:var(--muted);font-weight:600;font-size:.75rem;line-height:1.4;text-decoration:none}.sw-cards .card .st:empty{display:none}.sw-cards .card.is-out{border-style:dashed;box-shadow:none;color:var(--muted)}.sw-cards .card.is-out .sw-cplain{text-decoration:line-through}.sw-cards .card.is-out .st{display:inline-block;text-decoration:none}.sw-cards .card.is-right{border-width:4px;background:var(--navy);color:var(--ivory)}.sw-cards .card.is-right .st{color:var(--gold)}.sw-merge{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem .5rem;margin:0 0 .75rem}.sw-merge-l{font-weight:650}.sw-sel{min-height:2.75rem;min-width:4.5rem;padding:0 .5rem;border:2px solid var(--navy);border-radius:0;background:var(--paper);color:var(--ink);font:700 var(--s0)/1.2 var(--mono);cursor:pointer}.sw-tablewrap{overflow-x:auto;margin:0 0 .75rem}.sw-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;background:var(--paper);border:2px solid var(--navy)}.sw-table caption{caption-side:top;text-align:left;color:var(--muted);font-size:var(--s-1);padding-bottom:.25rem}.sw-table th,.sw-table td{text-align:left;padding:.25rem .6rem;border-bottom:1px solid var(--rule);font-family:var(--mono)}.sw-table thead th{font:600 var(--s-1)/1.3 var(--font);color:var(--muted);background:var(--ivory)}.sw-table tbody th{font-weight:800;white-space:nowrap}.sw-note{font:500 var(--s-1)/1 var(--font);color:var(--muted)}.sw-table tr.is-now th{box-shadow:inset 5px 0 0 var(--lit)}.sw-table tr.is-now th,.sw-table tr.is-now td{background:var(--ivory)}.sw-table tr.is-sel th,.sw-table tr.is-sel td{border-bottom:2px solid var(--navy)}.sw-chosen{font-weight:800;color:var(--teal)}.sw .hint{margin-bottom:.75rem}.sw .hint p{margin:0}.sw .hint .step{color:var(--muted);font-size:var(--s-1)}.sw-tools{margin-top:0;margin-bottom:1rem}@media (max-width:40rem){.sw-dia{width:calc(100% + 1.4rem);margin-inline:-.7rem}}@media (prefers-reduced-motion:reduce){.sw *{transition:none !important}}@media (forced-colors:active){.sw-arc,.sw-reset{stroke:CanvasText}.sw-arc.is-sel{stroke:Highlight}.sw-head{fill:CanvasText}.sw-head.is-sel{fill:Highlight}.sw-lab rect{fill:Canvas;stroke:CanvasText}.sw-lab text,.sw-name,.sw-star,.sw-q{fill:CanvasText}.sw-ring{fill:Canvas;stroke:CanvasText}.sw-shadow{fill:CanvasText}.sw-tickmark{stroke:CanvasText}.is-token .sw-ring{fill:Highlight;stroke:CanvasText;stroke-width:6}.is-token .sw-name,.is-token .sw-star,.is-token .sw-q{fill:HighlightText}.is-sel .sw-ring{stroke:Highlight}.sw-lamp .on,.sw-lamp .off{fill:CanvasText}.sw-cards .card,.sw-sel,.sw-table{border-color:ButtonText}.sw-cards .card.is-right{background:Canvas;color:CanvasText;border:5px double Highlight}.is-next{outline:5px double Highlight}.is-next::after,[data-coach]::before{border:1px solid CanvasText}}@media (min-width:64rem) and (orientation:landscape){.sw.layout{grid-template-columns:minmax(0,13fr) minmax(0,9fr)}.sw-play{grid-template-columns:auto minmax(11rem,1fr);gap:clamp(.75rem,1.5vw,1.5rem);align-items:start;margin-top:.4rem}.sw-dia{width:min(calc((100vh - 24.5rem) * var(--ar)),46rem);margin:0}.sw-tablewrap{overflow:visible}.sw-ctl{padding-top:.9rem}.sw-now{margin-top:.2rem}.sw .side .sw-status{margin-bottom:clamp(.35rem,1vh,.6rem)}.sw-tablewrap{margin-bottom:clamp(.35rem,1vh,.75rem)}.sw-table th,.sw-table td{padding-block:clamp(.05rem,.35vh,.25rem)}.sw-cards{margin-bottom:clamp(.35rem,1vh,.75rem);gap:.4rem}.sw-cards .card{padding:.25rem .6rem;line-height:1.25}.sw .side .sw-status{padding-block:.3rem;line-height:1.35}.sw-merge{margin-bottom:clamp(.35rem,1vh,.75rem)}.sw .hint{margin-bottom:clamp(.35rem,1vh,.75rem)}.sw-tools{margin-bottom:clamp(.35rem,1vh,1rem)}}</style></head><body>
+<header class="top"><svg class="sprite" hidden aria-hidden="true" focusable="false"><symbol id="lg-state-walk" viewBox="0 0 16 16"><path fill="#FFFBF0" d="M2 5h4v1h-4zM10 5h4v1h-4zM1 6h1v4h-1zM6 6h1v4h-1zM9 6h1v4h-1zM14 6h1v4h-1zM2 10h4v1h-4zM10 10h4v1h-4z"/><path fill="#73DFEE" d="M3 1h10v2h-10zM3 3h2v2h-2zM10 3h4v1h-4zM11 4h2v1h-2zM3 11h2v1h-2zM11 11h2v2h-2zM2 12h4v1h-4zM3 13h10v2h-10z"/><path fill="#FFCE44" d="M2 6h4v4h-4z"/></symbol><symbol id="lg-number-lights-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 2h8v1h-8zM0 3h1v2h-1zM3 3h2v2h-2zM7 3h1v2h-1zM0 5h8v1h-8zM0 7h8v1h-8zM0 8h1v2h-1zM3 8h2v2h-2zM7 8h1v2h-1zM0 10h8v1h-8z"/><path fill="#73DFEE" d="M8 2h4v1h-4zM8 3h1v2h-1zM11 3h1v2h-1zM8 5h4v1h-4zM8 7h4v1h-4zM8 8h1v2h-1zM11 8h1v2h-1zM8 10h4v1h-4z"/><path fill="#FFCE44" d="M5 3h2v2h-2zM5 8h2v2h-2zM9 8h2v2h-2z"/></symbol><symbol id="lg-switch-and-lamp-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M6 1h4v1h-4zM1 2h2v1h-2zM5 2h1v4h-1zM10 2h1v4h-1zM0 3h1v6h-1zM3 3h1v6h-1zM6 6h1v1h-1zM9 6h1v1h-1zM6 7h4v2h-4zM1 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M1 3h2v2h-2z"/><path fill="#FFCE44" d="M6 2h4v1h-4zM6 3h1v1h-1zM8 3h2v1h-2zM6 4h4v2h-4zM7 6h2v1h-2z"/><path fill="#FFFBF0" d="M7 3h1v1h-1z"/></symbol><symbol id="lg-cover-map-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 1h10v1h-10zM1 2h1v1h-1zM10 2h1v1h-1zM1 4h1v4h-1zM10 4h1v4h-1zM1 9h1v1h-1zM10 9h1v1h-1zM1 10h10v1h-10z"/><path fill="#73DFEE" d="M0 3h4v1h-4zM8 3h4v1h-4zM3 4h1v4h-1zM8 4h1v4h-1zM0 8h4v1h-4zM8 8h4v1h-4z"/><path fill="#FFCE44" d="M2 4h1v4h-1zM9 4h1v4h-1z"/></symbol><symbol id="lg-select-line-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 0h4v1h-4zM8 0h2v5h-2zM1 1h1v2h-1zM4 1h1v2h-1zM1 3h4v1h-4zM0 5h12v1h-12zM0 6h1v1h-1zM11 6h1v1h-1zM1 7h1v1h-1zM10 7h1v1h-1zM2 8h1v1h-1zM9 8h1v1h-1zM3 9h2v1h-2zM7 9h2v1h-2z"/><path fill="#73DFEE" d="M2 4h2v1h-2zM2 6h2v1h-2zM3 7h2v1h-2zM4 8h2v1h-2zM5 9h2v3h-2z"/><path fill="#FFCE44" d="M2 1h2v2h-2z"/></symbol><symbol id="lg-carry-stack-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M0 8h12v1h-12zM0 9h1v2h-1zM3 9h2v2h-2zM7 9h2v2h-2zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M4 2h6v2h-6zM4 4h2v1h-2zM8 4h2v3h-2zM3 5h4v1h-4zM4 6h2v1h-2z"/><path fill="#FFCE44" d="M9 9h2v2h-2z"/></symbol><symbol id="lg-edge-catch-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M3 2h7v1h-7zM3 3h1v6h-1zM5 3h1v6h-1zM9 3h1v6h-1zM0 9h6v1h-6zM9 9h3v1h-3z"/><path fill="#73DFEE" d="M1 4h1v4h-1zM7 4h1v4h-1z"/><path fill="#FFCE44" d="M4 3h1v6h-1z"/></symbol><symbol id="lg-clockwork-lights-s" viewBox="0 0 12 12"><path fill="#1F4E79" d="M1 9h4v2h-4zM7 9h4v2h-4z"/><path fill="#FFFBF0" d="M0 5h12v1h-12zM0 6h1v2h-1zM3 6h2v2h-2zM7 6h2v2h-2zM11 6h1v2h-1zM0 8h12v1h-12zM0 9h1v2h-1zM11 9h1v2h-1zM0 11h12v1h-12z"/><path fill="#73DFEE" d="M2 0h8v1h-8zM1 1h10v1h-10zM1 2h2v1h-2zM9 2h2v3h-2zM0 3h4v1h-4zM1 4h2v1h-2z"/><path fill="#FFCE44" d="M5 6h2v2h-2z"/><path fill="#FFFBF0" d="M5 9h2v2h-2z"/></symbol><symbol id="lg-state-walk-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M1 3h3v1h-3zM0 4h1v3h-1zM4 4h1v3h-1zM6 4h5v1h-5zM6 5h1v2h-1zM10 5h1v2h-1zM1 7h3v1h-3zM6 7h5v1h-5z"/><path fill="#73DFEE" d="M2 1h8v1h-8zM2 2h1v1h-1zM7 2h3v1h-3zM8 3h1v1h-1zM2 8h1v1h-1zM8 8h1v2h-1zM1 9h3v1h-3zM2 10h8v1h-8z"/><path fill="#FFCE44" d="M1 4h3v3h-3z"/></symbol><symbol id="lg-pixel-ram-s" viewBox="0 0 12 12"><path fill="#FFFBF0" d="M5 1h7v1h-7zM5 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM0 3h3v1h-3zM5 3h7v1h-7zM0 4h1v1h-1zM2 4h1v1h-1zM5 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM0 5h3v1h-3zM5 5h7v1h-7zM0 6h1v1h-1zM2 6h1v1h-1zM5 6h1v1h-1zM8 6h1v1h-1zM11 6h1v1h-1zM0 7h3v1h-3zM5 7h7v1h-7zM5 8h1v1h-1zM8 8h1v1h-1zM11 8h1v1h-1zM5 9h7v1h-7z"/><path fill="#73DFEE" d="M3 4h1v1h-1zM3 5h2v1h-2zM3 6h1v1h-1z"/><path fill="#FFCE44" d="M6 2h2v1h-2zM9 2h2v1h-2zM1 4h1v1h-1zM9 4h2v1h-2zM6 6h2v1h-2zM6 8h2v1h-2zM9 8h2v1h-2z"/></symbol></svg><div class="wrap bar"><h1 class="mark"><svg class="logo" role="img" aria-label="DE-FLA" focusable="false" viewBox="0 0 260 64"><desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc><rect width="260" height="64" rx="10" fill="#061830"/><g id="de-fla-staircase" transform="translate(7 3) scale(.92)"><g fill="none"><path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/><path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/></g><g fill="#061830" stroke="#FFCE44" stroke-width="1.2"><circle cx="5" cy="50" r="5.5"/><circle cx="59" cy="5" r="5.5"/></g><g fill="#FFCE44"><circle cx="5" cy="50" r="3.5"/><circle cx="59" cy="5" r="3.5"/></g></g><g fill="#FFFBF0" fill-rule="evenodd"><path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/><path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/></g><path fill="#FFCE44" d="M144 29H158V36H144Z"/><g fill="#73DFEE" fill-rule="evenodd"><path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/><path d="M194 14H202.5V42.8H217V50H194Z"/><path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/></g></svg><svg class="game-logo" viewBox="0 0 16 16" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk"/></svg><span class="mark-t"><span class="mark-sep"> : </span>State Walk</span></h1><nav class="switch" aria-label="Games"><ul><li><a href="../number-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-number-lights-s"/></svg><span class="tip">Number Lights</span></a></li><li><a href="../switch-and-lamp/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-switch-and-lamp-s"/></svg><span class="tip">Switch and Lamp</span></a></li><li><a href="../cover-map/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-cover-map-s"/></svg><span class="tip">Cover the Map</span></a></li><li><a href="../select-line/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-select-line-s"/></svg><span class="tip">Select Line</span></a></li><li><a href="../carry-stack/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-carry-stack-s"/></svg><span class="tip">Carry Stack</span></a></li><li><a href="../edge-catch/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-edge-catch-s"/></svg><span class="tip">Edge Catch</span></a></li><li><a href="../clockwork-lights/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-clockwork-lights-s"/></svg><span class="tip">Clockwork Lights</span></a></li><li><a href="../state-walk/" aria-current="page"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-state-walk-s"/></svg><span class="tip">State Walk</span></a></li><li><a href="../pixel-ram/"><svg class="sw-i" viewBox="0 0 12 12" aria-hidden="true" focusable="false" shape-rendering="crispEdges"><use href="#lg-pixel-ram-s"/></svg><span class="tip">Pixel RAM</span></a></li></ul></nav><a class="back" href="../../" aria-label="Back to the book’s main page"><svg class="back-i" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.5 4 6.5 10l6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Back</span></a></div></header>
+<main><div class="wrap"><p class="intro">A token sits on a machine of circles and arrows. Press 0 or 1 to move it. Later modes finish, unmask and shrink machines.</p><noscript><div class="nojs"><p>A machine sits in one circle at a time. Press 0 or 1 and it follows the arrow with that number. All it remembers is which circle it is in.</p><ul><li><a href="../../read/chapter-09/#sec:fsm-structure">Section 9.1: State and the structure of a finite-state machine</a></li><li><a href="../../read/chapter-09/#sec:moore-mealy">Section 9.3: Moore and Mealy machines</a></li></ul></div></noscript><div id="play-root" data-root="../../" hidden></div></div></main><footer class="privacy"><div class="wrap"><details class="why-d" hidden><summary>Why? Read it in the book</summary><div id="play-why"></div></details><p>This page collects nothing and sends nothing anywhere. It has no accounts, no adverts and no tracking. A puzzle code describes the puzzle, never you. Nothing is saved: closing the page forgets your progress.</p><p class="licence">Game code Apache 2.0; levels CC BY-NC-SA 4.0; the game logos and mascots are not licensed.</p></div></footer><script id="play-shell-js">var PlayShell = (function () {
+'use strict';
+function prng(state) {
+var s = state >>> 0;
+if (s === 0) { throw new Error('prng: the state must not be 0'); }
+s = (s ^ (s << 13)) >>> 0;
+s = (s ^ (s >>> 17)) >>> 0;
+s = (s ^ (s << 5)) >>> 0;
+return s;
+}
+var ALPHABET = '0123456789ABCDEFGHJKMNPQRSTVWXYZ';
+var SEEDS = 1024;
+function check(v, f, s1, s0) { return (v + 3 * f + 5 * s1 + 7 * s0) % 32; }
+function encode(prefix, version, family, seed) {
+var s1 = seed >> 5, s0 = seed & 31;
+return prefix + version + '-' + ALPHABET[family] + ALPHABET[s1] + ALPHABET[s0] +
+ALPHABET[check(version % 32, family, s1, s0)];
+}
+function decode(prefix, text, version, nFamilies) {
+var t = String(text || '').replace(/^#/, '').trim().toUpperCase();
+if (t === '') { return null; }
+var m = new RegExp('^' + prefix + '(\\d{1,3})-([0-9A-Z]{4})$').exec(t);
+if (!m) { return { ok: false, family: -1 }; }
+var v = parseInt(m[1], 10), idx = [];
+for (var i = 0; i < 4; i++) { idx.push(ALPHABET.indexOf(m[2][i])); }
+var readable = idx.every(function (k) { return k >= 0; });
+var fam = readable && idx[0] < nFamilies ? idx[0] : -1;
+if (!readable || v !== version || fam < 0 || idx[3] !== check(v % 32, idx[0], idx[1], idx[2])) {
+return { ok: false, family: fam };
+}
+return { ok: true, family: fam, seed: idx[1] * 32 + idx[2] };
+}
+function fragment() {
+return (typeof location !== 'undefined' && location.hash) ? location.hash.slice(1) : '';
+}
+function num(x) {
+if (x === 0 && 1 / x < 0) { return '−0'; }
+return x < 0 ? '−' + String(-x) : String(x);
+}
+function el(tag, props, children) {
+var n = document.createElement(tag);
+props = props || {};
+Object.keys(props).forEach(function (k) {
+var v = props[k];
+if (v === null || v === undefined || v === false) { return; }
+if (k === 'text') { n.textContent = v; }
+else if (k === 'class') { n.className = v; }
+else if (k === 'on') { Object.keys(v).forEach(function (e) { n.addEventListener(e, v[e]); }); }
+else { n.setAttribute(k, v === true ? '' : String(v)); }
+});
+(children || []).forEach(function (c) {
+if (c === null || c === undefined || c === false) { return; }
+n.appendChild(typeof c === 'string' ? document.createTextNode(c) : c);
+});
+return n;
+}
+function clear(node) { while (node.firstChild) { node.removeChild(node.firstChild); } }
+function live(node) {
+node.setAttribute('role', 'status');
+node.setAttribute('aria-live', 'polite');
+return function say(text, cls) {
+if (cls !== undefined) { node.className = cls; }
+if (node.textContent !== text) { node.textContent = text; }
+};
+}
+function roving(container, selector) {
+var current = 0;
+function items() { return Array.prototype.slice.call(container.querySelectorAll(selector)); }
+function sync() {
+var list = items();
+if (current >= list.length) { current = 0; }
+list.forEach(function (b, i) { b.tabIndex = i === current ? 0 : -1; });
+}
+container.addEventListener('focusin', function (e) {
+var i = items().indexOf(e.target);
+if (i >= 0 && i !== current) { current = i; sync(); }
+});
+container.addEventListener('keydown', function (e) {
+var list = items(), i = list.indexOf(e.target);
+if (i < 0) { return; }
+if ((e.key === ' ' || e.key === 'Enter') && e.repeat) { e.preventDefault(); return; }
+var to = null;
+if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') { to = Math.max(0, i - 1); }
+else if (e.key === 'ArrowRight' || e.key === 'ArrowDown') { to = Math.min(list.length - 1, i + 1); }
+else if (e.key === 'Home') { to = 0; }
+else if (e.key === 'End') { to = list.length - 1; }
+if (to === null) { return; }
+e.preventDefault();
+current = to; sync(); list[to].focus();
+});
+sync();
+return sync;
+}
+function reducedMotion() {
+return typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+}
+function why(items, linkText) {
+var sec = el('section', { class: 'why' }, [el('h2', { text: 'Why?' })]);
+items.forEach(function (it) {
+sec.appendChild(el('p', {}, [it.line + ' ', el('a', { href: it.href, text: linkText })]));
+});
+return sec;
+}
+var PRIVACY = ['This page collects nothing and sends nothing anywhere.', 'It has no accounts, no adverts and no tracking.', 'A puzzle code describes the puzzle, never you.', 'Nothing is saved: closing the page forgets your progress.'];
+function whySlot() {
+if (typeof document === 'undefined') { return null; }
+var slot = document.getElementById('play-why');
+if (!slot) { return null; }
+clear(slot);
+slot.parentNode.removeAttribute('hidden');
+return slot;
+}
+var WORDS = {
+mode: 'Mode', level: 'Level', hint: 'Hint', newPuzzle: 'New puzzle', nextPuzzle: 'Next puzzle',
+startAgain: 'Start again', why: 'Why?', code: 'Puzzle code'
+};
+function levelText(k, n) { return 'Level ' + k + ' of ' + n; }
+function codeText(code) { return 'Puzzle code ' + code; }
+function whyLink(href, text, cls) {
+return el('p', { class: cls || 'why-l' }, [el('strong', { text: 'Why? ' }), el('a', { href: href, text: text })]);
+}
+function picker(label, cls, items) {
+var list = el('ul', { class: 'pick-row ' + cls, 'aria-label': label });
+var btns = items.map(function (it) {
+var kids = [el('span', { class: 'pick-n' }, [it.text, it.tag ? el('span', { class: 'pick-tag', text: it.tag }) : null])];
+if (it.sub) { kids.push(el('span', { class: 'pick-d', text: it.sub })); }
+var b = el('button', { type: 'button', class: 'btn pick', 'aria-pressed': 'false', 'aria-label': it.label || null,
+on: { click: it.on } }, kids);
+list.appendChild(el('li', {}, [b]));
+return b;
+});
+var node = el('div', { class: 'picker' }, [el('p', { class: 'pick-l', 'aria-hidden': 'true', text: label }), list]);
+function set(i) { btns.forEach(function (b, k) { b.setAttribute('aria-pressed', k === i ? 'true' : 'false'); }); }
+return { node: node, list: list, buttons: btns, set: set };
+}
+function enable(btn, on) { if (on) { btn.removeAttribute('aria-disabled'); } else { btn.setAttribute('aria-disabled', 'true'); } }
+function frames(onFrame) {
+var on = false, gen = 0;
+function ask(g) {
+requestAnimationFrame(function (ts) { if (on && g === gen) { onFrame(ts); if (on && g === gen) { ask(g); } } });
+}
+return {
+start: function () { if (!on) { on = true; gen += 1; ask(gen); } },
+stop: function () { on = false; }
+};
+}
+function boot(game) {
+if (typeof document === 'undefined') { return; }
+var root = document.getElementById('play-root');
+if (!root) { return; }
+root.removeAttribute('hidden');
+game.init(root, api);
+}
+var api = {
+prng: prng, SEEDS: SEEDS, ALPHABET: ALPHABET, encode: encode, decode: decode, fragment: fragment,
+num: num, el: el, clear: clear, live: live, roving: roving, reducedMotion: reducedMotion, why: why,
+PRIVACY: PRIVACY, whySlot: whySlot, boot: boot,
+WORDS: WORDS, levelText: levelText, codeText: codeText, whyLink: whyLink, picker: picker, enable: enable,
+frames: frames
+};
+return api;
+}());
+if (typeof module === 'object' && module.exports) { module.exports = PlayShell; }</script><script id="play-game-js">var StateWalkLogic = (function () {
+'use strict';
+var LETTERS = 'ABCDE';
+var PATTERNS = ['00', '01', '10', '11', '000', '001', '010', '011', '101', '110', '111'];
+var P3 = ['000', '001', '010', '011', '101', '110', '111'];
+var P2 = ['00', '01', '10', '11'];
+function xorshift32(seed) {
+var s = seed >>> 0;
+return function () { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s; };
+}
+function nm(lv, s) { return lv.names ? lv.names[s] : LETTERS[s]; }
+function names(n) { return LETTERS.slice(0, n).split(''); }
+function bfs(next, origin) {
+var n = next.length, dist = [], from = [], q = [origin], h = 0, i;
+for (i = 0; i < n; i++) { dist.push(-1); from.push(null); }
+dist[origin] = 0;
+while (h < q.length) {
+var s = q[h++];
+for (var x = 0; x < 2; x++) {
+var t = next[s][x];
+if (t >= 0 && dist[t] < 0) { dist[t] = dist[s] + 1; from[t] = [s, x]; q.push(t); }
+}
+}
+return { dist: dist, from: from };
+}
+function firstPress(next, origin, dst) {
+if (origin === dst) return -1;
+var b = bfs(next, origin), v = dst, x = -1;
+if (b.dist[dst] < 0) return -1;
+while (v !== origin) { x = b.from[v][1]; v = b.from[v][0]; }
+return x;
+}
+function countShortest(next, origin, dst) {
+var b = bfs(next, origin), n = next.length, ways = [], order = [], i;
+if (b.dist[dst] < 0) return 0;
+for (i = 0; i < n; i++) { ways.push(0); if (b.dist[i] >= 0) order.push(i); }
+order.sort(function (a, c) { return b.dist[a] - b.dist[c] || a - c; });
+ways[origin] = 1;
+order.forEach(function (s) {
+for (var x = 0; x < 2; x++) { var t = next[s][x]; if (b.dist[t] === b.dist[s] + 1) ways[t] += ways[s]; }
+});
+return ways[dst];
+}
+function singleHits(next, dst) {
+for (var x = 0; x < 2; x++) {
+var s = 0;
+for (var k = 0; k < next.length; k++) { s = next[s][x]; if (s === dst) return true; }
+}
+return false;
+}
+function allReachable(next) { return bfs(next, 0).dist.every(function (v) { return v >= 0; }); }
+function fewestOk(next, t) {
+return bfs(next, 0).dist[t] >= 3 && countShortest(next, 0, t) <= 2 && !singleHits(next, t);
+}
+function tour(next, pos, mask) {
+var n = next.length, full = (1 << n) - 1, key = function (s, m) { return m * n + s; };
+var dist = {}, ways = {}, first = {}, q = [[pos, mask]], h = 0, k0 = key(pos, mask);
+dist[k0] = 0; ways[k0] = 1; first[k0] = -1;
+if (mask === full) return { len: 0, ways: 1, first: -1 };
+var best = -1, bw = 0, bf = -1;
+while (h < q.length) {
+var u = q[h++], ku = key(u[0], u[1]);
+if (best >= 0 && dist[ku] >= best) break;
+for (var x = 0; x < 2; x++) {
+var t = next[u[0]][x], m = u[1] | (1 << t), kt = key(t, m), f = dist[ku] === 0 ? x : first[ku];
+if (!(kt in dist)) { dist[kt] = dist[ku] + 1; ways[kt] = 0; first[kt] = f; q.push([t, m]); }
+if (dist[kt] === dist[ku] + 1) {
+ways[kt] += ways[ku];
+if (m === full) { if (best < 0) { best = dist[kt]; bf = f; } }
+}
+}
+}
+if (best < 0) return { len: -1, ways: 0, first: -1 };
+q.forEach(function (v) { var kv = key(v[0], v[1]); if (v[1] === full && dist[kv] === best) bw += ways[kv]; });
+return { len: best, ways: bw, first: bf };
+}
+function detector(pat) {
+var p = pat.split('').map(Number), k = p.length, next = [], out = [];
+for (var i = 0; i <= k; i++) {
+var row = [];
+for (var x = 0; x < 2; x++) {
+var h = p.slice(0, i).concat([x]), best = 0;
+for (var j = Math.min(k, h.length); j > 0; j--) {
+var ok = true;
+for (var m = 0; m < j; m++) if (h[h.length - j + m] !== p[m]) { ok = false; break; }
+if (ok) { best = j; break; }
+}
+row.push(best);
+}
+next.push(row);
+out.push(i === k ? 1 : 0);
+}
+return { p: p, next: next, out: out };
+}
+function witness(a, b, out) { return pairWitness(a, b, out, 0, 0); }
+function pairWitness(a, b, out, u0, v0) {
+var seen = {}, q = [[u0, v0]], par = [null], h = 0;
+seen[u0 + ',' + v0] = 0;
+while (h < q.length) {
+var u = q[h], k = h++;
+if (out[u[0]] !== out[u[1]]) {
+var w = [];
+while (par[k]) { w.unshift(par[k][1]); k = par[k][0]; }
+return w;
+}
+for (var x = 0; x < 2; x++) {
+var v = [a[u[0]][x], b[u[1]][x]], key = v[0] + ',' + v[1];
+if (!(key in seen)) { seen[key] = q.length; q.push(v); par.push([k, x]); }
+}
+}
+return null;
+}
+function arcsOf(k) { var r = []; for (var s = 0; s <= k; s++) { r.push([s, 0]); r.push([s, 1]); } return r; }
+function acceptedCount(lvl) {
+var m = lvl.missing.length, n = lvl.n, total = Math.pow(n, m), count = 0;
+for (var c = 0; c < total; c++) {
+var ch = [], v = c;
+for (var i = 0; i < m; i++) { ch.push(v % n); v = Math.floor(v / n); }
+if (witness(lvl.spec, machineOf(lvl, ch), lvl.out) === null) count++;
+}
+return count;
+}
+function nearestDiff(next, out, pos) {
+var starts = [pos, 0];
+for (var k = 0; k < 2; k++) {
+var d = bfs(next, starts[k]).dist, best = -1;
+for (var s = 0; s < next.length; s++) {
+if (d[s] >= 0 && out[s][0] !== out[s][1] && (best < 0 || d[s] < d[best])) best = s;
+}
+if (best >= 0) return { s: best, reset: k === 1 };
+}
+return null;
+}
+function mealyBehaviour(out) { return out.some(function (o) { return o[0] !== o[1]; }); }
+function ruleAt(mask, s, x) { return (mask >> (2 * s + x)) & 1; }
+function ruleIsMoore(mask, n) { for (var s = 0; s < n; s++) if (ruleAt(mask, s, 0) !== ruleAt(mask, s, 1)) return false; return true; }
+function rulePool(n) {
+var pool = [], s, t;
+for (s = 0; s < n; s++) pool.push(3 << (2 * s));
+for (s = 0; s < n; s++) for (t = s + 1; t < n; t++) pool.push((3 << (2 * s)) | (3 << (2 * t)));
+for (s = 0; s < 2 * n; s++) pool.push(1 << s);
+for (s = 0; s < 2 * n; s++) for (t = s + 1; t < 2 * n; t++) { var m = (1 << s) | (1 << t); if (!ruleIsMoore(m, n)) pool.push(m); }
+return pool;
+}
+function ruleText(lv, mask) {
+var n = lv.n, s, x, parts = [];
+if (ruleIsMoore(mask, n)) {
+for (s = 0; s < n; s++) if (ruleAt(mask, s, 0)) parts.push(nm(lv, s));
+return parts.length === 1 ? 'Output 1 only in state ' + parts[0] + '.' : 'Output 1 only in states ' + parts[0] + ' and ' + parts[1] + '.';
+}
+for (s = 0; s < n; s++) for (x = 0; x < 2; x++) if (ruleAt(mask, s, x)) parts.push(nm(lv, s) + ' with input ' + x);
+return 'Output 1 only in ' + parts.join(', and in ') + '.';
+}
+function ruleFits(mask, secret, seen) {
+return seen.every(function (o) { return ruleAt(mask, o[0], o[1]) === ruleAt(secret, o[0], o[1]); });
+}
+function nearestSetting(next, pos, ok) {
+var starts = [pos, 0];
+for (var k = 0; k < 2; k++) {
+var d = bfs(next, starts[k]).dist, best = null;
+for (var s = 0; s < next.length; s++) for (var x = 0; x < 2; x++) {
+if (d[s] >= 0 && ok(s, x) && (!best || d[s] < d[best[0]])) best = [s, x];
+}
+if (best) return { s: best[0], x: best[1], reset: k === 1 };
+}
+return null;
+}
+function refine(next, out) {
+var n = next.length, blk = [], ids = {}, s, passes = 0;
+for (s = 0; s < n; s++) { if (!(out[s] in ids)) ids[out[s]] = Object.keys(ids).length; blk.push(ids[out[s]]); }
+var count = Object.keys(ids).length;
+for (;;) {
+var sig = {}, nb = [];
+for (s = 0; s < n; s++) {
+var key = blk[s] + ':' + blk[next[s][0]] + ',' + blk[next[s][1]];
+if (!(key in sig)) sig[key] = Object.keys(sig).length;
+nb.push(sig[key]);
+}
+var nc = Object.keys(sig).length;
+if (nc === count) break;
+passes++; blk = nb; count = nc;
+}
+var re = {}, cls = blk.map(function (b) { if (!(b in re)) re[b] = Object.keys(re).length; return re[b]; });
+return { cls: cls, count: count, passes: passes };
+}
+function outputGroups(lv) {
+var g = {}, order = [];
+for (var s = 0; s < lv.n; s++) { if (!(lv.out[s] in g)) { g[lv.out[s]] = []; order.push(lv.out[s]); } g[lv.out[s]].push(nm(lv, s)); }
+return order.map(function (o) { return '(' + g[o].join(' ') + ')'; }).join(' ');
+}
+function mergeStates(lv, i, j) {
+var map = [], k = 0, s;
+for (s = 0; s < lv.n; s++) map.push(s === j ? -1 : k++);
+for (s = 0; s < lv.n; s++) if (s === j) map[s] = map[i];
+var next = [], out = [], nms = [];
+for (s = 0; s < lv.n; s++) {
+if (s === j) continue;
+next.push([map[lv.next[s][0]], map[lv.next[s][1]]]); out.push(lv.out[s]); nms.push(nm(lv, s));
+}
+return { kind: 'min', n: next.length, next: next, out: out, names: nms, target: lv.target, start: lv.start };
+}
+function walkLevel(kind, next, star) { return { kind: kind, n: next.length, next: next, star: star, names: names(next.length) }; }
+function tourLevel(next) { return { kind: 'tour', n: next.length, next: next, len: tour(next, 0, 1).len, names: names(next.length) }; }
+function detectLevel(pat, missing) {
+var d = detector(pat);
+return { kind: 'detect', n: d.p.length + 1, pattern: d.p, spec: d.next, out: d.out, missing: missing, names: names(d.p.length + 1) };
+}
+function mmLevel(next, out, mealy) { return { kind: 'mm', n: next.length, next: next, out: out, mealy: mealy, names: names(next.length) }; }
+function ruleLevel(next, cards, secret) { return { kind: 'rule', n: next.length, next: next, cards: cards, secret: secret, names: names(next.length) }; }
+function minLevel(next, out) {
+var r = refine(next, out);
+return { kind: 'min', n: next.length, next: next, out: out, names: names(next.length), target: r.count, passes: r.passes, start: next.length };
+}
+function randomMachine(rng, n) {
+var next = [];
+for (var s = 0; s < n; s++) {
+var a = rng() % n, b = rng() % (n - 1);
+if (b >= a) b += 1;
+next.push([a, b]);
+}
+return next;
+}
+function pickDistinct(rng, len, k) {
+var avail = [], out = [];
+for (var i = 0; i < len; i++) avail.push(i);
+for (var j = 0; j < k; j++) out.push(avail.splice(rng() % avail.length, 1)[0]);
+return out;
+}
+function genWalk(kind, n, minD, exactD) {
+return function (rng) {
+for (var t = 0; t < 1000; t++) {
+var next = randomMachine(rng, n);
+if (!allReachable(next)) continue;
+var dist = bfs(next, 0).dist, cand = [];
+for (var s = 1; s < n; s++) {
+if (kind === 'reach' ? dist[s] >= minD : fewestOk(next, s) && (!exactD || dist[s] === exactD)) cand.push(s);
+}
+if (!cand.length) continue;
+return walkLevel(kind, next, cand[rng() % cand.length]);
+}
+return null;
+};
+}
+function genTour(n) {
+return function (rng) {
+for (var t = 0; t < 200; t++) {
+var next = randomMachine(rng, n);
+if (!allReachable(next)) continue;
+var r = tour(next, 0, 1);
+if (r.len >= n && r.len <= n + 3 && r.ways <= 4) return tourLevel(next);
+}
+return null;
+};
+}
+function genDetect(list, m, unique) {
+return function (rng) {
+for (var t = 0; t < 200; t++) {
+var pat = list[rng() % list.length], arcs = arcsOf(pat.length);
+var pick = pickDistinct(rng, arcs.length, m).sort(function (u, v) { return u - v; });
+var lvl = detectLevel(pat, pick.map(function (i) { return arcs[i]; }));
+if (!unique || acceptedCount(lvl) === 1) return lvl;
+}
+return null;
+};
+}
+function genMM(n) {
+return function (rng) {
+var mealy = rng() % 2 === 1;
+for (var t = 0; t < 1000; t++) {
+var next = randomMachine(rng, n), out = [], s, o;
+if (!allReachable(next)) continue;
+if (mealy) {
+o = rng() % (1 << (2 * n));
+for (s = 0; s < n; s++) out.push([(o >> (2 * s)) & 1, (o >> (2 * s + 1)) & 1]);
+var diff = [], dist = bfs(next, 0).dist;
+for (s = 0; s < n; s++) if (out[s][0] !== out[s][1]) diff.push(s);
+if (diff.length !== 1 || dist[diff[0]] < 2) continue;
+} else {
+o = rng() % (1 << n);
+if (o === 0 || o === (1 << n) - 1) continue;
+for (s = 0; s < n; s++) out.push((o >> s) & 1);
+}
+return mmLevel(next, out, mealy);
+}
+return null;
+};
+}
+function genRule(n, k) {
+return function (rng) {
+var pool = rulePool(n);
+for (var t = 0; t < 200; t++) {
+var next = randomMachine(rng, n);
+if (!allReachable(next)) continue;
+var secret = pool[rng() % pool.length];
+var fl = pool.filter(function (m) { return m !== secret && ruleAt(m, 0, 0) === ruleAt(secret, 0, 0); });
+if (fl.length < k - 1) continue;
+var cards = pickDistinct(rng, fl.length, k - 1).map(function (i) { return fl[i]; });
+var pos = rng() % k;
+cards.splice(pos, 0, secret);
+var moore = cards.filter(function (m) { return ruleIsMoore(m, n); }).length;
+if (moore === 0 || moore === k) continue;
+return ruleLevel(next, cards, pos);
+}
+return null;
+};
+}
+function genMin(n, target, minPasses) {
+return function (rng) {
+for (var t = 0; t < 1000; t++) {
+var next = randomMachine(rng, n), o = rng() % (1 << n), out = [], s, u;
+if (o === 0 || o === (1 << n) - 1 || !allReachable(next)) continue;
+for (s = 0; s < n; s++) out.push((o >> s) & 1);
+var r = refine(next, out);
+if (r.count !== target || r.passes < minPasses) continue;
+var unlike = false;
+for (s = 0; s < n; s++) for (u = s + 1; u < n; u++) {
+if (r.cls[s] === r.cls[u] && (next[s][0] !== next[u][0] || next[s][1] !== next[u][1])) unlike = true;
+}
+if (!unlike) continue;
+return minLevel(next, out);
+}
+return null;
+};
+}
+var MODES = [
+{ id: 'walk', name: 'Walk', sub: 'Move the token. Reach the star.' },
+{ id: 'detect', name: 'Detectors', sub: 'Finish a machine that spots a pattern.', tag: 'after 9.5' },
+{ id: 'detective', name: 'Detective', sub: 'Which output rule is hidden?', tag: 'after 9.3' },
+{ id: 'min', name: 'Fewest states', sub: 'Merge states that act the same.', tag: 'after 9.6' }
+];
+var LEVELS = [
+{ mode: 'walk', name: 'Three circles', fixed: function () { return walkLevel('reach', [[0, 1], [2, 0], [0, 1]], 2); }, gen: genWalk('reach', 3, 2) },
+{ mode: 'walk', name: 'Four circles', fixed: function () { return walkLevel('reach', [[1, 0], [0, 2], [3, 1], [0, 3]], 3); }, gen: genWalk('reach', 4, 3) },
+{ mode: 'walk', name: 'Fewest presses', fixed: function () { return walkLevel('fewest', [[0, 2], [3, 1], [3, 0], [2, 1]], 1); }, gen: genWalk('fewest', 4) },
+{ mode: 'walk', name: 'Five circles', fixed: function () { return walkLevel('fewest', [[0, 2], [2, 4], [0, 3], [1, 0], [1, 4]], 4); }, gen: genWalk('fewest', 5, 3, 4) },
+{ mode: 'walk', name: 'Visit them all', gen: genTour(4) },
+{ mode: 'walk', name: 'Grand tour', gen: genTour(5) },
+{ mode: 'detect', name: 'One missing arc', fixed: function () { return detectLevel('11', [[2, 1]]); }, gen: genDetect(P2, 1) },
+{ mode: 'detect', name: 'Three bits', fixed: function () { return detectLevel('010', [[3, 1]]); }, gen: genDetect(P3, 1) },
+{ mode: 'detect', name: 'Two missing arcs', fixed: function () { return detectLevel('110', [[2, 1], [3, 0]]); }, gen: genDetect(P3, 2) },
+{ mode: 'detect', name: 'Build three arcs', gen: genDetect(P3, 3, true) },
+{ mode: 'detect', name: 'Build four arcs', gen: genDetect(P3, 4, true) },
+{ mode: 'detective', name: 'Moore or Mealy?', fixed: function () { return mmLevel([[1, 0], [2, 0], [2, 1]], [0, 0, 1], false); }, gen: genMM(3) },
+{ mode: 'detective', name: 'Look further', fixed: function () { return mmLevel([[0, 1], [2, 0], [1, 0]], [[0, 0], [0, 0], [1, 0]], true); }, gen: genMM(4) },
+{ mode: 'detective', name: 'Which rule?', gen: genRule(3, 3) },
+{ mode: 'detective', name: 'Four suspects', gen: genRule(4, 4) },
+{ mode: 'min', name: 'One pair', gen: genMin(4, 3, 1) },
+{ mode: 'min', name: 'Five states', gen: genMin(5, 3, 1) },
+{ mode: 'min', name: 'Look deeper', gen: genMin(5, 4, 2) }
+];
+function levelsOf(mode) { var r = []; LEVELS.forEach(function (L, i) { if (L.mode === mode) r.push(i); }); return r; }
+function puzzle(level, seed, rng) {
+var L = LEVELS[level], lv = null;
+if (seed === 0 && L.fixed) lv = L.fixed();
+else lv = L.gen(rng);
+if (!lv) { lv = L.fixed ? L.fixed() : L.gen(xorshift32(level + 1)); lv.fallback = true; }
+lv.level = level;
+return lv;
+}
+function machineOf(lv, chosen) {
+if (lv.kind !== 'detect') return lv.next;
+var next = lv.spec.map(function (r) { return r.slice(); });
+lv.missing.forEach(function (m, i) { next[m[0]][m[1]] = chosen ? chosen[i] : -1; });
+return next;
+}
+function isMissing(lv, s, x) {
+return lv.kind === 'detect' && lv.missing.some(function (m) { return m[0] === s && m[1] === x; });
+}
+function seq(t) { return t.join(', '); }
+function list(items) {
+if (items.length === 1) return items[0];
+return items.slice(0, -1).join(', ') + ' and ' + items[items.length - 1];
+}
+function firstTier(lv) { return lv.kind === 'reach' || lv.kind === 'fewest' || lv.kind === 'tour'; }
+function goal(lv) {
+if (lv.kind === 'reach') return 'Get the token to the star';
+if (lv.kind === 'fewest') return 'Reach the star in ' + bfs(lv.next, 0).dist[lv.star] + ' presses';
+if (lv.kind === 'tour') return 'Visit every circle in ' + lv.len + ' presses';
+if (lv.kind === 'detect') return 'Finish the detector for ' + seq(lv.pattern);
+if (lv.kind === 'mm') return 'Moore or Mealy?';
+if (lv.kind === 'rule') return 'Which output rule is it?';
+return 'Merge it down to ' + lv.target + ' states';
+}
+function moveText(lv, from, x, to) {
+if (firstTier(lv)) {
+if (lv.kind !== 'tour' && to === lv.star) return 'Press ' + x + ': the token reaches the star at ' + nm(lv, to) + '.';
+if (to === from) return 'Press ' + x + ': the token stays at ' + nm(lv, to) + '.';
+return 'Press ' + x + ': the token moves to ' + nm(lv, to) + '.';
+}
+return 'Input ' + x + ': next state ' + nm(lv, to) + '. Output ' + lv.out[to] + '.';
+}
+function reachResult(lv, presses, pos) {
+if (pos !== lv.star) return null;
+if (lv.kind === 'reach') return { ok: true, lines: ['Yes: the token is on the star.', 'The machine needs to remember only one thing: its circle.'] };
+var k = presses.length, d = bfs(lv.next, 0).dist[lv.star];
+if (k === d) return { ok: true, lines: ['Yes: ' + d + ' presses, the fewest possible.', 'No shorter list of presses reaches the star: the game checked them all.'] };
+return { ok: null, lines: ['You reached the star in ' + k + ' presses. It can be done in ' + d + '.', 'Step back or start again to find a shorter way.'] };
+}
+function tourResult(lv, presses, mask) {
+if (mask !== (1 << lv.n) - 1) return null;
+var k = presses.length;
+if (k === lv.len) return { ok: true, lines: ['Yes: every circle in ' + k + ' presses, the fewest possible.', 'No shorter list of presses visits them all: the game checked them all.'] };
+return { ok: null, lines: ['You visited every circle in ' + k + ' presses. It can be done in ' + lv.len + '.', 'Step back or start again to find a shorter way.'] };
+}
+function arcLine(lv, s, x, t) {
+var p = lv.pattern, h = p.slice(0, s).concat([x]);
+if (t === 0) return nm(lv, s) + ' on ' + x + ' goes to A: ' + seq(h) + ' keeps nothing of the pattern.';
+return nm(lv, s) + ' on ' + x + ' goes to ' + nm(lv, t) + ': ' + seq(h) + ' ends in ' + seq(p.slice(0, t)) + '.';
+}
+function checkDetector(lv, chosen) {
+if (chosen.some(function (c) { return c < 0; })) return { ok: null, lines: ['Choose the next state of every missing arc first.'], w: null };
+var mine = machineOf(lv, chosen), w = witness(lv.spec, mine, lv.out);
+if (w === null) {
+var lines = ['Yes: this machine detects ' + seq(lv.pattern) + ' with overlap.'];
+if (lv.missing.length <= 2) lv.missing.forEach(function (m) { lines.push(arcLine(lv, m[0], m[1], lv.spec[m[0]][m[1]])); });
+else lines.push('Each state keeps the longest ending that starts the pattern.');
+return { ok: true, lines: lines, w: null };
+}
+var a = 0, b = 0;
+w.forEach(function (x) { a = lv.spec[a][x]; b = mine[b][x]; });
+return { ok: false, w: w, lines: ['Not yet: after inputs ' + seq(w) + ', the output should be ' + lv.out[a] + '.',
+'Your machine gives ' + lv.out[b] + '. Change an arc and check again.'] };
+}
+function answerMM(lv, card, pos) {
+var s;
+if (card === (lv.mealy ? 1 : 0)) {
+if (!lv.mealy) return { ok: true, lines: ['Yes: a Moore machine. The output belongs to the state.', 'Its input still chooses the next state; the output changes only after a clock tick.'] };
+s = nearestDiff(lv.next, lv.out, pos).s;
+return { ok: true, lines: ['Yes: a Mealy machine. In state ' + nm(lv, s) + ' the output follows the input.', 'It answers in the same clock cycle, and changes whenever the input changes.'] };
+}
+if (lv.mealy) {
+s = nearestDiff(lv.next, lv.out, pos).s;
+return { ok: false, lines: ['Not yet: in state ' + nm(lv, s) + ', input 0 gives output ' + lv.out[s][0] + ' and input 1 gives ' + lv.out[s][1] + '.',
+'The input changed the output with no clock tick.'] };
+}
+return { ok: false, lines: ['Not yet: in every state, the output ignores the present input.', 'Change the input with no clock tick: the output stays the same.'] };
+}
+function answerRule(lv, card, seen, pos) {
+var secret = lv.cards[lv.secret], mask = lv.cards[card], i, o;
+if (card === lv.secret) {
+var moore = ruleIsMoore(secret, lv.n), dep = -1;
+for (i = 0; i < lv.n && dep < 0; i++) if (ruleAt(secret, i, 0) !== ruleAt(secret, i, 1)) dep = i;
+return { ok: true, lines: ['Yes: ' + ruleText(lv, secret).charAt(0).toLowerCase() + ruleText(lv, secret).slice(1),
+moore ? 'That is a Moore machine: the output depends on the state only.'
+: 'That is a Mealy machine: in ' + nm(lv, dep) + ' the output depends on the input.'] };
+}
+for (i = seen.length - 1; i >= 0; i--) {
+o = seen[i];
+if (ruleAt(mask, o[0], o[1]) !== ruleAt(secret, o[0], o[1])) {
+return { ok: false, lines: ['Not yet: in ' + nm(lv, o[0]) + ' with input ' + o[1] + ', the output was ' + ruleAt(secret, o[0], o[1]) + '.',
+'That card says ' + ruleAt(mask, o[0], o[1]) + '.'] };
+}
+}
+var ns = nearestSetting(lv.next, pos, function (s, x) { return ruleAt(mask, s, x) !== ruleAt(secret, s, x); });
+return { ok: false, lines: ['Not yet: nothing you have seen rules it out.',
+(ns.reset ? 'Start again, then look at ' : 'Look at ') + nm(lv, ns.s) + ' with input ' + ns.x + '.'] };
+}
+function mergeResult(lv, i, j) {
+if (i === j || i < 0 || j < 0) return { ok: null, merged: false, lines: ['Choose two different states.'] };
+var a = Math.min(i, j), b = Math.max(i, j), w = pairWitness(lv.next, lv.next, lv.out, a, b);
+if (w === null) return { ok: true, merged: true, lines: ['Merged: ' + nm(lv, b) + ' joins ' + nm(lv, a) + '.', 'Arcs into ' + nm(lv, b) + ' now go to ' + nm(lv, a) + '.'] };
+var oa = [lv.out[a]], ob = [lv.out[b]], u = a, v = b;
+w.forEach(function (x) { u = lv.next[u][x]; v = lv.next[v][x]; oa.push(lv.out[u]); ob.push(lv.out[v]); });
+if (!w.length) return { ok: false, merged: false, lines: ['Not the same: ' + nm(lv, a) + ' has output ' + oa[0] + ', ' + nm(lv, b) + ' has output ' + ob[0] + '.',
+'States with different outputs never act the same.'] };
+return { ok: false, merged: false, w: w, lines: ['Not the same: try inputs ' + seq(w) + ' from ' + nm(lv, a) + ' and from ' + nm(lv, b) + '.',
+'From ' + nm(lv, a) + ': outputs ' + seq(oa) + '. From ' + nm(lv, b) + ': outputs ' + seq(ob) + '.'] };
+}
+function minDone(lv) {
+if (refine(lv.next, lv.out).count !== lv.n) return null;
+return { ok: true, lines: ['Yes: ' + lv.n + ' states, the fewest. No two of them act the same.', 'The book’s partition method finds the same ' + lv.n + ' groups.'] };
+}
+function hint(lv, step, pos, presses, chosen, extra) {
+var s, x, next = lv.next;
+if (lv.kind === 'reach' || lv.kind === 'fewest') {
+var star = lv.star;
+if (step === 1) return 'Find the arrows that point into the star. Where do they start?';
+if (step === 2) {
+var fr = [];
+for (s = 0; s < next.length; s++) if (s !== star && (next[s][0] === star || next[s][1] === star)) fr.push(nm(lv, s));
+return 'Circles one press from the star: ' + list(fr) + '.';
+}
+var dp = bfs(next, pos).dist[star];
+if (dp < 0) return 'The star cannot be reached from here. Start again.';
+if (lv.kind === 'fewest' && presses.length + dp > bfs(next, 0).dist[star]) return 'This way is too long. Start again, then press ' + firstPress(next, 0, star) + '.';
+if (pos === star) return 'The token is on the star.';
+return 'Next press: ' + firstPress(next, pos, star) + '.';
+}
+if (lv.kind === 'tour') {
+var mask = extra, left = [];
+if (step === 1) return 'Plan a route that passes every circle at least once.';
+for (s = 0; s < lv.n; s++) if (!(mask & (1 << s))) left.push(nm(lv, s));
+if (step === 2) return left.length ? 'Circles still to visit: ' + list(left) + '.' : 'Every circle is visited.';
+var t = tour(next, pos, mask);
+if (!left.length) return 'Every circle is visited.';
+if (t.len < 0) return 'Some circles cannot be reached from here. Start again.';
+if (presses.length + t.len > lv.len) return 'This route is too long. Start again, then press ' + tour(next, 0, 1).first + '.';
+return 'Next press: ' + t.first + '.';
+}
+if (lv.kind === 'detect') {
+var p = lv.pattern, todo = null;
+lv.missing.forEach(function (m, i) { if (!todo && chosen[i] !== lv.spec[m[0]][m[1]]) todo = m; });
+if (!todo) return 'Every arc you chose is right. Press Check.';
+s = todo[0]; x = todo[1];
+if (step === 1) return 'Each state remembers how much of the pattern has just arrived.';
+if (step === 2) return s === 0 ? 'State A means no part of the pattern has arrived yet.'
+: 'State ' + nm(lv, s) + ' means the newest inputs were ' + seq(p.slice(0, s)) + '.';
+if (s === 0) return 'From A, input ' + x + ' gives ' + x + '. Does the pattern start with it?';
+return 'From ' + nm(lv, s) + ', input ' + x + ' gives ' + seq(p.slice(0, s).concat([x])) + '. Keep its longest ending that starts the pattern.';
+}
+if (lv.kind === 'mm') {
+if (step === 1) return 'Watch the output while you change only the input.';
+if (step === 2) return 'Set input 0, then input 1, with no clock tick. Did the output change?';
+if (lv.mealy) { var nd = nearestDiff(next, lv.out, pos); return (nd.reset ? 'Start again, then try that in state ' : 'Try that in state ') + nm(lv, nd.s) + '.'; }
+return 'Try that in every state you can reach.';
+}
+if (lv.kind === 'rule') {
+var seen = extra, fit = lv.cards.filter(function (m) { return ruleFits(m, lv.cards[lv.secret], seen); });
+if (step === 1) return 'Watch the output in each state, with input 0 and with input 1.';
+if (step === 2) return fit.length === 1 ? 'One card still fits. Tap it.' : fit.length + ' cards still fit what you have seen.';
+if (fit.length === 1) return 'Tap the card that still fits.';
+var ns = nearestSetting(next, pos, function (s2, x2) {
+return fit.some(function (m) { return ruleAt(m, s2, x2) !== ruleAt(fit[0], s2, x2); });
+});
+return (ns.reset ? 'Start again, then look at ' : 'Look at ') + nm(lv, ns.s) + ' with input ' + ns.x + '.';
+}
+if (step === 1) return 'States with different outputs can never be merged.';
+if (step === 2) return 'Group the states by output: ' + outputGroups(lv) + '.';
+var r = refine(next, lv.out);
+for (s = 0; s < lv.n; s++) for (var u = s + 1; u < lv.n; u++) if (r.cls[s] === r.cls[u]) return 'Try merging ' + nm(lv, s) + ' and ' + nm(lv, u) + '.';
+return 'No two states act the same now.';
+}
+var VB = 230, R_STATE = 30, OFF = 8, ARROW = 12, ARROW_W = 6, LOOP_HALF = 35, LOOP_R = 18, LOOP_LAB = 14;
+var RAD = { 3: 120, 4: 130, 5: 150 }, T_LABEL = { 3: 0.3, 4: 0.3, 5: 0.5 }, LAB_OFF = { 3: 13, 4: 13, 5: 11 };
+function positions(n) {
+var P = [];
+for (var i = 0; i < n; i++) {
+var a = (-90 + 360 * i / n) * Math.PI / 180;
+P.push([RAD[n] * Math.cos(a), RAD[n] * Math.sin(a)]);
+}
+return P;
+}
+function head(tip, ux, uy) {
+var bx = tip[0] - ARROW * ux, by = tip[1] - ARROW * uy, nx = uy, ny = -ux;
+return { base: [bx, by], pts: [tip, [bx + ARROW_W * nx, by + ARROW_W * ny], [bx - ARROW_W * nx, by - ARROW_W * ny]] };
+}
+function chord(n, i, j) {
+var P = positions(n), a = P[i], b = P[j], len = Math.hypot(b[0] - a[0], b[1] - a[1]);
+var ux = (b[0] - a[0]) / len, uy = (b[1] - a[1]) / len, nx = uy, ny = -ux;
+var h = Math.sqrt(R_STATE * R_STATE - OFF * OFF);
+var s = [a[0] + OFF * nx + h * ux, a[1] + OFF * ny + h * uy], e = [b[0] + OFF * nx - h * ux, b[1] + OFF * ny - h * uy];
+var hd = head(e, ux, uy), t = T_LABEL[n], o = LAB_OFF[n];
+return { line: [s, hd.base], head: hd.pts, lab: [s[0] + t * (e[0] - s[0]) + o * nx, s[1] + t * (e[1] - s[1]) + o * ny] };
+}
+function loop(n, i) {
+var P = positions(n), p = P[i], ang = Math.atan2(p[1], p[0]), d = LOOP_HALF * Math.PI / 180;
+var A1 = [p[0] + R_STATE * Math.cos(ang + d), p[1] + R_STATE * Math.sin(ang + d)];
+var A2 = [p[0] + R_STATE * Math.cos(ang - d), p[1] + R_STATE * Math.sin(ang - d)];
+var half = R_STATE * Math.sin(d), dc = R_STATE * Math.cos(d) + Math.sqrt(LOOP_R * LOOP_R - half * half);
+var c = [p[0] + dc * Math.cos(ang), p[1] + dc * Math.sin(ang)];
+var t1 = Math.atan2(A1[1] - c[1], A1[0] - c[0]), t2 = Math.atan2(A2[1] - c[1], A2[0] - c[0]);
+var sw = ((t2 - t1) % (2 * Math.PI) + 2 * Math.PI) % (2 * Math.PI);
+if (sw < Math.PI) sw -= 2 * Math.PI;
+var te = t1 + sw, k = sw < 0 ? -1 : 1;
+var ux = -Math.sin(te) * k, uy = Math.cos(te) * k;
+var hd = head(A2, ux, uy);
+var back = [c[0] + LOOP_R * Math.cos(te - k * ARROW / LOOP_R), c[1] + LOOP_R * Math.sin(te - k * ARROW / LOOP_R)];
+return { loop: true, from: A1, to: back, centre: c, r: LOOP_R, sweep: sw < 0 ? 0 : 1, head: hd.pts,
+lab: [p[0] + (dc + LOOP_R + LOOP_LAB) * Math.cos(ang), p[1] + (dc + LOOP_R + LOOP_LAB) * Math.sin(ang)] };
+}
+function arcGeom(n, i, j) { return i === j ? loop(n, i) : chord(n, i, j); }
+function resetArrow(n) {
+var a = positions(n)[0], tip = [a[0] - R_STATE, a[1]], hd = head(tip, 1, 0);
+return { line: [[tip[0] - 40, a[1]], hd.base], head: hd.pts };
+}
+function viewBox(n) {
+var P = positions(n), x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, lw = (n <= 4 ? 40 : 20) / 2, i, j;
+function add(x, y, rx, ry) { x0 = Math.min(x0, x - rx); x1 = Math.max(x1, x + rx); y0 = Math.min(y0, y - ry); y1 = Math.max(y1, y + ry); }
+for (i = 0; i < n; i++) {
+add(P[i][0], P[i][1], R_STATE, R_STATE);
+for (j = 0; j < n; j++) {
+var g = arcGeom(n, i, j);
+add(g.lab[0], g.lab[1], lw, 10);
+g.head.forEach(function (p) { add(p[0], p[1], 0, 0); });
+if (g.loop) add(g.centre[0], g.centre[1], LOOP_R + 2, LOOP_R + 2);
+}
+}
+var r = resetArrow(n);
+add(r.line[0][0], r.line[0][1], 0, 0);
+var m = 8;
+return [Math.floor(x0 - m), Math.floor(y0 - m), Math.ceil(x1 - x0 + 2 * m), Math.ceil(y1 - y0 + 2 * m)];
+}
+return {    LETTERS: LETTERS, PATTERNS: PATTERNS, MODES: MODES, LEVELS: LEVELS, VB: VB, R_STATE: R_STATE,
+xorshift32: xorshift32, nm: nm, bfs: bfs, firstPress: firstPress, countShortest: countShortest, singleHits: singleHits,
+allReachable: allReachable, fewestOk: fewestOk, tour: tour, detector: detector, witness: witness, pairWitness: pairWitness,
+arcsOf: arcsOf, acceptedCount: acceptedCount, nearestDiff: nearestDiff, mealyBehaviour: mealyBehaviour,
+ruleAt: ruleAt, ruleIsMoore: ruleIsMoore, rulePool: rulePool, ruleText: ruleText, ruleFits: ruleFits, nearestSetting: nearestSetting,
+refine: refine, outputGroups: outputGroups, mergeStates: mergeStates, levelsOf: levelsOf, puzzle: puzzle,
+machineOf: machineOf, isMissing: isMissing, seq: seq, firstTier: firstTier, goal: goal, moveText: moveText,
+reachResult: reachResult, tourResult: tourResult, checkDetector: checkDetector, answerMM: answerMM, answerRule: answerRule,
+mergeResult: mergeResult, minDone: minDone, hint: hint, positions: positions, arcGeom: arcGeom, resetArrow: resetArrow, viewBox: viewBox
+};
+}());
+if (typeof module === 'object' && module.exports) { module.exports = StateWalkLogic; }
+var StateWalk = (function () {
+'use strict';
+var G = StateWalkLogic;
+var SVGNS = 'http://www.w3.org/2000/svg';
+var PREFIX = 'SW', VERSION = 2;
+var WORD = ['no', 'one', 'two', 'three', 'four', 'five'];
+var CH9 = 'read/chapter-09/#';
+var WHY = {
+structure: { label: 'sec:fsm-structure', line: 'A state is the part of the past that the machine remembers.', link: 'Section 9.1: State and the structure of a finite-state machine' },
+spec: { label: 'sec:fsm-spec', line: 'A diagram gives every state one arc for each input.', link: 'Section 9.2: State diagrams, state tables and complete specification' },
+mm: { label: 'sec:moore-mealy', line: 'Moore and Mealy outputs, and when each can change.', link: 'Section 9.3: Moore and Mealy machines' },
+design: { label: 'sec:fsm-design', line: 'A detector’s states are the parts of the pattern seen so far.', link: 'Section 9.5: Designing a finite-state machine' },
+min: { label: 'sec:minimisation', line: 'Equivalent states and partition refinement.', link: 'Section 9.6: State minimisation' },
+equiv: { label: 'def:equiv-states', line: 'An input sequence can tell two states apart.', link: 'Section 9.6: equivalent states' }
+};
+var WHY_OF = { walk: ['structure', 'spec'], detect: ['design', 'spec', 'equiv'], detective: ['mm', 'structure'], min: ['min', 'equiv'] };
+var TIER = { detect: 'Read section 9.5 first?', detective: 'Read section 9.3 first?', min: 'Read section 9.6 first?' };
+var TIER_KEY = { detect: 'design', detective: 'mm', min: 'min' };
+var COACH = {
+walk: ['Press 0 or 1: the token follows that arrow.', 'The table lists the same arrows.', 'Reach the goal, then press Next puzzle.'],
+detect: ['Choose each ? in the table.', 'Try inputs: output 1 after the pattern.', 'Press Check.'],
+detective: ['Change the input, no tick. Watch the output.', 'Clock tick moves to another state.', 'Tap the card that fits.'],
+min: ['Find two states that act the same.', 'Choose them, then press Merge.', 'Stop when no pair is left.']
+};
+var S, R, shell, W, say, root;
+function el(t, p, c) { return shell.el(t, p, c); }
+function svg(tag, attrs, kids) {
+var n = document.createElementNS(SVGNS, tag);
+Object.keys(attrs || {}).forEach(function (k) { if (attrs[k] !== null && attrs[k] !== undefined) n.setAttribute(k, attrs[k]); });
+(kids || []).forEach(function (c) { n.appendChild(c); });
+return n;
+}
+function txt(s) { return document.createTextNode(s); }
+function href(key) { return root.getAttribute('data-root') + CH9 + WHY[key].label; }
+function seedState(family, seed) { return (Math.imul(family * 1024 + seed + 1, 0x9E3779B1) >>> 0) || 1; }
+function shellRng(state) { var s = state; return function () { s = shell.prng(s); return s; }; }
+function lv() { return S.lv; }
+function kind() { return S.lv.kind; }
+function mode() { return G.LEVELS[S.level].mode; }
+function firstTier() { return mode() === 'walk'; }
+function twoStep() { return kind() === 'mm' || kind() === 'rule'; }
+function name(s) { return G.nm(lv(), s); }
+function machine() { return G.machineOf(lv(), S.chosen); }
+function revealed() { return twoStep() && S.solved; }
+function f2(v) { return Math.round(v * 100) / 100; }
+function pctX(v, vb) { return f2((v - vb[0]) / vb[2] * 100) + '%'; }
+function pctY(v, vb) { return f2((v - vb[1]) / vb[3] * 100) + '%'; }
+function show(n, on) { n.hidden = !on; }
+function outAt(s, x) {
+var v = lv();
+if (v.kind === 'detect' || v.kind === 'min') return v.out[s];
+if (v.kind === 'mm') return v.mealy ? v.out[s][x] : v.out[s];
+if (v.kind === 'rule') return G.ruleAt(v.cards[v.secret], s, x);
+return null;
+}
+function mooreShown() { var v = lv(); return v.kind === 'detect' || v.kind === 'min' || (revealed() && v.kind === 'mm' && !v.mealy) || (revealed() && v.kind === 'rule' && G.ruleIsMoore(v.cards[v.secret], v.n)); }
+function mealyShown() { var v = lv(); return revealed() && ((v.kind === 'mm' && v.mealy) || (v.kind === 'rule' && !G.ruleIsMoore(v.cards[v.secret], v.n))); }
+function puzzleFor(level, seed) {
+return { level: level, seed: seed, lv: G.puzzle(level, seed, shellRng(seedState(level, seed))), code: shell.encode(PREFIX, VERSION, level, seed) };
+}
+function load(p) {
+S.level = p.level; S.seed = p.seed; S.lv = p.lv; S.code = p.code; S.seeds[p.level] = p.seed; S.last[mode()] = p.level;
+S.pos = 0; S.presses = []; S.back = []; S.x = 0; S.solved = false; S.msg = null; S.hintStep = 0; S.sel = -1;
+S.tried = {}; S.ruled = {}; S.mask = 1; S.seen = [[0, 0]]; S.triedIn = {}; S.triedIn['0,0'] = true; S.merge = [-1, -1];
+S.chosen = kind() === 'detect' ? lv().missing.map(function () { return -1; }) : null;
+render(true);
+}
+function announce() { var g = G.goal(lv()); return shell.levelText(levelIndex() + 1, levels().length) + '. ' + g + (/\?$/.test(g) ? '' : '.'); }
+function levels() { return G.levelsOf(mode()); }
+function levelIndex() { return levels().indexOf(S.level); }
+function btn(text, fn, cls) { return el('button', { type: 'button', class: cls || 'btn', text: text, on: { click: fn } }); }
+function skeleton() {
+R = {};
+R.modePick = shell.picker(W.mode, 'modes', G.MODES.map(function (m) {
+return { text: m.name, sub: m.sub, tag: m.tag, on: function () { setMode(m.id); } };
+}));
+R.level = el('p', { class: 'level' });
+R.code = el('p', { class: 'code' });
+R.goal = el('h2', { class: 'goal', id: 'sw-goal' });
+R.now = el('p', { class: 'sw-now' });
+R.svg = svg('svg', { viewBox: [-G.VB, -G.VB, 2 * G.VB, 2 * G.VB].join(' '), 'aria-hidden': 'true', focusable: 'false', class: 'sw-svg' });
+R.nodes = el('div', { class: 'sw-nodes' });
+R.dia = el('div', { class: 'sw-dia', role: 'group' }, [R.svg, R.nodes]);
+R.p0 = btn('', function () { act(0); }, 'btn sw-in');
+R.p1 = btn('', function () { act(1); }, 'btn sw-in');
+R.tick = el('button', { type: 'button', class: 'btn primary sw-tick', on: { click: onTick } },
+[el('span', { class: 'sw-tick-i', 'aria-hidden': 'true' }), el('span', { text: 'Clock tick' })]);
+R.inNote = el('p', { class: 'sw-innote' });
+R.inputs = el('div', { class: 'sw-inputs', role: 'group', 'aria-label': 'Inputs' }, [R.p0, R.p1, R.tick]);
+R.readK = el('span', { class: 'k' }); R.readN = el('span', { class: 'n' }); R.readX = el('span', { class: 'x' });
+R.lampSvg = svg('svg', { viewBox: '0 0 16 16', 'aria-hidden': 'true', focusable: 'false', class: 'sw-lamp' });
+R.readout = el('div', { class: 'readout sw-read' }, [R.lampSvg, R.readK, R.readN, R.readX]);
+R.backBtn = btn('Step back', onBack);
+R.trail = el('p', { class: 'sw-trail' });
+R.coach = el('section', { class: 'sw-coach', 'aria-labelledby': 'sw-coach-h' });
+R.ctl = el('div', { class: 'sw-ctl' }, [R.inputs, R.inNote, R.readout, R.backBtn, R.trail, R.coach]);
+R.board = el('section', { class: 'board px sw-board', 'aria-labelledby': 'sw-goal' }, [
+el('div', { class: 'level-row' }, [R.level, R.code]), R.goal, R.now, el('div', { class: 'sw-play' }, [R.dia, R.ctl])]);
+R.levelBox = el('div', { class: 'sw-levels' });
+R.status = el('div', { class: 'status' });
+R.statusMsg = el('div', { class: 'sw-msglines' });
+R.tier = el('p', { class: 'sw-tier' });
+R.cardsH = el('h2', { class: 'vh', id: 'sw-cards-h', text: 'Cards' });
+R.cards = el('ul', { class: 'cards sw-cards', 'aria-labelledby': 'sw-cards-h' });
+R.selA = el('select', { class: 'sw-sel', 'aria-label': 'First state to merge', on: { change: onMergePick } });
+R.selB = el('select', { class: 'sw-sel', 'aria-label': 'Second state to merge', on: { change: onMergePick } });
+R.mergeBtn = btn('Merge', onMerge, 'btn primary sw-mergebtn');
+R.mergeRow = el('div', { class: 'sw-merge', role: 'group', 'aria-label': 'Merge two states' }, [el('span', { class: 'sw-merge-l', text: 'Merge' }), R.selA,
+el('span', { class: 'sw-merge-l', text: 'and' }), R.selB, R.mergeBtn]);
+R.tableWrap = el('div', { class: 'sw-tablewrap' });
+R.checkBtn = btn('Check', onCheck);
+R.hintBtn = btn(W.hint, onHint);
+R.againBtn = btn(W.startAgain, onRestart);
+R.newBtn = btn(W.newPuzzle, onNew);
+R.nextBtn = btn(W.nextPuzzle, onNext);
+R.tools = el('div', { class: 'tools sw-tools' }, [R.checkBtn, R.hintBtn, R.againBtn, R.newBtn, R.nextBtn]);
+R.why = el('section', { class: 'why', 'aria-labelledby': 'sw-why-h' });
+R.side = el('div', { class: 'side' }, [R.levelBox, R.status, R.cardsH, R.cards, R.mergeRow, R.tableWrap, R.tools, R.why]);
+shell.clear(root);
+root.appendChild(R.modePick.node);
+root.appendChild(el('div', { class: 'layout sw' }, [R.board, R.side]));
+R.status.setAttribute('role', 'status'); R.status.setAttribute('aria-live', 'polite');
+R.status.appendChild(R.statusMsg);
+R.nodeSync = shell.roving(R.nodes, 'button.sw-node');
+R.cardSync = shell.roving(R.cards, 'button.card');
+root.addEventListener('keydown', onKey);
+}
+function setStatus(text, cls) {
+S.statusText = text; S.statusCls = cls || '';
+renderStatus();
+}
+function renderStatus() {
+var m = S.msg;
+show(R.status, !!(m || S.statusText));
+if (m && m.hint) m.lines = ['Hint ' + S.hintStep + ' of 3: ' + hintText()];
+R.status.className = 'status sw-status' + (m ? (m.hint ? ' is-hint' : m.ok === true ? ' done' : m.ok === false ? ' miss' : '') : '');
+shell.clear(R.statusMsg);
+if (m) {
+m.lines.forEach(function (t, i) { R.statusMsg.appendChild(el('p', { class: i === 0 ? 'sw-lead' : null, text: t })); });
+if (m.why) { var lastP = R.statusMsg.lastChild; lastP.appendChild(txt(' ')); lastP.appendChild(el('a', { class: 'sw-why', href: href(m.why), text: W.why + ' ' + WHY[m.why].link })); }
+} else if (S.statusText) R.statusMsg.appendChild(el('p', { text: S.statusText }));
+}
+function sayMove(text) { S.msg = S.msgKeep ? S.msg : null; S.statusText = text; renderStatus(); }
+function setMode(id) {
+var list = G.levelsOf(id), li = S.last[id] !== undefined ? S.last[id] : list[0];
+load(puzzleFor(li, S.seeds[li] || 0));
+sayMove(announce());
+}
+function buildLevels() {
+var list = levels(), cur = levelIndex();
+shell.clear(R.levelBox);
+var pick = shell.picker(W.level, 'levels', list.map(function (li, k) {
+return { text: String(k + 1), label: shell.levelText(k + 1, list.length) + ': ' + G.LEVELS[li].name,
+on: function () { load(puzzleFor(li, S.seeds[li] || 0)); sayMove(announce()); } };
+}));
+var prev = el('button', { type: 'button', class: 'btn', 'aria-label': 'Previous level', text: '‹', on: { click: function () { stepTo(-1); } } });
+var next = el('button', { type: 'button', class: 'btn', 'aria-label': 'Next level', text: '›', on: { click: function () { stepTo(1); } } });
+var stp = el('div', { class: 'stepper' });
+pick.node.replaceChild(stp, pick.list);
+[prev, pick.list, next].forEach(function (x) { stp.appendChild(x); });
+pick.set(cur);
+shell.enable(prev, cur > 0); shell.enable(next, cur < list.length - 1);
+R.levelBox.appendChild(pick.node);
+}
+function stepTo(d) {
+var list = levels(), k = levelIndex() + d;
+if (k < 0 || k >= list.length) return;
+load(puzzleFor(list[k], S.seeds[list[k]] || 0)); sayMove(announce());
+}
+function render(rebuild) {
+var v = lv(), ft = firstTier(), two = twoStep();
+if (rebuild) { R.modePick.set(G.MODES.map(function (m) { return m.id; }).indexOf(mode())); buildLevels(); }
+R.level.textContent = shell.levelText(levelIndex() + 1, levels().length) + ' · ' + G.LEVELS[S.level].name;
+R.code.textContent = shell.codeText(S.code);
+renderGoal();
+shell.clear(R.tier);
+if (!ft) { R.tier.appendChild(el('a', { href: href(TIER_KEY[mode()]), text: TIER[mode()] })); R.tier.appendChild(txt(' These puzzles use the book’s terms.')); }
+R.dia.setAttribute('aria-label', ft ? 'Diagram: ' + WORD[v.n] + ' circles joined by arrows. Arrow keys move between circles.'
+: 'State diagram: ' + WORD[v.n] + ' states. Arrow keys move between states.');
+R.p0.textContent = ft ? 'Press 0' : 'Input 0';
+R.p1.textContent = ft ? 'Press 1' : 'Input 1';
+[R.p0, R.p1].forEach(function (b, x) { if (two) b.setAttribute('aria-pressed', S.x === x ? 'true' : 'false'); else b.removeAttribute('aria-pressed'); });
+show(R.tick, two);
+R.inNote.textContent = two ? 'An input stays on until you change it. Clock tick moves the machine.'
+: ft ? '' : 'Each input comes with one clock tick.';
+var coached = levelIndex() === 0 && !S.solved;
+show(R.inNote, !ft && !coached);
+show(R.backBtn, !two);
+drawDiagram(rebuild);
+renderReadout();
+show(R.trail, !ft && !coached);
+R.trail.textContent = (ft ? 'Presses: ' : two ? 'Inputs at each tick: ' : 'Inputs since the start: ') + (S.presses.length ? G.seq(S.presses) : 'none yet');
+renderTable();
+renderCards(rebuild);
+renderMerge(rebuild);
+show(R.checkBtn, v.kind === 'detect');
+shell.enable(R.checkBtn, !S.solved);
+shell.enable(R.hintBtn, !S.solved && S.hintStep < 3);
+shell.enable(R.nextBtn, S.solved);
+R.nextBtn.className = S.solved ? 'btn primary' : 'btn';
+renderStatus();
+renderCoach();
+renderNow();
+if (rebuild) renderWhy();
+}
+function renderGoal() {
+var g = G.goal(lv()), m = /^(.*?)(\d+)( presses| states)$/.exec(g);
+shell.clear(R.goal);
+if (m) R.goal.appendChild(el('span', {}, [m[1], el('b', { text: m[2] }), m[3]]));
+else R.goal.appendChild(el('span', { text: g }));
+}
+function renderReadout() {
+var v = lv(), k = v.kind;
+shell.clear(R.lampSvg);
+R.lampSvg.hidden = true;
+if (k === 'reach' || k === 'fewest') {
+R.readK.textContent = 'Presses'; R.readN.textContent = String(S.presses.length);
+R.readX.textContent = k === 'fewest' ? 'goal ' + G.bfs(v.next, 0).dist[v.star] : '';
+} else if (k === 'tour') {
+var c = 0; for (var s = 0; s < v.n; s++) if (S.mask & (1 << s)) c++;
+R.readK.textContent = 'Visited'; R.readN.textContent = c + ' of ' + v.n;
+R.readX.textContent = S.presses.length + ' of ' + v.len + ' presses';
+} else {
+var z = outAt(S.pos, S.x);
+R.lampSvg.hidden = false;
+R.lampSvg.appendChild(svg('path', { d: z ? 'M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2z' : 'M5 1h6v2h2v2h2v6h-2v2h-2v2H5v-2H3v-2H1V5h2V3h2zM5 3v2H3v6h2v2h6v-2h2V5h-2V3z',
+class: z ? 'on' : 'off', 'fill-rule': 'evenodd' }));
+R.readK.textContent = 'Output'; R.readN.textContent = String(z);
+R.readX.textContent = 'state ' + name(S.pos) + (twoStep() ? ', input ' + S.x : '');
+}
+}
+function arcLabel(s, x, both) {
+if (both) return '0,1';
+return mealyShown() ? x + '/' + outAt(s, x) : String(x);
+}
+function nodeName(s) {
+var v = lv(), m = machine(), parts, i;
+if (firstTier()) {
+parts = 'Circle ' + name(s) + (S.pos === s ? ', token here' : '') + (v.star === s ? ', the star' : '') + (s === 0 ? ', the start' : '')
++ (v.kind === 'tour' ? (S.mask & (1 << s) ? ', visited' : ', not visited yet') : '') + '.';
+for (i = 0; i < 2; i++) parts += ' Press ' + i + (m[s][i] === s ? ' stays at ' + name(s) : ' goes to ' + name(m[s][i])) + '.';
+return parts;
+}
+parts = 'State ' + name(s) + (s === 0 ? ', reset state' : '') + (S.pos === s ? ', current state' : '') + (mooreShown() ? ', output ' + outAt(s, 0) : '') + '.';
+for (i = 0; i < 2; i++) {
+parts += ' Input ' + i + ': ' + (m[s][i] < 0 ? 'next state not chosen' : 'next state ' + name(m[s][i]) + (mealyShown() ? ', output ' + outAt(s, i) : '')) + '.';
+}
+return parts;
+}
+function starPts(cx, cy) {
+var p = [];
+for (var k = 0; k < 10; k++) {
+var a = (-90 + 36 * k) * Math.PI / 180, r = k % 2 ? 3.8 : 9;
+p.push(f2(cx + r * Math.cos(a)) + ',' + f2(cy + r * Math.sin(a)));
+}
+return p.join(' ');
+}
+function drawDiagram(rebuild) {
+var v = lv(), n = v.n, P = G.positions(n), m = machine(), s, x, vb = G.viewBox(n);
+shell.clear(R.svg);
+R.svg.setAttribute('viewBox', vb.join(' '));
+R.dia.style.setProperty('--ar', f2(vb[2] / vb[3]));
+R.dia.style.setProperty('--nw', f2(2 * G.R_STATE / vb[2] * 100) + '%');
+var arcs = svg('g', { class: 'sw-arcs' }), labs = svg('g', { class: 'sw-labs' }), states = svg('g', { class: 'sw-states' });
+var rs = G.resetArrow(n);
+arcs.appendChild(svg('path', { d: 'M' + f2(rs.line[0][0]) + ' ' + f2(rs.line[0][1]) + 'L' + f2(rs.line[1][0]) + ' ' + f2(rs.line[1][1]), class: 'sw-arc sw-reset' }));
+arcs.appendChild(svg('polygon', { points: rs.head.map(function (p) { return f2(p[0]) + ',' + f2(p[1]); }).join(' '), class: 'sw-head' }));
+for (s = 0; s < n; s++) {
+var both = m[s][0] >= 0 && m[s][0] === m[s][1];
+for (x = 0; x < 2; x++) {
+var t = m[s][x];
+if (t < 0 || (both && x === 1)) continue;
+var g = G.arcGeom(n, s, t), fresh = G.isMissing(v, s, x) || (both && G.isMissing(v, s, 1));
+var sel = S.sel === s ? ' is-sel' : '';
+var cls = 'sw-arc' + sel + (fresh && !S.solved ? ' is-new' : '');
+var d = g.loop ? 'M' + f2(g.from[0]) + ' ' + f2(g.from[1]) + 'A' + g.r + ' ' + g.r + ' 0 1 ' + g.sweep + ' ' + f2(g.to[0]) + ' ' + f2(g.to[1])
+: 'M' + f2(g.line[0][0]) + ' ' + f2(g.line[0][1]) + 'L' + f2(g.line[1][0]) + ' ' + f2(g.line[1][1]);
+arcs.appendChild(svg('path', { d: d, class: cls }));
+arcs.appendChild(svg('polygon', { points: g.head.map(function (p) { return f2(p[0]) + ',' + f2(p[1]); }).join(' '), class: 'sw-head' + sel }));
+var text = arcLabel(s, x, both), w = 10 + 10 * text.length;
+labs.appendChild(svg('g', { class: 'sw-lab' + sel }, [
+svg('rect', { x: f2(g.lab[0] - w / 2), y: f2(g.lab[1] - 10), width: w, height: 20 }),
+svg('text', { x: f2(g.lab[0]), y: f2(g.lab[1] + 7) }, [txt(text)])]));
+}
+}
+for (s = 0; s < n; s++) {
+var c = P[s], missing = m[s][0] < 0 || m[s][1] < 0, tok = S.pos === s;
+var ccls = 'sw-state' + (tok ? ' is-token' : '') + (S.sel === s || S.merge.indexOf(s) >= 0 ? ' is-sel' : '') + (missing ? ' is-missing' : '')
++ (v.kind === 'tour' && (S.mask & (1 << s)) ? ' is-visited' : '');
+var kids = [], r0 = G.R_STATE;
+if (tok) kids.push(svg('circle', { cx: f2(c[0] + 3), cy: f2(c[1] + 3), r: r0, class: 'sw-shadow' }));
+kids.push(svg('circle', { cx: f2(c[0]), cy: f2(c[1]), r: r0, class: 'sw-ring' }));
+var label = name(s) + (mooreShown() ? '/' + outAt(s, 0) : ''), star = firstTier() && v.star === s;
+var mark = star || missing || (v.kind === 'tour' && (S.mask & (1 << s)));
+kids.push(svg('text', { x: f2(c[0]), y: f2(c[1] + (mark ? 3 : 9)), class: mooreShown() ? 'sw-name sm' : 'sw-name' }, [txt(label)]));
+if (star) kids.push(svg('polygon', { points: starPts(c[0], c[1] + 15), class: 'sw-star' }));
+else if (missing) kids.push(svg('text', { x: f2(c[0]), y: f2(c[1] + 23), class: 'sw-q' }, [txt('?')]));
+else if (v.kind === 'tour' && (S.mask & (1 << s))) kids.push(svg('path', { d: 'M' + f2(c[0] - 7) + ' ' + f2(c[1] + 14) + 'l4.5 4.5 9-9', class: 'sw-tickmark' }));
+states.appendChild(svg('g', { class: ccls }, kids));
+}
+R.svg.appendChild(arcs); R.svg.appendChild(labs); R.svg.appendChild(states);
+if (rebuild || R.nodes.children.length !== n) {
+shell.clear(R.nodes);
+for (s = 0; s < n; s++) {
+(function (s) { R.nodes.appendChild(el('button', { type: 'button', class: 'sw-node', on: { click: function () { onNode(s); } } })); }(s));
+}
+R.nodeSync();
+}
+for (s = 0; s < n; s++) {
+var b = R.nodes.children[s];
+b.style.left = pctX(P[s][0], vb); b.style.top = pctY(P[s][1], vb);
+b.setAttribute('aria-label', nodeName(s));
+b.setAttribute('aria-pressed', S.sel === s ? 'true' : 'false');
+}
+}
+function renderTable() {
+var v = lv(), ft = firstTier(), m = machine(), outCol = mooreShown(), s, x;
+shell.clear(R.tableWrap);
+var head = [el('th', { scope: 'col', text: ft ? 'Circle' : 'State' })];
+for (x = 0; x < 2; x++) head.push(el('th', { scope: 'col', text: ft ? 'Press ' + x + ' goes to' : 'Next on ' + x }));
+if (outCol) head.push(el('th', { scope: 'col', text: 'Output' }));
+var body = el('tbody');
+for (s = 0; s < v.n; s++) {
+var notes = [];
+if (s === 0) notes.push(ft ? 'start' : 'reset');
+if (S.pos === s) notes.push(ft ? 'token' : 'current');
+if (ft && v.star === s) notes.push('star');
+if (v.kind === 'tour' && (S.mask & (1 << s))) notes.push('visited');
+var cells = [el('th', { scope: 'row' }, [name(s), notes.length ? el('span', { class: 'sw-note', text: ' ' + notes.join(', ') }) : null])];
+for (x = 0; x < 2; x++) {
+var k = -1;
+if (v.kind === 'detect') v.missing.forEach(function (mm, i) { if (mm[0] === s && mm[1] === x) k = i; });
+if (k >= 0 && !S.solved) cells.push(el('td', { class: 'sw-cell-sel', 'data-k': String(k) }, [selectFor(k, s, x)]));
+else cells.push(el('td', { class: k >= 0 ? 'sw-chosen' : null, text: name(m[s][x]) + (mealyShown() ? '/' + outAt(s, x) : '') }));
+}
+if (outCol) cells.push(el('td', { text: String(outAt(s, 0)) }));
+body.appendChild(el('tr', { class: ((S.pos === s ? 'is-now' : '') + (S.sel === s ? ' is-sel' : '')).trim() || null }, cells));
+}
+var cap = ft ? 'Every arrow, as a table' : 'State table: next state for each input' + (v.kind === 'detect' ? ': choose each ?' : '') + (outCol ? ' · A/1 means state A, output 1' : '');
+R.tableWrap.appendChild(el('table', { class: 'sw-table' }, [el('caption', { text: cap }), el('thead', {}, [el('tr', {}, head)]), body]));
+}
+function selectFor(k, s, x) {
+var v = lv(), sel = el('select', { class: 'sw-sel', 'aria-label': 'Next state of ' + name(s) + ' on input ' + x,
+on: { change: function (e) { onChoose(k, s, x, parseInt(e.target.value, 10)); }, focus: function () { markState(s); } } });
+sel.appendChild(el('option', { value: '-1', text: '?' }));
+for (var t = 0; t < v.n; t++) sel.appendChild(el('option', { value: String(t), text: name(t) }));
+sel.value = String(S.chosen[k]);
+return sel;
+}
+function markState(s) { if (S.sel !== s) { S.sel = s; drawDiagram(false); } }
+function renderCards(rebuild) {
+var v = lv(), on = twoStep();
+show(R.cards, on); show(R.cardsH, on);
+if (!on) { shell.clear(R.cards); return; }
+var items = v.kind === 'mm' ? [['Moore', 'The output depends on the state only.'], ['Mealy', 'The output depends on the state and the input.']]
+: v.cards.map(function (m) { return [null, G.ruleText(v, m)]; });
+if (rebuild || R.cards.children.length !== items.length) {
+shell.clear(R.cards);
+items.forEach(function (t, i) {
+R.cards.appendChild(el('li', {}, [el('button', { type: 'button', class: 'card', on: { click: function () { onCard(i); } } },
+[t[0] ? el('span', { class: 't', text: t[0] }) : null, el('span', { class: 'sw-cplain' }, [t[1] + ' ', el('span', { class: 'st' })])])]));
+});
+R.cardSync();
+}
+var bs = R.cards.querySelectorAll('button.card');
+for (var i = 0; i < bs.length; i++) {
+var right = S.solved && i === (v.kind === 'mm' ? (v.mealy ? 1 : 0) : v.secret);
+var out = v.kind === 'rule' && !G.ruleFits(v.cards[i], v.cards[v.secret], S.seen);
+var tried = !!S.tried[i];
+bs[i].className = 'card' + (right ? ' is-right' : '') + (out || tried ? ' is-out' : '');
+bs[i].querySelector('.st').textContent = right ? 'Right' : out ? 'Ruled out' : tried ? 'Tried' : v.kind === 'rule' ? 'Fits so far' : '';
+bs[i].setAttribute('aria-label', (items[i][0] ? items[i][0] + ': ' : '') + items[i][1] + (right ? ' (right)' : out ? ' (ruled out)' : tried ? ' (tried)' : ''));
+shell.enable(bs[i], !S.solved);
+}
+}
+function renderMerge(rebuild) {
+var v = lv(), on = v.kind === 'min' && !S.solved;
+show(R.mergeRow, on);
+if (!on) return;
+[R.selA, R.selB].forEach(function (sel, k) {
+shell.clear(sel);
+sel.appendChild(el('option', { value: '-1', text: '?' }));
+for (var t = 0; t < v.n; t++) sel.appendChild(el('option', { value: String(t), text: name(t) }));
+sel.value = String(S.merge[k]);
+});
+void rebuild;
+}
+function hintText() { return G.hint(lv(), S.hintStep, S.pos, S.presses, S.chosen, kind() === 'tour' ? S.mask : S.seen); }
+function renderCoach() {
+var on = levelIndex() === 0 && !S.solved;
+show(R.coach, on);
+shell.clear(R.coach);
+if (!on) return;
+R.coach.appendChild(el('h3', { id: 'sw-coach-h', text: 'Three steps' }));
+R.coach.appendChild(el('ol', {}, COACH[mode()].map(function (t) { return el('li', { text: t }); })));
+if (!firstTier()) R.coach.appendChild(R.tier);
+}
+function renderWhy() {
+var slot = shell.whySlot();
+if (slot) slot.appendChild(R.why);
+shell.clear(R.why);
+R.why.appendChild(el('h2', { id: 'sw-why-h', text: W.why }));
+WHY_OF[mode()].forEach(function (key) { R.why.appendChild(el('p', {}, [WHY[key].line + ' ', el('a', { href: href(key), text: WHY[key].link })])); });
+}
+function renderNow() {
+var v = lv(), k = v.kind, t = '', tgt = null, d, i;
+if (S.solved) { t = 'Solved. Press ' + W.nextPuzzle + '.'; tgt = R.nextBtn; }
+else if (k === 'reach') { t = 'Press 0 or 1 and follow the arrow with that number.'; tgt = R.inputs; }
+else if (k === 'fewest' || k === 'tour') {
+d = k === 'fewest' ? G.bfs(v.next, 0).dist[v.star] : v.len;
+var left = k === 'fewest' ? G.bfs(v.next, S.pos).dist[v.star] : G.tour(v.next, S.pos, S.mask).len;
+if (left < 0 || S.presses.length + left > d) { t = 'Too long now: press Step back or ' + W.startAgain + '.'; tgt = R.backBtn; }
+else { t = (k === 'fewest' ? 'Plan a way of ' + d + ' presses' : 'Visit every circle in ' + d + ' presses') + ' (' + S.presses.length + ' used).'; tgt = R.inputs; }
+} else if (k === 'detect') {
+i = S.chosen.indexOf(-1);
+if (i >= 0) { t = 'Choose where ' + name(v.missing[i][0]) + ' goes on input ' + v.missing[i][1] + ': the ? in the table.'; tgt = R.tableWrap.querySelector('td[data-k="' + i + '"]'); }
+else if (S.msg && S.msg.ok === false) { t = W.startAgain + ', then try inputs ' + G.seq(S.msg.w) + '. Watch the output.'; tgt = R.againBtn; }
+else { t = 'Try inputs from the start, or press Check.'; tgt = R.checkBtn; }
+} else if (k === 'mm' || k === 'rule') {
+var fit = k === 'rule' ? v.cards.filter(function (m) { return G.ruleFits(m, v.cards[v.secret], S.seen); }).length : 2;
+var other = S.triedIn[S.pos + ',' + (1 - S.x)];
+if (k === 'rule' && fit === 1) { t = 'One card fits. Tap it.'; tgt = R.cards; }
+else if (!other) { t = 'Set Input ' + (1 - S.x) + ' with no clock tick. Did the output change?'; tgt = S.x ? R.p0 : R.p1; }
+else if (unvisited()) { t = 'Press Clock tick to move to another state.'; tgt = R.tick; }
+else { t = k === 'rule' ? fit + ' cards fit. Tap the one that matches.' : 'You have tried every state. Pick a card.'; tgt = R.cards; }
+} else {
+t = 'Choose two states that act the same, then press Merge.';
+tgt = S.merge[0] >= 0 && S.merge[1] >= 0 ? R.mergeBtn : R.mergeRow;
+}
+R.now.textContent = 'What to do now: ' + t;
+[R.inputs, R.p0, R.p1, R.tick, R.backBtn, R.nextBtn, R.checkBtn, R.againBtn, R.cards, R.mergeRow, R.mergeBtn].forEach(function (x) { x.classList.remove('is-next'); });
+Array.prototype.forEach.call(R.tableWrap.querySelectorAll('.is-next'), function (x) { x.classList.remove('is-next'); });
+if (tgt) tgt.classList.add('is-next');
+var coach = { walk: [R.inputs, R.tableWrap, R.nextBtn], detect: [R.tableWrap, R.inputs, R.checkBtn], detective: [R.inputs, R.tick, R.cards], min: [R.tableWrap, R.mergeRow, R.mergeBtn] };
+[R.inputs, R.tableWrap, R.nextBtn, R.checkBtn, R.tick, R.cards, R.mergeRow, R.mergeBtn].forEach(function (x) { x.removeAttribute('data-coach'); });
+if (levelIndex() === 0 && !S.solved) coach[mode()].forEach(function (x, j) { x.setAttribute('data-coach', String(j + 1)); });
+}
+function unvisited() {
+var d = G.bfs(lv().next, 0).dist;
+for (var s = 0; s < lv().n; s++) if (d[s] >= 0 && (!S.triedIn[s + ',0'] || !S.triedIn[s + ',1'])) return true;
+return false;
+}
+function act(x) { if (twoStep()) onInput(x); else onPress(x); }
+function onPress(x) {
+var v = lv(), m = machine(), from = S.pos, t = m[from][x];
+if (t < 0) { sayMove('No arc yet from ' + name(from) + ' on input ' + x + '. Choose its next state in the table.'); return; }
+S.back.push([from, S.mask]); S.pos = t; S.presses.push(x); S.mask |= 1 << t;
+var text = G.moveText(v, from, x, t), r = null;
+if (!S.solved) {
+if (v.kind === 'reach' || v.kind === 'fewest') r = G.reachResult(v, S.presses, t);
+else if (v.kind === 'tour') r = G.tourResult(v, S.presses, S.mask);
+}
+if (r) {
+S.msg = { ok: r.ok, lines: r.lines, why: r.ok ? (v.kind === 'reach' ? 'structure' : 'spec') : null };
+if (r.ok) solve();
+render(false);
+return;
+}
+S.msg = null;
+render(false);
+sayMove(text);
+}
+function solve() { S.solved = true; S.hintStep = 0; }
+function onInput(x) {
+S.x = x; S.triedIn[S.pos + ',' + x] = true; noteSeen();
+S.msg = null;
+render(false);
+sayMove('Input ' + x + '. Output ' + outAt(S.pos, x) + '.');
+}
+function noteSeen() {
+var key = S.pos + ',' + S.x;
+S.seen = S.seen.filter(function (o) { return o[0] + ',' + o[1] !== key; });
+S.seen.push([S.pos, S.x]);
+}
+function onTick() {
+var t = lv().next[S.pos][S.x];
+S.back.push([S.pos, S.mask]); S.pos = t; S.presses.push(S.x); S.triedIn[S.pos + ',' + S.x] = true; noteSeen();
+S.msg = null;
+render(false);
+sayMove('Clock tick: next state ' + name(t) + '. Output ' + outAt(t, S.x) + '.');
+}
+function onBack() {
+if (!S.back.length) { sayMove('Nothing to step back.'); return; }
+var b = S.back.pop(); S.pos = b[0]; S.mask = b[1]; S.presses.pop();
+if (!S.solved) S.msg = null;
+render(false);
+sayMove(firstTier() ? 'Step back: the token is on ' + name(S.pos) + '.' : 'Step back: state ' + name(S.pos) + '.');
+}
+function onRestart() {
+S.pos = 0; S.presses = []; S.back = []; S.mask = 1; S.x = 0;
+if (twoStep()) { S.triedIn['0,0'] = true; noteSeen(); }
+if (!S.solved && !(S.msg && S.msg.w)) S.msg = null;
+if (kind() === 'min' && !S.solved) { S.lv = G.puzzle(S.level, S.seed, shellRng(seedState(S.level, S.seed))); S.merge = [-1, -1]; S.msg = null; render(true); }
+else render(false);
+sayMove(firstTier() ? 'Start again: the token is on A.' : 'Back to the start: state A. Output ' + outAt(0, S.x) + '.');
+}
+function onNode(s) {
+if (kind() === 'min' && !S.solved) {
+if (S.merge[0] < 0 || (S.merge[1] >= 0)) S.merge = [s, -1]; else if (S.merge[0] !== s) S.merge[1] = s; else S.merge = [-1, -1];
+render(false);
+sayMove(S.merge[0] < 0 ? 'No state chosen to merge.' : 'To merge: ' + S.merge.filter(function (q) { return q >= 0; }).map(name).join(' and ') + '.');
+return;
+}
+S.sel = S.sel === s ? -1 : s;
+render(false);
+sayMove(S.sel < 0 ? 'Arrows of ' + name(s) + ' no longer marked.' : 'Arrows from ' + name(s) + ' marked.');
+}
+function onChoose(k, s, x, t) {
+S.chosen[k] = t;
+S.msg = null;
+render(false);
+var sel = R.tableWrap.querySelector('td[data-k="' + k + '"] select');
+if (sel) sel.focus();
+sayMove(t < 0 ? 'Next state of ' + name(s) + ' on input ' + x + ': not chosen.' : 'Next state of ' + name(s) + ' on input ' + x + ': ' + name(t) + '.');
+}
+function onCheck() {
+if (S.solved) return;
+var r = G.checkDetector(lv(), S.chosen);
+S.msg = { ok: r.ok, lines: r.lines, w: r.w, why: r.ok === null ? null : 'design' };
+if (r.ok) solve();
+render(false);
+}
+function onCard(i) {
+if (S.solved) return;
+var v = lv(), r = v.kind === 'mm' ? G.answerMM(v, i, S.pos) : G.answerRule(v, i, S.seen, S.pos);
+S.msg = { ok: r.ok, lines: r.lines, why: 'mm' };
+if (r.ok) solve(); else S.tried[i] = true;
+render(false);
+}
+function onMergePick() {
+S.merge = [parseInt(R.selA.value, 10), parseInt(R.selB.value, 10)];
+var focus = document.activeElement;
+render(false);
+if (focus && focus.tagName === 'SELECT') focus.focus();
+sayMove('To merge: ' + S.merge.map(function (q) { return q >= 0 ? name(q) : '?'; }).join(' and ') + '.');
+}
+function onMerge() {
+if (S.solved) return;
+var v = lv(), r = G.mergeResult(v, S.merge[0], S.merge[1]);
+if (r.merged) {
+var a = Math.min(S.merge[0], S.merge[1]), b = Math.max(S.merge[0], S.merge[1]);
+S.lv = G.mergeStates(v, a, b); S.lv.level = S.level;
+S.pos = S.pos === b ? a : S.pos > b ? S.pos - 1 : S.pos;
+S.back = []; S.presses = []; S.sel = -1;
+var done = G.minDone(S.lv);
+S.msg = done ? { ok: true, lines: done.lines, why: 'min' } : { ok: null, lines: r.lines, why: null };
+if (done) solve();
+S.merge = [-1, -1];
+render(true);
+return;
+}
+S.msg = { ok: r.ok, lines: r.lines, why: r.ok === false ? 'equiv' : null };
+render(false);
+}
+function onHint() {
+if (S.hintStep >= 3 || S.solved) return;
+S.hintStep += 1;
+S.msg = { ok: null, hint: true, lines: [] };
+render(false);
+}
+function onNew() { load(puzzleFor(S.level, (S.seed + 1) % shell.SEEDS)); sayMove(announce()); }
+function onNext() {
+var list = levels(), k = levelIndex();
+if (k + 1 < list.length) load(puzzleFor(list[k + 1], S.seeds[list[k + 1]] || 0));
+else load(puzzleFor(S.level, (S.seed + 1) % shell.SEEDS));
+sayMove(announce());
+}
+function onKey(e) {
+if ((e.key !== '0' && e.key !== '1') || e.ctrlKey || e.metaKey || e.altKey) return;
+var tag = e.target && e.target.tagName;
+if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
+e.preventDefault();
+if (e.repeat) return;
+act(e.key === '1' ? 1 : 0);
+}
+function init(rootEl, api) {
+root = rootEl; shell = api; W = shell.WORDS;
+S = { seeds: {}, last: {} };
+skeleton();
+var d = shell.decode(PREFIX, shell.fragment(), VERSION, G.LEVELS.length), p = null, old = false;
+if (d && d.ok) p = puzzleFor(d.family, d.seed);
+else if (d && d.family >= 0) old = true;
+load(p || puzzleFor(0, 0));
+if (old) { S.msg = { ok: null, lines: ['This code is from an earlier version. Here is a first puzzle instead.'] }; renderStatus(); }
+}
+return { init: init };
+}());
+PlayShell.boot(StateWalk);</script></body></html>

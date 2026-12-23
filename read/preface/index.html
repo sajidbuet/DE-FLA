@@ -1,0 +1,812 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preface — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/preface/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/" aria-current="page">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li class="sn-cur"><a class="sn-unit" href="../preface/" aria-current="page"><span class="sn-t">Preface</span></a><ol class="sn-secs"><li><a href="#sec-central-theme"><span class="sn-t">Central Theme</span></a></li><li><a href="#sec-my-personal-journey-towards-the-book"><span class="sn-t">My Personal Journey Towards the Book</span></a></li><li><a href="#sec-how-the-book-is-organised"><span class="sn-t">How the Book Is Organised</span></a></li><li><a href="#sec-meet-lip"><span class="sn-t">Meet Lip</span></a></li><li><a href="#sec-theory-hdl-simulation-and-hardware"><span class="sn-t">Theory, HDL, Simulation and Hardware</span></a></li><li><a href="#sec-who-this-book-is-for"><span class="sn-t">Who This Book Is For</span></a></li><li><a href="#sec-open-access-and-companion-resources"><span class="sn-t">Open Access and Companion Resources</span></a></li><li><a href="#sec-use-of-generative-ai"><span class="sn-t">Use of Generative AI</span></a></li><li><a href="#sec-looking-ahead"><span class="sn-t">Looking Ahead</span></a></li><li><a href="#sec-acknowledgements"><span class="sn-t">Acknowledgements</span></a></li><li><a href="#sec:pref-alignment"><span class="sn-t">Alignment with the Washington Accord</span></a></li></ol></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+
+<h1>Preface</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In the preface"><details><summary>In the preface</summary><ol><li><a href="#sec-central-theme">Central Theme</a></li><li><a href="#sec-my-personal-journey-towards-the-book">My Personal Journey Towards the Book</a></li><li><a href="#sec-how-the-book-is-organised">How the Book Is Organised</a></li><li><a href="#sec-meet-lip">Meet Lip</a></li><li><a href="#sec-theory-hdl-simulation-and-hardware">Theory, HDL, Simulation and Hardware</a></li><li><a href="#sec-who-this-book-is-for">Who This Book Is For</a></li><li><a href="#sec-open-access-and-companion-resources">Open Access and Companion Resources</a></li><li><a href="#sec-use-of-generative-ai">Use of Generative AI</a></li><li><a href="#sec-looking-ahead">Looking Ahead</a></li><li><a href="#sec-acknowledgements">Acknowledgements</a></li><li><a href="#sec:pref-alignment">Alignment with the Washington Accord</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="chap:preface">
+<section id="sec-central-theme">
+<h2>Central Theme</h2>
+<p>The book’s central theme is summarised in the subtitle of the book, <em>From Logic to Architecture</em>. Each subsequent chapter adds a layer of building blocks to realise a working computer. The path begins with information itself: how numbers, characters and quantities are written in binary (<a href="../chapter-01/#ch:information-representation" class="xref">Chapter 1</a>). Logic functions, Boolean algebra and minimisation turn those bits into circuits (<a href="../chapter-02/#ch:logic-functions" class="xref">Chapters 2</a> and <a href="../chapter-03/#ch:minimisation" class="xref">3</a>). SystemVerilog then gives a single language for describing, simulating and building every circuit that follows (<a href="../chapter-04/#ch:hdl" class="xref">Chapter 4</a>). With it, the book builds the combinational and arithmetic blocks of a datapath (<a href="../chapter-05/#ch:blocks" class="xref">Chapters 5</a> and <a href="../chapter-06/#ch:arithmetic" class="xref">6</a>), adds memory of the past through latches and flip-flops (<a href="../chapter-07/#ch:storage" class="xref">Chapter 7</a>), and organises that storage into registers, counters and finite-state machines (<a href="../chapter-08/#ch:registers-counters" class="xref">Chapters 8</a> and <a href="../chapter-09/#ch:fsm" class="xref">9</a>). Memory arrays and the physical reality of gates, delays and FPGAs complete the toolkit (<a href="../chapter-10/#ch:memory" class="xref">Chapters 10</a> and <a href="../chapter-11/#ch:physical" class="xref">11</a>).</p>
+<p>The destination is the SAP-1 computer of <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a>. I chose it because it is small enough to understand completely and complete enough to run a program. Every block in it comes from an earlier chapter: the program counter is a counter, the controller is a finite-state machine, the accumulator is a register and the adder is the one built in <a href="../chapter-06/#ch:arithmetic" class="xref">Chapter 6</a>. Following a program through it, one clock cycle at a time, shows how separate pieces of logic cooperate to become a computer. What comes after it is left to a planned future book on Microprocessor Architecture and Embedded Systems, to which the chapters point where a topic is not covered here.</p>
+</section>
+<section id="sec-my-personal-journey-towards-the-book">
+<h2>My Personal Journey Towards the Book</h2>
+<p>The world of digital electronics or digital design was introduced to me in Higher Secondary Level, particularly during the Computer course offered back in 2000–2001. Later the concepts were again introduced in BUET back in Level 3 Term 1 in the course of Digital Electronics. We were first introduced to the CPLD or Complex Programmable Logic Device. I served as the junior faculty member at the multiple times when I was lecturer. During my PhD, I TAed for the ECE 362 course, Microprocessor and Interfacing at Purdue University, West Lafayette, and was introduced to the ECE 272 Digital Systems Design, and how at Purdue they consider the 362 as an extension of the 272. Coming back to BUET, there was a lack of faculty members who were teaching Digital Electronics at BUET, and I volunteered. The same CPLD that we used in 2001 was still being used in lab, and I wanted to modernise the facility, opting for Digilent Nexys A7, as it was more popular in other undergrad curricula. In terms of textbook, Sarah Harris and David Harris’ Digital Design and Computer Architecture Arm edition was introduced, to help with the EEE 415 – Microprocessor and Embedded Systems (which was also modernised from 8086 to Arm architecture, spearheaded by me).</p>
+<p>A problem that we faced with the digital electronics course, one textbook often lacked materials that we wanted to deliver to the students. Brown and Vranesic’s textbook was the reference that we used, but it was extremely heavy and had a lot of chapters that were not needed for the students at undergraduate level, Harris’ textbook needed more depth in the chapters that were sometimes missing. Floyd’s textbook had really good introduction to 74 series ICs that were not present in the more recent textbooks. Also, we moved the SAP-1 computer at the digital electronics course, to give students an idea about how the different logic elements are stitched together to make a working computer – that picture needs a completely separate book by Malvino and Brown. As a student, it was irksome if we had to follow multiple textbooks, that disrupted the flow of the learning as each text is written with a different philosophy from the author. So I wanted to prepare a lecture note series for the Digital Electronics and Microprocessor course that I was teaching. Unfortunately, the writing process takes lots of focus and dedication, that was simply not available to me with the full-time job responsibilities at BUET, and being a father of three small children at home.</p>
+<p>With the rise of Generative AI, a large part of the coding tasks could be automated, and since 2025, the Generative AI such as OpenAI’s ChatGPT astra or Anthropic’s Claude Fable or Opus were getting remarkably good. We were given free access to Claude as a PI, and it occurred to me, if AI was great at software development, we could maybe use it for targeted research and develop skeleton for textbook. I planned to work on a Microprocessor book since 2022, but couldn’t manage time. Now AI gave the opportunity to largely automate reference material collection, book chapter drafting, automated testing of the codes of the book. While revising and preparing for the 2027 class, it occurred to me, if I could use Generative AI specific to updating my teaching material. The project quickly evolved into preparing a full-scale book. While in parallel, I created the open-source <span class="sans-serif">MAVILERA</span> tool for microprocessor simulation, and created <span class="sans-serif">SIMILERA</span>, that is primarily focused towards teaching digital logic, as opposed to being a professional tool. I was considering the lecture notes of my digital electronics, and seemed like a great opportunity to integrate and expand the concepts into a textbook. While the textbook is more focused to my class at BUET, the tools and concepts can be generalised and adopted by anyone.</p>
+<p>I want to share the book using the CC BY-NC-SA licence, to help students from my country to easily access the book, and faculty members to easily adopt the book in the curriculum. I benefitted greatly from different open-source and Creative Commons materials throughout my career, and felt that this would be a way for me to give back to the community and enrich my personal goal of spreading knowledge.</p>
+</section>
+<section id="sec-how-the-book-is-organised">
+<h2>How the Book Is Organised</h2>
+<p>The twelve chapters form one sequence, and each assumes the ones before it. <a href="../chapter-01/#ch:information-representation" class="xref">Chapters 1</a> to <a href="../chapter-03/#ch:minimisation" class="xref">3</a> lay the foundations: binary information, logic functions and their minimisation. <a href="../chapter-04/#ch:hdl" class="xref">Chapter 4</a> introduces SystemVerilog and the FPGA design flow, and <a href="../chapter-05/#ch:blocks" class="xref">Chapters 5</a> and <a href="../chapter-06/#ch:arithmetic" class="xref">6</a> use them to build combinational and arithmetic blocks. <a href="../chapter-07/#ch:storage" class="xref">Chapters 7</a> to <a href="../chapter-09/#ch:fsm" class="xref">9</a> turn to sequential logic: latches and flip-flops, registers and counters, and finite-state machines. <a href="../chapter-10/#ch:memory" class="xref">Chapters 10</a> and <a href="../chapter-11/#ch:physical" class="xref">11</a> cover memory and the physical side of digital design, and <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a> brings everything together in the SAP-1 computer.</p>
+<p>Every chapter is built the same way, so that a reader always knows where to look. It opens with an engineering question that motivates the chapter, a short list of learning outcomes, a roadmap of its main parts and the prerequisites it relies on. Worked examples show each method in full before the reader is asked to use it. Boxes along the way mark design insights, common mistakes and quick checkpoints for self-testing. The chapter closes with exercises, graded from routine practice to problems that need judgement. From <a href="../chapter-02/#ch:logic-functions" class="xref">Chapter 2</a> onwards, each chapter includes Complex Engineering Problems: open-ended design tasks with competing requirements and no single correct answer. Each of these chapters also has a laboratory, in which its designs are simulated and then built; the laboratories are collected in the Laboratory Companion, <a href="../appendix-l/#app:lab-companion" class="xref">Appendix L</a>.</p>
+<p>The book contains more than a lecture course can cover. Its sections are classified as Lecture Core, Guided self-study or Reference for instructors. In the version of the book for instructors, each section carries its classification, so that a course can be planned around the core; the student edition leaves the text uncluttered. A reader working alone can follow the same idea: the opening sections of each topic build the essential path, and the later sections add depth for those who want it.</p>
+<p>At BUET the book is taught in 35 lectures of 45 minutes over fourteen teaching weeks. <a href="#tab:pref-lecture-plan" class="xref">Table P.1</a> shows how the chapters map to the lectures: the week, the lecture numbers, the Lecture Core sections of each chapter and the weeks in which the four class tests are held. Thirty-four lectures carry new material and the last is kept free for revision. An instructor with a different calendar can keep the order and scale the weeks.</p>
+<figure class="table" id="tab:pref-lecture-plan"><figcaption><span class="num">Table P.1</span>Weekly lecture plan for a 14-week course of 35 lectures of 45 minutes: the chapter, its Lecture Core sections and the class tests.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:63%;">
+<thead>
+<tr>
+<th style="text-align: right;">Week</th>
+<th style="text-align: right;">Lectures</th>
+<th style="text-align: right;">Ch.</th>
+<th style="text-align: left;">Lecture Core sections</th>
+<th style="text-align: left;">Chapter title</th>
+<th style="text-align: left;">Class test</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">1–3</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: left;">1.1–1.5, 1.7–1.8</td>
+<td style="text-align: left;">Representing information with binary numbers and codes</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4–6</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: left;">2.1–2.7</td>
+<td style="text-align: left;">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">3</td>
+<td style="text-align: right;">7–9</td>
+<td style="text-align: right;">3</td>
+<td style="text-align: left;">3.1, 3.3–3.8</td>
+<td style="text-align: left;">Minimising logic functions: Karnaugh maps and two-level design</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">10–12</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: left;">4.1–4.8, 4.11</td>
+<td style="text-align: left;">Describing hardware in SystemVerilog: structure, behaviour and testbenches</td>
+<td style="text-align: left;">CT 1 (Ch. 1–3)</td>
+</tr>
+<tr>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">13–15</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: left;">5.1–5.6, 5.9–5.10</td>
+<td style="text-align: left;">Combinational building blocks: multiplexers, decoders and encoders</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">16–18</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">6.1–6.10</td>
+<td style="text-align: left;">Arithmetic circuits and the ALU</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">19–20</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: left;">(continued)</td>
+<td style="text-align: left;">(continued)</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">21–23</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: left;">7.1–7.5, 7.7–7.10</td>
+<td style="text-align: left;">Storing a bit: latches, flip-flops and clocked design</td>
+<td style="text-align: left;">CT 2 (Ch. 5–6)</td>
+</tr>
+<tr>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">24–26</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: left;">8.1–8.8</td>
+<td style="text-align: left;">Registers, shift registers and counters</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">27–29</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: left;">9.1–9.9</td>
+<td style="text-align: left;">Finite-state machines</td>
+<td style="text-align: left;">CT 3 (Ch. 7–8)</td>
+</tr>
+<tr>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">30–31</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: left;">10.1–10.3, 10.7–10.8</td>
+<td style="text-align: left;">Memory</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">12</td>
+<td style="text-align: right;">32–33</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: left;">11.1–11.5, 11.7–11.9</td>
+<td style="text-align: left;">Physical implementation of logic</td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: right;">13</td>
+<td style="text-align: right;">34</td>
+<td style="text-align: right;">12</td>
+<td style="text-align: left;">12.1–12.5</td>
+<td style="text-align: left;">A simple stored-program computer: SAP-1</td>
+<td style="text-align: left;">CT 4 (Ch. 9–11)</td>
+</tr>
+<tr>
+<td style="text-align: right;">14</td>
+<td style="text-align: right;">35</td>
+<td style="text-align: right;">Flex</td>
+<td style="text-align: left;">—</td>
+<td style="text-align: left;">Revision, integrated design or contingency</td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p>The appendices gather material that is consulted rather than read: notation and symbols, reference tables, a SystemVerilog desk reference, a quick reference for the SAP-1 computer, a guide to <span class="sans-serif">SIMILERA</span>, the FPGA flow and the Nexys A7 board, logic families and 74-series data, a glossary, further topics on memory and physical implementation, laboratory safety and record keeping, a catalogue of the code and its verification, and the Laboratory Companion with the laboratories of the chapters.</p>
+</section>
+<section id="sec-meet-lip">
+<h2>Meet Lip</h2>
+<p>Along the way you will meet Lip I. Logic, Lip for short. He is a 74-series logic chip in a 14-pin dual in-line package, the kind of chip from which digital systems were built gate by gate before programmable logic, and he is the little cousin of Pip I. Processor, the mascot of the planned future book.</p>
+<p>Lip is here to make the journey lighter. Short comic strips and small boxes carry his engineering jokes, surprising facts, quick challenges, plain explanations and notes from his debugging diary. He never carries anything the rest of the book depends on, so a reader in a hurry can pass him by without missing a step.</p>
+<blockquote>
+<p><em>Lip:</em> I have only fourteen pins, but with enough of my friends we can build a computer.</p>
+</blockquote>
+</section>
+<section id="sec-theory-hdl-simulation-and-hardware">
+<h2>Theory, HDL, Simulation and Hardware</h2>
+<p>A circuit is understood best when it is seen in four ways: as theory on paper, as a description in a hardware description language, as a simulation and as hardware. This book uses all four, side by side.</p>
+<p>SystemVerilog appears early, from <a href="../chapter-02/#ch:logic-functions" class="xref">Chapter 2</a>, beside truth tables and gate diagrams, rather than in a separate part at the end. A student who writes a truth table and then the module that implements it learns that the two are the same idea in different notation. <a href="../chapter-04/#ch:hdl" class="xref">Chapter 4</a> then treats the language systematically, and every later chapter uses it.</p>
+<p>Every complete SystemVerilog module in the book is exercised by a self-checking test, which reports any mismatch; most tests compare the design with an independent reference model, and those for deliberately faulty examples check that the fault behaves as the text describes. The testbenches for the examples and laboratories are part of the student code; those that reveal exercise answers are in the instructor resources. All the SystemVerilog listings were compiled and simulated, and the records of those runs are kept with the code that accompanies the book. A reader who changes a design can run the same tests and see at once whether it still works.</p>
+<p><span class="sans-serif">SIMILERA</span>, the companion software, was written for this course. It lets a student write a design, simulate it, inspect its schematic and waveforms, and build and program it on the Nexys A7 board used in the laboratories. It is a teaching tool, not a replacement for professional tools: it keeps the steps visible, so that students see what each one does.</p>
+<p>A passing simulation is not a working board. Simulation checks the logic of a design. Hardware adds clock skew, bouncing switches, timing limits and mistakes in pin assignment. The laboratories therefore move in steps, from simulation to the board, and ask students to record what they observed on the hardware as well as what the simulation predicted. The laboratories have been verified in simulation (Icarus Verilog 14); they have not yet been run on an FPGA board.</p>
+</section>
+<section id="sec-who-this-book-is-for">
+<h2>Who This Book Is For</h2>
+<p>The book was written for the undergraduate course EEE 303 Digital Electronics at Bangladesh University of Engineering and Technology (BUET), and its twelve chapters follow the order in which I teach that course. It prepares students for the courses that build on it, in microprocessors, embedded systems, computer architecture and VLSI design.</p>
+<p>It is equally meant for students elsewhere and for anyone learning on their own. The prerequisites are modest: school mathematics, including place value and powers of two, and an introductory course on circuits for the chapter on physical implementation. No earlier programming experience is assumed; SystemVerilog is introduced from the beginning. Each chapter separates the Lecture Core from material for further study, so a reader working alone can choose a path through it.</p>
+<p>For instructors, the book is designed to be adopted as it stands or in part. The book could be adopted as a standard textbook for any Digital System Design, Digital Logic Design course. It retains classic 74 series logic knowledge, modern FPGA knowledge and concepts for students to learn. Each chapter has learning outcomes, worked examples, exercises, a laboratory and Complex Engineering Problems, and the preface ends with a map of these activities against the Washington Accord graduate attributes. A version of the book for instructors, with solutions, editable lecture slides and instructor versions of the laboratory workbooks is available on request, as described under <em>Open Access and Companion Resources</em>.</p>
+</section>
+<section id="sec-open-access-and-companion-resources">
+<h2>Open Access and Companion Resources</h2>
+<p>This book is free to read, download and share. Its text and figures are released under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International licence (CC BY-NC-SA 4.0): you may copy, adapt and redistribute them for non-commercial purposes, provided you credit the book and share your adaptations under the same licence. The SystemVerilog code designated for release is available under the Apache License, Version 2.0, so that it can be reused in other projects. Instructor materials, solutions, logos, the mascot and third-party material are excluded from these licences; the copyright page gives the exact terms.</p>
+<p>The book and its companion resources are available from <a href="https://sajidlab.org/DE-FLA/" rel="noopener">sajidlab.org/DE-FLA</a>, and the book is permanently archived with the DOI <a href="https://doi.org/10.5281/zenodo.25251010" rel="noopener">10.5281/zenodo.25251010</a>. The student resources are:</p>
+<ul>
+<li><p>the source code and testbenches of the book’s examples and laboratories, with the records of the simulations that check them (code that would reveal exercise answers is in the instructor resources);</p></li>
+<li><p>laboratory workbooks for the chapters that have laboratories;</p></li>
+<li><p>lecture slides in a student version;</p></li>
+<li><p><span class="sans-serif">SIMILERA</span>, the companion software for writing, simulating and building the book’s designs for an FPGA board, and <span class="sans-serif">MAVILERA</span>, an interactive laboratory for the SAP-1 computer of <a href="../chapter-12/#ch:sap1" class="xref">Chapter 12</a>.</p></li>
+</ul>
+<p><strong>Instructor resources.</strong>  For faculty members who adopt the book, a separate collection, the <em>DE-FLA Instructor Resources</em>, is available on request. It contains:</p>
+<ul>
+<li><p>the version of the book for instructors, with worked solutions to the exercises and Complex Engineering Problems, marking rubrics and teaching notes;</p></li>
+<li><p>editable lecture slides with speaker notes;</p></li>
+<li><p>instructor versions of the laboratory workbooks, with expected results, set-up notes and rubrics;</p></li>
+<li><p>reference designs and the verification code that would reveal the answers to students;</p></li>
+<li><p>assessment material and guides for planning a course.</p></li>
+</ul>
+<p>These materials are not openly licensed, so that solutions do not circulate among students. To request access, write to me at <a href="mailto:sajid@eee.buet.ac.bd">sajid@eee.buet.ac.bd</a>. The request must be sent from your official institutional e-mail address, and you must be listed as a full-time faculty member on your institution’s website, so that I can confirm your appointment. Please name the course for which you intend to use the book.</p>
+</section>
+<section id="sec-use-of-generative-ai">
+<h2>Use of Generative AI</h2>
+<p>This book was written with the help of generative AI, and I want to be open about how. I used Anthropic’s Claude, and at times OpenAI’s ChatGPT, as research, drafting and editorial assistants. They searched my library of reference books and datasheets, drafted outlines and first versions of sections, exercises and figures, wrote and ran tests for the SystemVerilog code, and read the chapters as a student would, reporting every passage that was unclear. They were assistants, not authors or sources.</p>
+<p>Every chapter began with a plan that I approved before any text was drafted, and every draft passed through my review, correction and rewriting if needed. Nothing generated was accepted on trust. The SystemVerilog modules are compiled and simulated with self-checking testbenches, and the records of those runs are kept with the code. Wherever a computation could do it, worked examples and the answers to exercises were checked by an independent method, such as an exhaustive truth table, a reference model or a script that recomputes the result, rather than by the model that produced them. For many answers only the calculations could be checked this way; explanations, arguments and design judgements could not. Every reference was confirmed against the original book, paper or datasheet, and no source in this book was invented. Responsibility for the content, and for any errors that remain, is mine alone.</p>
+</section>
+<section id="sec-looking-ahead">
+<h2>Looking Ahead</h2>
+<p>This book ends where a computer begins to run programs. What follows, instruction sets, processor design, input and output, and embedded systems, is left to the planned future book on Microprocessor Architecture and Embedded Systems.</p>
+<p>A textbook improves through use. For later editions I plan to add more laboratories on hardware, to draw more of the figures directly from <span class="sans-serif">SIMILERA</span> simulations, and to extend the material for self-study.</p>
+<p>The open licence and the published source code are meant to make this a shared effort.</p>
+<p>If you find an error, have trouble with an explanation, or have used the book in a course and have suggestions, please write to me at <a href="mailto:sajid@eee.buet.ac.bd">sajid@eee.buet.ac.bd</a>. Corrections will be listed on the book’s website, <a href="https://sajidlab.org/DE-FLA/" rel="noopener">sajidlab.org/DE-FLA</a>, and included in the next release.</p>
+</section>
+<section id="sec-acknowledgements">
+<h2>Acknowledgements</h2>
+<p>I must acknowledge the teachers and colleagues who shaped my understanding of the concepts, and all the authors whose textbooks guided and inspired me. In BUET, I was introduced to Digital Electronics by Prof. Dr. Pran Kanai Saha, and later discussion with Prof. Dr. A.B.M. Harun-ur-Rashid, immensely helped my concepts. In Purdue, I am grateful for the interaction with Prof. Dr. David Meyers, who introduced me to the different aspects of modern teaching to the concepts. In BUET, many faculty members who taught alongside me, Nafis Sadik, Dr. Hamidur Rahman, Dr. Orchi Hassan, Sadman Sakib Ahbab, Tanusri Medha Kundu and Tanvir Ahmed – all helped with reshaping the digital electronics course. I am particularly grateful for all the great authors who inspired me and taught me. Stephen Brown and Zvonko Vranesic’s <em>Fundamentals of Digital Logic with Verilog Design</em> served our course as its main reference for many years. Thomas L. Floyd’s <em>Digital Fundamentals</em> remains one of the clearest introductions to the 74-series integrated circuits. M. Morris Mano and Michael D. Ciletti’s <em>Digital Design: With an Introduction to the Verilog HDL</em> has guided generations of students through logic design. Sarah L. Harris and David Harris’s <em>Digital Design and Computer Architecture</em>, in its Arm edition, showed how digital logic leads naturally to the processor. Albert Paul Malvino and Jerald A. Brown’s <em>Digital Computer Electronics</em> introduced the SAP-1 computer, which closes this book. I am also grateful to my late father, Dr. Naiyyum Choudhury, and my mother, Prof. Shamima Choudhury – both of whom greatly inspired me to come to academia. I am grateful to my PhD supervisor Prof. Alexandra Boltasseva and her extended research group, including Prof. Vladimir Shalaev and Prof. Alexander Kildishev, where I truly learned what excellence in academia looked like and learned how to shape my words in writing. My sister, Dr Sarah Nahin Choudhury, and my brother-in-law, Dr Shakil Farid, have always encouraged me, and the latest technology and gadgets they gave me helped with this book. My cousin, Mr Zia Karim, gave me my first Digilent Arty A7 FPGA kit, a gift that started the journey of modernising the teaching materials. Finally, I thank my family, my wife Sumaiya Tasnim Prottasha, and our children Naiyrah Ramisa Choudhury, Raiyyan Zisham Choudhury, and Areesha Saiha Choudhury for giving me the steady ground to pursue my aspirations.</p>
+</section>
+<section id="sec:pref-alignment">
+<h2>Alignment with the Washington Accord</h2>
+<p>The laboratories, open-ended laboratories and Complex Engineering Problems of this book are mapped against the Washington Accord graduate profile of the International Engineering Alliance, <em>Graduate Attributes and Professional Competencies</em>, version 4 (2021.1). <a href="#tab:pref-align-chapters" class="xref">Table P.2</a> shows, for each chapter, how many activities are mapped against each graduate attribute; <a href="#tab:pref-align-ceps" class="xref">Table P.3</a> lists every Complex Engineering Problem with its codes; <a href="#tab:pref-align-key" class="xref">Table P.4</a> gives the short label of each code. The authoritative definitions are those of the IEA publication.</p>
+<p>The tables describe what the activities give students the opportunity to practise; they are not evidence of attainment. Using this book does not establish that a student has attained a graduate attribute or professional competence, and the book is not endorsed by the IEA or by any accrediting body. Programme accreditation and the assessment of outcomes remain the responsibility of the institution and the relevant accrediting authority.</p>
+<figure class="table" id="tab:pref-align-chapters"><figcaption><span class="num">Table P.2</span>Chapters of the book mapped against the Washington Accord graduate attributes WA1–WA11 (IEA GAPC, version 2021.1). Each entry is the number of the chapter’s laboratories, open-ended laboratories and Complex Engineering Problems whose annotation names the attribute; a dash means none. Mapping is not attainment.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:62%;">
+<thead>
+<tr>
+<th style="text-align: left;">Chapter</th>
+<th style="text-align: left;">WA1</th>
+<th style="text-align: left;">WA2</th>
+<th style="text-align: left;">WA3</th>
+<th style="text-align: left;">WA4</th>
+<th style="text-align: left;">WA5</th>
+<th style="text-align: left;">WA6</th>
+<th style="text-align: left;">WA7</th>
+<th style="text-align: left;">WA8</th>
+<th style="text-align: left;">WA9</th>
+<th style="text-align: left;">WA10</th>
+<th style="text-align: left;">WA11</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">1  Representing information with binary numbers and codes</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">2  Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">3  Minimising logic functions: Karnaugh maps and two-level design</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">4  Describing hardware in SystemVerilog: structure, behaviour and testbenches</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">5  Combinational building blocks: multiplexers, decoders and encoders</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">6  Arithmetic circuits and the ALU</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">7  Storing a bit: latches, flip-flops and clocked design</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">8  Registers, shift registers and counters</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">9  Finite-state machines</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;">10  Memory</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">11  Physical implementation of logic</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">–</td>
+</tr>
+<tr>
+<td style="text-align: left;">12  A simple stored-program computer: SAP-1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">1</td>
+</tr>
+<tr>
+<td style="text-align: left;"><em>All chapters</em></td>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;">11</td>
+<td style="text-align: left;">40</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">31</td>
+<td style="text-align: left;">20</td>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;">1</td>
+<td style="text-align: left;">4</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:pref-align-ceps"><figcaption><span class="num">Table P.3</span>The Complex Engineering Problems of the book and the codes each is mapped against: graduate attributes (WA), knowledge profile (WK) and complex-problem characteristics (WP). Every problem carries WP1, the depth-of-knowledge characteristic the framework requires of a complex problem.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:86%;">
+<thead>
+<tr>
+<th style="text-align: left;">Ch.</th>
+<th style="text-align: left;">Complex Engineering Problem</th>
+<th style="text-align: left;">WA</th>
+<th style="text-align: left;">WK</th>
+<th style="text-align: left;">WP</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><a href="../chapter-02/#exr:cep-press-interlock" class="xref">2.18</a>  An interlock for a shared workshop press</td>
+<td style="text-align: left;">WA2, WA3, WA5, WA6, WA7</td>
+<td style="text-align: left;">WK3, WK9</td>
+<td style="text-align: left;">WP1, WP2</td>
+</tr>
+<tr>
+<td style="text-align: left;">2</td>
+<td style="text-align: left;"><a href="../chapter-02/#exr:cep-irrigation" class="xref">2.19</a>  Pump control for a smallholder irrigation system</td>
+<td style="text-align: left;">WA2, WA3, WA5, WA6</td>
+<td style="text-align: left;">WK3, WK5</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"><a href="../chapter-03/#exr:cep-clinic-display" class="xref">3.18</a>  A queue-number display for a public clinic</td>
+<td style="text-align: left;">WA3, WA6</td>
+<td style="text-align: left;">WK3, WK5, WK9</td>
+<td style="text-align: left;">WP1, WP2</td>
+</tr>
+<tr>
+<td style="text-align: left;">3</td>
+<td style="text-align: left;"><a href="../chapter-03/#exr:cep-fridge" class="xref">3.19</a>  An alarm for a vaccine refrigerator</td>
+<td style="text-align: left;">WA2, WA3, WA6</td>
+<td style="text-align: left;">WK3, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><a href="../chapter-04/#exr:cep-shedding" class="xref">4.20</a>  Accepting a load-shedding controller for a village mini-grid</td>
+<td style="text-align: left;">WA2, WA5, WA6, WA7, WA9, WA11</td>
+<td style="text-align: left;">WK3, WK6, WK7, WK8, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">4</td>
+<td style="text-align: left;"><a href="../chapter-04/#exr:cep-answer-panel" class="xref">4.21</a>  A teacher’s panel for a classroom response system</td>
+<td style="text-align: left;">WA3, WA5, WA6</td>
+<td style="text-align: left;">WK5, WK6</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;"><a href="../chapter-05/#exr:cep-lift" class="xref">5.20</a>  Floor indication for a residential lift</td>
+<td style="text-align: left;">WA3, WA5, WA6, WA7, WA9</td>
+<td style="text-align: left;">WK3, WK7, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">5</td>
+<td style="text-align: left;"><a href="../chapter-05/#exr:cep-air" class="xref">5.21</a>  Sensor selection for an air-quality station</td>
+<td style="text-align: left;">WA3, WA6</td>
+<td style="text-align: left;">WK5, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;"><a href="../chapter-06/#exr:cep-collar" class="xref">6.32</a>  The arithmetic unit of a wildlife-tracking collar</td>
+<td style="text-align: left;">WA2, WA3, WA5, WA6, WA11</td>
+<td style="text-align: left;">WK3, WK5, WK6, WK8</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">6</td>
+<td style="text-align: left;"><a href="../chapter-06/#exr:cep-kiosk" class="xref">6.33</a>  Exact charging at a water kiosk</td>
+<td style="text-align: left;">WA3, WA6</td>
+<td style="text-align: left;">WK3, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;"><a href="../chapter-07/#exr:cep-meter" class="xref">7.21</a>  Tamper evidence for a household electricity meter</td>
+<td style="text-align: left;">WA3, WA5, WA6, WA7</td>
+<td style="text-align: left;">WK3, WK7, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">7</td>
+<td style="text-align: left;"><a href="../chapter-07/#exr:cep-raingauge" class="xref">7.22</a>  Rain-gauge pulses for a flood warning station</td>
+<td style="text-align: left;">WA2, WA3, WA5, WA6</td>
+<td style="text-align: left;">WK3, WK5, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;"><a href="../chapter-08/#exr:cep-crossing" class="xref">8.20</a>  Countdown display for a signalised pedestrian crossing</td>
+<td style="text-align: left;">WA3, WA5, WA6, WA7</td>
+<td style="text-align: left;">WK3, WK7, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">8</td>
+<td style="text-align: left;"><a href="../chapter-08/#exr:cep-sensor-link" class="xref">8.21</a>  Serial reporting link for a battery-powered sensor node</td>
+<td style="text-align: left;">WA1, WA3, WA5, WA6</td>
+<td style="text-align: left;">WK2, WK3, WK5, WK6</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><a href="../chapter-09/#exr:cep-fare-gate" class="xref">9.18</a>  Fare gate for a metro station with step-free access</td>
+<td style="text-align: left;">WA3, WA6, WA7</td>
+<td style="text-align: left;">WK3, WK7, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP6</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><a href="../chapter-09/#exr:cep-alarm" class="xref">9.19</a>  Evacuation alarm sequencer for a school building</td>
+<td style="text-align: left;">WA2, WA3, WA6, WA7, WA11</td>
+<td style="text-align: left;">WK2, WK3, WK8, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">9</td>
+<td style="text-align: left;"><a href="../chapter-09/#exr:cep-washer" class="xref">9.20</a>  Washing-machine programme controller that survives load-shedding</td>
+<td style="text-align: left;">WA3, WA5, WA6</td>
+<td style="text-align: left;">WK3, WK5, WK6, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;"><a href="../chapter-10/#exr:cep-reader" class="xref">10.18</a>  Memory for a talking-book reader for visually impaired students</td>
+<td style="text-align: left;">WA3, WA7</td>
+<td style="text-align: left;">WK3, WK5, WK6, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">10</td>
+<td style="text-align: left;"><a href="../chapter-10/#exr:cep-footbridge" class="xref">10.19</a>  Event capture for a footbridge vibration monitor</td>
+<td style="text-align: left;">WA2, WA3, WA6</td>
+<td style="text-align: left;">WK3, WK5, WK6, WK7</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">11</td>
+<td style="text-align: left;"><a href="../chapter-11/#exr:cep-mill" class="xref">11.17</a>  Keeping the sensors of a textile-mill monitor with a new 3.3 V controller</td>
+<td style="text-align: left;">WA2, WA3, WA6</td>
+<td style="text-align: left;">WK3, WK5, WK6</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">11</td>
+<td style="text-align: left;"><a href="../chapter-11/#exr:cep-badge" class="xref">11.18</a>  Supply voltage and clock for a fall-alert badge for older people</td>
+<td style="text-align: left;">WA1, WA2, WA3, WA7</td>
+<td style="text-align: left;">WK1, WK2, WK3, WK7, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3</td>
+</tr>
+<tr>
+<td style="text-align: left;">12</td>
+<td style="text-align: left;"><a href="../chapter-12/#exr:cep-dosing" class="xref">12.24</a>  A field-adjustable chlorine-dosing sequencer for a village water-treatment unit</td>
+<td style="text-align: left;">WA1, WA2, WA3, WA6, WA11</td>
+<td style="text-align: left;">WK3, WK4, WK6, WK7, WK8</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP7</td>
+</tr>
+<tr>
+<td style="text-align: left;">12</td>
+<td style="text-align: left;"><a href="../chapter-12/#exr:cep-outreach" class="xref">12.25</a>  An observable SAP-1-class computer for a school outreach kit</td>
+<td style="text-align: left;">WA3, WA5, WA7, WA10</td>
+<td style="text-align: left;">WK4, WK6, WK9</td>
+<td style="text-align: left;">WP1, WP2, WP3, WP6</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><figure class="table" id="tab:pref-align-key"><figcaption><span class="num">Table P.4</span>Key to the codes: short labels only. WA, WP and EA labels are the IEA headings; WK labels are this book’s own, because the framework gives the knowledge profile no headings. The authoritative definitions are in the IEA publication.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:72%;">
+<thead>
+<tr>
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Label</th>
+<th style="text-align: left;">Code</th>
+<th style="text-align: left;">Label</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">WA1</td>
+<td style="text-align: left;">Engineering Knowledge</td>
+<td style="text-align: left;">WK1</td>
+<td style="text-align: left;">Natural and social sciences</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA2</td>
+<td style="text-align: left;">Problem Analysis</td>
+<td style="text-align: left;">WK2</td>
+<td style="text-align: left;">Mathematics and computing</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA3</td>
+<td style="text-align: left;">Design/development of solutions</td>
+<td style="text-align: left;">WK3</td>
+<td style="text-align: left;">Engineering fundamentals</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA4</td>
+<td style="text-align: left;">Investigation</td>
+<td style="text-align: left;">WK4</td>
+<td style="text-align: left;">Specialist knowledge</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA5</td>
+<td style="text-align: left;">Tool Usage</td>
+<td style="text-align: left;">WK5</td>
+<td style="text-align: left;">Sustainable design knowledge</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA6</td>
+<td style="text-align: left;">The Engineer and the World</td>
+<td style="text-align: left;">WK6</td>
+<td style="text-align: left;">Engineering practice</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA7</td>
+<td style="text-align: left;">Ethics</td>
+<td style="text-align: left;">WK7</td>
+<td style="text-align: left;">Engineering in society</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA8</td>
+<td style="text-align: left;">Individual and Collaborative Team work</td>
+<td style="text-align: left;">WK8</td>
+<td style="text-align: left;">Research literature</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA9</td>
+<td style="text-align: left;">Communication</td>
+<td style="text-align: left;">WK9</td>
+<td style="text-align: left;">Ethics and inclusion</td>
+</tr>
+<tr>
+<td style="text-align: left;">WA10</td>
+<td style="text-align: left;">Project Management and Finance</td>
+<td colspan="2" style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">WA11</td>
+<td style="text-align: left;">Lifelong learning</td>
+<td style="text-align: left;">EA1</td>
+<td style="text-align: left;">Range of resources</td>
+</tr>
+<tr>
+<td colspan="2" style="text-align: left;"></td>
+<td style="text-align: left;">EA2</td>
+<td style="text-align: left;">Level of interactions</td>
+</tr>
+<tr>
+<td style="text-align: left;">WP1</td>
+<td style="text-align: left;">Depth of Knowledge Required</td>
+<td style="text-align: left;">EA3</td>
+<td style="text-align: left;">Innovation</td>
+</tr>
+<tr>
+<td style="text-align: left;">WP2</td>
+<td style="text-align: left;">Range of conflicting requirements</td>
+<td style="text-align: left;">EA4</td>
+<td style="text-align: left;">Consequences to society and the environment</td>
+</tr>
+<tr>
+<td style="text-align: left;">WP3</td>
+<td style="text-align: left;">Depth of analysis required</td>
+<td style="text-align: left;">EA5</td>
+<td style="text-align: left;">Familiarity</td>
+</tr>
+<tr>
+<td style="text-align: left;">WP4</td>
+<td style="text-align: left;">Familiarity of issues</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">WP5</td>
+<td style="text-align: left;">Extent of applicable codes</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">WP6</td>
+<td style="text-align: left;">Extent of stakeholder involvement and conflicting requirements</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+<tr>
+<td style="text-align: left;">WP7</td>
+<td style="text-align: left;">Interdependence</td>
+<td style="text-align: left;"></td>
+<td style="text-align: left;"></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="..//"><span>Previous</span>Contents</a><a class="next" rel="next" href="../chapter-01/"><span>Next</span>Chapter 1. Representing information with binary numbers and codes</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

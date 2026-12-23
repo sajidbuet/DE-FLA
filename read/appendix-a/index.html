@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix A. Notation and symbols — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-a/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/" aria-current="page">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li class="sn-cur"><a class="sn-unit" href="../appendix-a/" aria-current="page"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a><ol class="sn-secs"><li><a href="#sec:notation-numbers"><span class="num">A.1</span><span class="sn-t">Numbers and patterns</span></a></li><li><a href="#sec:notation-bits"><span class="num">A.2</span><span class="sn-t">Bits, fields and arithmetic signals</span></a></li><li><a href="#sec:notation-boolean"><span class="num">A.3</span><span class="sn-t">Boolean operators and truth-table marks</span></a></li><li><a href="#sec:notation-state"><span class="num">A.4</span><span class="sn-t">State, state machines and memories</span></a></li><li><a href="#sec:notation-transfer"><span class="num">A.5</span><span class="sn-t">Register transfer and congruence</span></a></li><li><a href="#sec:notation-code"><span class="num">A.6</span><span class="sn-t">Signals, code and names in the text</span></a></li><li><a href="#sec:notation-timing"><span class="num">A.7</span><span class="sn-t">Timing and electrical quantities</span></a></li><li><a href="#sec:notation-sap"><span class="num">A.8</span><span class="sn-t">SAP-1 notation</span></a></li><li><a href="#sec:notation-units"><span class="num">A.9</span><span class="sn-t">Units and prefixes</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li><a class="sn-unit" href="../appendix-j/"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix A</p>
+<h1>Notation and symbols</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:notation-numbers"><span class="num">A.1</span>Numbers and patterns</a></li><li><a href="#sec:notation-bits"><span class="num">A.2</span>Bits, fields and arithmetic signals</a></li><li><a href="#sec:notation-boolean"><span class="num">A.3</span>Boolean operators and truth-table marks</a></li><li><a href="#sec:notation-state"><span class="num">A.4</span>State, state machines and memories</a></li><li><a href="#sec:notation-transfer"><span class="num">A.5</span>Register transfer and congruence</a></li><li><a href="#sec:notation-code"><span class="num">A.6</span>Signals, code and names in the text</a></li><li><a href="#sec:notation-timing"><span class="num">A.7</span>Timing and electrical quantities</a></li><li><a href="#sec:notation-sap"><span class="num">A.8</span>SAP-1 notation</a></li><li><a href="#sec:notation-units"><span class="num">A.9</span>Units and prefixes</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:notation">
+<p>This appendix collects in one place the symbols and typographic conventions used in the chapters. Each row gives a symbol as it appears in the text, what it means, and the section that introduces it, which is the place to read about it. Terms are defined in the glossary, and the operators of SystemVerilog are listed with their precedence in <a href="../chapter-04/#tab:precedence" class="xref">Table 4.1</a>.</p>
+<section id="sec:notation-numbers">
+<h2><span class="num">A.1</span>Numbers and patterns</h2>
+<p>A number has a value; a bit pattern has a value only under a stated interpretation. The two are written differently so that one is never mistaken for the other.</p>
+<figure class="table" id="tab:notation-numbers"><figcaption><span class="num">Table A.1</span>Numbers and bit patterns.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">1011</mn><mn>2</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">17</mn><mn>8</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">3</mn><mi mathvariant="normal">F</mi></mrow><mn>16</mn></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">2043</mn><mn>5</mn></msub></math></td>
+<td style="text-align: left;">A number in radix 2, 8, 16 or any other radix, given by the subscript. The digits A to F of a hexadecimal number stand for 10 to 15 and are upper case.</td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:positional" class="xref">Section 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">42, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">42</mn><mn>10</mn></msub></math></td>
+<td style="text-align: left;">A number without a subscript is decimal. The subscript 10 is written only where the radix must be stressed.</td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:positional" class="xref">Section 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">1001 0110</span></td>
+<td style="text-align: left;">A bit pattern: bits stored or transmitted together, in sans-serif digits without a subscript. It has a value only under a stated interpretation, so a value is never equated with a pattern.</td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:positional" class="xref">Section 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">1100</mn><mspace width="0.167em"></mspace><mn mathvariant="normal">0100</mn><mspace width="0.167em"></mspace><mn mathvariant="normal">1011</mn></mrow><mn>2</mn></msub></math></td>
+<td style="text-align: left;">Long binary strings are spaced in groups of four bits from the right, one group per hexadecimal digit. Groups of three appear only where an octal conversion is shown.</td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:octal-hex" class="xref">Section 1.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>0xFFFF\_FFF0</code>, <code>0x0000\_0000</code></td>
+<td style="text-align: left;">A hexadecimal value in prefix form, as assembly listings and tools print it. The prefix 0x marks hexadecimal values in assembly-style examples and processor memory maps; an underscore groups the digits in fours. For SAP-1 addresses and bytes, see <a href="#tab:notation-sap" class="xref">Table A.8</a> and <a href="../chapter-12/#sec:sap-trace" class="xref">Section 12.4</a>.</td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:alu" class="xref">Section 6.10</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-bits">
+<h2><span class="num">A.2</span>Bits, fields and arithmetic signals</h2>
+<p>Subscripts name the digits of a number in a derivation; square brackets name the bits of a physical signal or register.</p>
+<figure class="table" id="tab:notation-bits"><figcaption><span class="num">Table A.2</span>Bits, fields, arithmetic signals and integer operations.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>b</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub><mi>⋯</mi><msub><mi>b</mi><mn>1</mn></msub><msub><mi>b</mi><mn>0</mn></msub></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>a</mi><mi>i</mi></msub></math></td>
+<td style="text-align: left;">The bits of an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit pattern or of a number in a derivation. Bit 0 is the least significant bit (LSB), <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>b</mi><mrow><mi>N</mi><mo>−</mo><mn>1</mn></mrow></msub></math> the most significant (MSB).</td>
+<td style="text-align: left;"><a href="../chapter-01/#def:bit-pattern" class="xref">Definition 1.5</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>7</mn><mo>:</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math></td>
+<td style="text-align: left;">Bit 3 of a signal or register, and the field of bits 7 down to 0, the higher index first, as in a bit-select and a part-select of SystemVerilog.</td>
+<td style="text-align: left;"><a href="../chapter-04/#def:vector" class="xref">Definition 4.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mn>0</mn></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>i</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math></td>
+<td style="text-align: left;">Carries of an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit adder: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mn>0</mn></msub></math> the carry-in of column 0, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>i</mi></msub></math> the carry from column <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>i</mi><mo>−</mo><mn>1</mn></mrow></math> into column <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math> the carry-out.</td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:ripple" class="xref">Section 6.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mrow><mi mathvariant="normal">i</mi><mi mathvariant="normal">n</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">t</mi></mrow></msub></math></td>
+<td style="text-align: left;">Carry input and carry output of one full adder.</td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:one-column" class="xref">Section 6.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>g</mi><mi>i</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>p</mi><mi>i</mi></msub></math></td>
+<td style="text-align: left;">Generate <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>g</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><msub><mi>b</mi><mi>i</mi></msub></mrow></math> and propagate <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><mo>⊕</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></math> of column <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math>;</span> some texts use <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>p</mi><mi>i</mi></msub><mo>=</mo><msub><mi>a</mi><mi>i</mi></msub><mo>+</mo><msub><mi>b</mi><mi>i</mi></msub></mrow></math>,</span> which gives the same carries.</td>
+<td style="text-align: left;"><a href="../chapter-06/#def:gp" class="xref">Definition 6.10</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>G</mi></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>P</mi></math>;</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>G</mi><mn>0</mn></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>P</mi><mn>1</mn></msub></math></td>
+<td style="text-align: left;">Block generate and block propagate of a carry-lookahead block, with the block index where several blocks are chained.</td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:cla" class="xref">Section 6.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">N, Z, C, V</td>
+<td style="text-align: left;">The four signals of a result: negative (its MSB), zero, carry (the carry-out <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math>)</span> and overflow (the result is wrong as a two’s-complement value). Upright, unlike the width <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-06/#def:nzcv" class="xref">Definition 6.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mrow><mspace width="0.222em"></mspace><mo>mod</mo><mspace width="0.222em"></mspace><mi>m</mi></mrow></mrow></math></td>
+<td style="text-align: left;">The remainder when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> is divided by <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>m</mi></math>,</span> a value from 0 to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>m</mi><mo>−</mo><mn>1</mn></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:wrap-around" class="xref">Section 1.4.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">⌈</mo><mi>x</mi><mo stretchy="false" form="postfix">⌉</mo></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">⌊</mo><mi>x</mi><mo stretchy="false" form="postfix">⌋</mo></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math> rounded up (the smallest integer not less than <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>)</span> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math> rounded down.</td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:minimum-width" class="xref">Section 1.4.2</a> and <a href="../chapter-05/#sec:mux" class="xref">Section 5.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">|</mo><mi>x</mi><mo stretchy="false" form="postfix">|</mo></mrow></math></td>
+<td style="text-align: left;">The magnitude (absolute value) of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-01/#exr:design-error-field" class="xref">Exercise 1.16</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-boolean">
+<h2><span class="num">A.3</span>Boolean operators and truth-table marks</h2>
+<p>Boolean variables are capital italic letters (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>D</mi><mn>3</mn></msub></math>);</span> the corresponding SystemVerilog signals are lower-case names in code font. The SystemVerilog operators themselves, with their precedence, are in <a href="../chapter-04/#tab:precedence" class="xref">Table 4.1</a>. In Boolean expressions <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>+</mi></math> is OR; in arithmetic it is addition. Where both could be meant, the text says which, and code uses <code>|</code> and <code>+</code>.</p>
+<figure class="table" id="tab:notation-boolean"><figcaption><span class="num">Table A.3</span>Boolean operators, terms, and the marks of truth tables and simulation.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;">Complement (NOT) of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math>.</span> A bar over a group complements the whole group.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Section 2.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mi>B</mi></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi></mrow></math></td>
+<td style="text-align: left;">AND of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Section 2.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow></math></td>
+<td style="text-align: left;">OR of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>B</mi></math>;</span> in Boolean algebra <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mn>1</mn><mo>+</mo><mn>1</mn><mo>=</mo><mn>1</mn></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Section 2.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow></math></td>
+<td style="text-align: left;">Exclusive OR: 1 when the inputs differ; with more inputs, 1 when an odd number of them are 1.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:more-gates" class="xref">Section 2.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⊙</mo><mi>B</mi></mrow></math></td>
+<td style="text-align: left;">Exclusive NOR: for two inputs, 1 when the inputs are equal; a reduction XNOR complements the parity of the whole vector. This book writes it as the complement of XOR; the symbol <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>⊙</mi></math> is an alternative found elsewhere.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:more-gates" class="xref">Section 2.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
+<td style="text-align: left;">Order of operations: complement first, then AND, then XOR, then OR; parentheses override it. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mi>C</mi></mrow></math> means <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Sections 2.2</a> and <a href="../chapter-02/#sec:more-gates" class="xref">2.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>m</mi><mi>k</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>M</mi><mi>k</mi></msub></math></td>
+<td style="text-align: left;">Minterm and maxterm of row <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> of the truth table, whose rows are in binary counting order.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:canonical-sop" class="xref">Section 2.6</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>∑</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>1</mn><mo>,</mo><mn>4</mn><mo>,</mo><mn>6</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>∏</mo><mi>M</mi><mrow><mo stretchy="true" form="prefix">(</mo><mn>0</mn><mo>,</mo><mn>2</mn><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;">A function as the OR of the minterms (canonical sum of products) or the AND of the maxterms (canonical product of sums) of the rows listed.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:canonical-sop" class="xref">Section 2.6</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">D</span>, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo>∑</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;">Don’t-care: an output that the specification leaves free, written <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>F</mi><mo>=</mo><mo>∑</mo><mi>m</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>+</mo><mo>∑</mo><mi>d</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>…</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> in list form. An upright sans-serif D, unlike the italic variable <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-03/#def:dont-care" class="xref">Definition 3.5</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">–</td>
+<td style="text-align: left;">An input entry of a condensed truth table that may be 0 or 1. Output don’t-cares stay <span class="sans-serif">D</span>.</td>
+<td style="text-align: left;"><a href="../chapter-05/#sec:encoders" class="xref">Section 5.6</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">0</span>, <span class="sans-serif">1</span></td>
+<td style="text-align: left;">Logic values in running text, in sans-serif. Truth tables use plain 0 and 1.</td>
+<td style="text-align: left;"><a href="../chapter-01/#def:bit" class="xref">Definition 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="sans-serif">X</span>, <span class="sans-serif">Z</span></td>
+<td style="text-align: left;">Values that a simulation can show: unknown, and not driven (high impedance). <span class="sans-serif">X</span> is never a don’t-care.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:first-hdl" class="xref">Sections 2.3</a> and <a href="../chapter-04/#sec:xz" class="xref">4.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><code>?</code></td>
+<td style="text-align: left;">In a <code>casez</code> pattern of SystemVerilog: this bit is not compared.</td>
+<td style="text-align: left;"><a href="../chapter-04/#sec:xz" class="xref">Section 4.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mi>x</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mover><mi>x</mi><mo accent="true">¯</mo></mover></msub></math></td>
+<td style="text-align: left;">Cofactors of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> on <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>:</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math> set to 1 and to 0, so that <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>f</mi><mo>=</mo><mover><mi>x</mi><mo accent="true">¯</mo></mover><msub><mi>f</mi><mover><mi>x</mi><mo accent="true">¯</mo></mover></msub><mo>+</mo><mi>x</mi><msub><mi>f</mi><mi>x</mi></msub></mrow></math>.</span> For a named function the subscript names the variable, as in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mi>D</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mover><mi>D</mi><mo accent="true">¯</mo></mover></msub></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-05/#sec:logic-mux" class="xref">Section 5.5</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-state">
+<h2><span class="num">A.4</span>State, state machines and memories</h2>
+<figure class="table" id="tab:notation-state"><figcaption><span class="num">Table A.4</span>Sequential state, state machines and memories.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mi>Q</mi><mo>+</mo></msup></math>;</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>Q</mi><mi>i</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msubsup><mi>Q</mi><mi>i</mi><mo>+</mo></msubsup></math></td>
+<td style="text-align: left;">Present state of a storage element and its next state, after the active clock edge; with several flip-flops, those of bit <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>i</mi></math>.</span> For D flip-flops <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>D</mi><mi>i</mi></msub><mo>=</mo><msubsup><mi>Q</mi><mi>i</mi><mo>+</mo></msubsup></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-07/#def:state" class="xref">Definition 7.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">A, B; <span class="smallcaps">Idle</span></td>
+<td style="text-align: left;">Names of symbolic states: upright capitals, or descriptive names in small capitals.</td>
+<td style="text-align: left;"><a href="../chapter-09/#sec:fsm-spec" class="xref">Section 9.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">B/1; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>x</mi><mi>/</mi><mi>z</mi></mrow></math> = 1/0</td>
+<td style="text-align: left;">State-diagram labels. Moore: the outputs follow the state name inside the circle. Mealy: they follow the input condition on the arc. With several outputs the label lists those that are 1; an unconditional arc has no label, and an arrow with no source marks the reset state.</td>
+<td style="text-align: left;"><a href="../chapter-09/#sec:fsm-spec" class="xref">Sections 9.2</a> and <a href="../chapter-09/#sec:moore-mealy" class="xref">9.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>δ</mi></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>λ</mi></math></td>
+<td style="text-align: left;">Next-state function <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>δ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo>,</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> and output function <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>λ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> (Moore) or <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>λ</mi><mrow><mo stretchy="true" form="prefix">(</mo><mi>S</mi><mo>,</mo><mi>x</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math> (Mealy) of the machine <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>I</mi><mo>,</mo><mi>O</mi><mo>,</mo><mi>S</mi><mo>,</mo><mi>δ</mi><mo>,</mo><mi>λ</mi><mo>,</mo><msub><mi>s</mi><mn>0</mn></msub><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-09/#sec:formal-model" class="xref">Section 9.6.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">(A B E)(C D), <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>P</mi><mn>1</mn></msub></math></td>
+<td style="text-align: left;">A partition of the states into blocks, each in parentheses; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>P</mi><mn>1</mn></msub></math> is the output partition.</td>
+<td style="text-align: left;"><a href="../chapter-09/#sec:minimisation" class="xref">Section 9.6</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>S</mi><mo>≈</mo><mi>T</mi></mrow></math></td>
+<td style="text-align: left;">States <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>S</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>T</mi></math> are equivalent. Elsewhere <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mo>≈</mo></math> means approximately equal.</td>
+<td style="text-align: left;"><a href="../chapter-09/#def:equiv-states" class="xref">Definition 9.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mo>×</mo><mi>n</mi></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mi>k</mi></msup><mo>×</mo><mi>n</mi></mrow></math></td>
+<td style="text-align: left;">A memory of depth <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> words and width <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> bits; with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>k</mi></math> address bits it has at most <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mi>k</mi></msup></math> locations. Its capacity is <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>D</mi><mo>⋅</mo><mi>n</mi></mrow></math> bits.</td>
+<td style="text-align: left;"><a href="../chapter-10/#def:mem-org" class="xref">Definition 10.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚌𝚜</mtext><mo accent="true">¯</mo></mover></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚠𝚎</mtext><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚘𝚎</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;">Chip select, write enable and output enable of a memory, all active low; in SystemVerilog <code>cs_n</code>, <code>we_n</code>, <code>oe_n</code>.</td>
+<td style="text-align: left;"><a href="../chapter-10/#sec:mem-interface" class="xref">Section 10.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">R</mi><mi mathvariant="normal">C</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">A</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">C</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">E</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub></math>;</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">W</mi><mi mathvariant="normal">C</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">A</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">W</mi><mi mathvariant="normal">P</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">H</mi></mrow></msub></math></td>
+<td style="text-align: left;">Read-cycle and write-cycle timing parameters of an asynchronous SRAM, used symbolically; each is defined in its table.</td>
+<td style="text-align: left;"><a href="../chapter-10/#tab:sram-timing" class="xref">Table 10.4</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-transfer">
+<h2><span class="num">A.5</span>Register transfer and congruence</h2>
+<p>The assignment operators of SystemVerilog appear only as code, never as mathematical notation.</p>
+<figure class="table" id="tab:notation-transfer"><figcaption><span class="num">Table A.5</span>Register transfer and congruence.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>R</mi><mn>2</mn></msub><mo>←</mo><msub><mi>R</mi><mn>1</mn></msub></mrow></math></td>
+<td style="text-align: left;">Register transfer: at the next active clock edge <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>R</mi><mn>2</mn></msub></math> is loaded with the value that <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>R</mi><mn>1</mn></msub></math> has now; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>R</mi><mn>1</mn></msub></math> is unchanged. Transfers written together happen at the same edge.</td>
+<td style="text-align: left;"><a href="../chapter-08/#sec:rtn" class="xref">Section 8.1.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi>𝑒</mi><mi>𝑛</mi></mrow><mo>:</mo><msub><mi>R</mi><mn>2</mn></msub><mo>←</mo><msub><mi>R</mi><mn>1</mn></msub></mrow></math></td>
+<td style="text-align: left;">A transfer with a condition written in front of it.</td>
+<td style="text-align: left;"><a href="../chapter-08/#sec:rtn" class="xref">Section 8.1.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≡</mo><mi>b</mi><mrow><mspace width="0.222em"></mspace><mo stretchy="false" form="prefix">(</mo><mo>mod</mo><mspace width="0.222em"></mspace><mi>m</mi><mo stretchy="false" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> are congruent modulo <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>m</mi></math>:</span> their difference is a multiple of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>m</mi></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-01/#sec:wrap-around" class="xref">Section 1.4.3</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-code">
+<h2><span class="num">A.6</span>Signals, code and names in the text</h2>
+<figure class="table" id="tab:notation-code"><figcaption><span class="num">Table A.6</span>Signals, code and names in the text.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><code>clk</code>, <code>always_ff</code>, <code>shift_sipo.sv</code>, <code>LDA</code></td>
+<td style="text-align: left;">Code font: text exactly as it is written in code or printed by a tool, such as signal and port names, keywords and identifiers, file names and instruction mnemonics.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:first-hdl" class="xref">Section 2.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚛𝚜𝚝</mtext><mo accent="true">¯</mo></mover></math>,</span> <code>rst_n</code></td>
+<td style="text-align: left;">An active-low signal, which does its job when it is 0: an overbar in the text and in figures, the suffix <code>_n</code> in SystemVerilog.</td>
+<td style="text-align: left;"><a href="../chapter-05/#sec:blocks" class="xref">Section 5.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">SystemVerilog</td>
+<td style="text-align: left;">The hardware description language of this book.</td>
+<td style="text-align: left;"><a href="../chapter-02/#sec:first-hdl" class="xref">Section 2.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">RISC-V</td>
+<td style="text-align: left;">An open instruction set for processors. The book follows it for the details of a modern 32-bit processor’s ALU and memory; a processor that implements it is beyond this book.</td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:alu" class="xref">Section 6.10</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-timing">
+<h2><span class="num">A.7</span>Timing and electrical quantities</h2>
+<p>A quantity symbol is italic; a descriptive subscript is upright (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">e</mi></mrow></msub></math>)</span> and an index subscript italic (<span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mi>i</mi></msub></math>).</span></p>
+<figure class="table" id="tab:notation-timing"><figcaption><span class="num">Table A.7</span>Timing and electrical quantities.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub></math></td>
+<td style="text-align: left;">Clock frequency and clock period, <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>f</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub><mo>=</mo><mn>1</mn><mi>/</mi><msub><mi>T</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">k</mi></mrow></msub></mrow></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-07/#sec:dff" class="xref">Section 7.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math></td>
+<td style="text-align: left;">Propagation delay: the time from an input change until the output has its new value, over the slowest path. In the gate-delay model every gate has the same <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-06/#def:gate-delay" class="xref">Definition 6.9</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">r</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">p</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">e</mi></mrow></msub></math></td>
+<td style="text-align: left;">A derived delay, here of a ripple-carry adder, counted in multiples of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-06/#sec:carry-delay" class="xref">Section 6.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">d</mi></mrow></msub></math></td>
+<td style="text-align: left;">Contamination delay: the shortest time after an input change before an output may begin to change.</td>
+<td style="text-align: left;"><a href="../chapter-07/#sec:ff-timing" class="xref">Section 7.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">u</mi><mi mathvariant="normal">p</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">h</mi><mi mathvariant="normal">o</mi><mi mathvariant="normal">l</mi><mi mathvariant="normal">d</mi></mrow></msub></math></td>
+<td style="text-align: left;">Setup and hold times: how long before and after the active clock edge the input <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>D</mi></math> of a flip-flop must be stable.</td>
+<td style="text-align: left;"><a href="../chapter-07/#def:setup-hold" class="xref">Definition 7.9</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">q</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">c</mi><mi mathvariant="normal">c</mi><mi mathvariant="normal">q</mi></mrow></msub></math></td>
+<td style="text-align: left;">Clock-to-Q propagation and contamination delays: the longest time after the active edge before <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> has its new value, and the shortest before <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>Q</mi></math> may begin to change.</td>
+<td style="text-align: left;"><a href="../chapter-07/#def:clock-to-q" class="xref">Definition 7.10</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">k</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">w</mi></mrow></msub></math></td>
+<td style="text-align: left;">Clock skew: how much later the clock edge arrives at the capturing flip-flop than at the launching one.</td>
+<td style="text-align: left;"><a href="../chapter-07/#sec:skew" class="xref">Section 7.7.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math></td>
+<td style="text-align: left;">Supply voltage.</td>
+<td style="text-align: left;"><a href="../chapter-10/#sec:sram-cell" class="xref">Section 10.4.1</a> and <a href="../chapter-11/#sec:phys-intro" class="xref">Section 11.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math></td>
+<td style="text-align: left;">Input thresholds: an input voltage at or below <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub></math> is read as low and one at or above <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></math> as high; strictly between them, neither value is guaranteed.</td>
+<td style="text-align: left;"><a href="../chapter-01/#def:logic-levels" class="xref">Definition 1.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub></math></td>
+<td style="text-align: left;">Output levels: the highest voltage of an output that drives 0 and the lowest of one that drives 1.</td>
+<td style="text-align: left;"><a href="../chapter-11/#def:noise-margins" class="xref">Definition 11.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">L</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">H</mi></msub></math></td>
+<td style="text-align: left;">Noise margins, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">L</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">L</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">L</mi></mrow></msub></mrow></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mrow><mi mathvariant="normal">N</mi><mi mathvariant="normal">M</mi></mrow><mi mathvariant="normal">H</mi></msub><mo>=</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">O</mi><mi mathvariant="normal">H</mi></mrow></msub><mo>−</mo><msub><mi>V</mi><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">H</mi></mrow></msub></mrow></math>,</span> with the output levels of the driver and the input thresholds of the receiver.</td>
+<td style="text-align: left;"><a href="../chapter-11/#def:noise-margins" class="xref">Definition 11.3</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">H</mi><mi mathvariant="normal">L</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">L</mi><mi mathvariant="normal">H</mi></mrow></msub></math></td>
+<td style="text-align: left;">Propagation delays of an output that falls and of one that rises, from the 50 per cent point of the input transition to that of the output; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mrow><mi mathvariant="normal">p</mi><mi mathvariant="normal">d</mi></mrow></msub></math> is the larger.</td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:speed" class="xref">Section 11.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mi>r</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>t</mi><mi>f</mi></msub></math></td>
+<td style="text-align: left;">Rise and fall times of an output, between its 10 and 90 per cent points.</td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:speed" class="xref">Section 11.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">G</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mi mathvariant="normal">T</mi></msub></math></td>
+<td style="text-align: left;">Gate–source voltage and threshold voltage of a MOSFET: an nMOS transistor conducts when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">G</mi><mi mathvariant="normal">S</mi></mrow></msub></math> exceeds <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mi mathvariant="normal">T</mi></msub></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-11/#def:mos-switch" class="xref">Definition 11.1</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>W</mi><mi>/</mi><mi>L</mi></mrow></math></td>
+<td style="text-align: left;">Ratio of a transistor’s channel width to its length.</td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:mosfet-switch" class="xref">Section 11.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">S</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>R</mi><mrow><mi mathvariant="normal">o</mi><mi mathvariant="normal">n</mi></mrow></msub></math></td>
+<td style="text-align: left;">Drain–source voltage, and the on-resistance: the resistance of a conducting transistor at small <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">S</mi></mrow></msub></math>.</span></td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:transistor-current" class="xref">Section 11.7.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>L</mi></msub></math></td>
+<td style="text-align: left;">Load capacitance: the capacitance of the node that a gate output drives.</td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:speed" class="xref">Section 11.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>α</mi></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>P</mi><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">y</mi><mi mathvariant="normal">n</mi></mrow></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>P</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">c</mi></mrow></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>I</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">k</mi></mrow></msub></math></td>
+<td style="text-align: left;">Activity factor (0-to-1 transitions of a node per clock cycle), dynamic power <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">d</mi><mi mathvariant="normal">y</mi><mi mathvariant="normal">n</mi></mrow></msub><mo>=</mo><mi>α</mi><mspace width="0.167em"></mspace><mi>C</mi><mspace width="0.167em"></mspace><msubsup><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow><mn>2</mn></msubsup><mi>f</mi></mrow></math>,</span> and static power <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>P</mi><mrow><mi mathvariant="normal">s</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">t</mi><mi mathvariant="normal">i</mi><mi mathvariant="normal">c</mi></mrow></msub><mo>=</mo><msub><mi>I</mi><mrow><mi mathvariant="normal">l</mi><mi mathvariant="normal">e</mi><mi mathvariant="normal">a</mi><mi mathvariant="normal">k</mi></mrow></msub><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></mrow></math> from the leakage current.</td>
+<td style="text-align: left;"><a href="../chapter-11/#sec:power" class="xref">Section 11.8</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-sap">
+<h2><span class="num">A.8</span>SAP-1 notation</h2>
+<figure class="table" id="tab:notation-sap"><figcaption><span class="num">Table A.8</span>Notation of the SAP-1 computer.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>P</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>E</mi><mi>P</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>L</mi><mi>M</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>E</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mi>U</mi></msub></math>,</span> …</td>
+<td style="text-align: left;">Control signals: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>C</mi></math> count, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>E</mi></math> enable (drive the bus), <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>L</mi></math> load (from the bus), the subscript naming the block; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>E</mi></msub></math> enables the memory’s output and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mi>U</mi></msub></math> selects subtraction. Always meant in the asserted sense.</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-bus-detail" class="xref">Section 12.7</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mo stretchy="false" form="prefix">{</mo><msub><mi>E</mi><mi>P</mi></msub><mo>,</mo><msub><mi>L</mi><mi>M</mi></msub><mo stretchy="false" form="postfix">}</mo></mrow></math></td>
+<td style="text-align: left;">A control word, written as the set of signals asserted in one T-state.</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-control-words" class="xref">Section 12.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub></math></td>
+<td style="text-align: left;">An active-low position in the packed 12-bit control word of the historical machine; used only there.</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-control-words" class="xref">Section 12.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>1</mn></msub></math>,</span> …, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>6</mn></msub></math></td>
+<td style="text-align: left;">The six T-states, one clock cycle each, of a SAP-1 instruction: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>1</mn></msub></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>3</mn></msub></math> fetch (every instruction), <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>4</mn></msub></math> to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>T</mi><mn>6</mn></msub></math> execute (<code>HLT</code> stops after its fetch).</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-trace" class="xref">Sections 12.4</a> and <a href="../chapter-12/#sec:sap-control-words" class="xref">12.8</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mi mathvariant="normal">I</mi><mi mathvariant="normal">R</mi></mrow><mo>←</mo><mi>M</mi><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">R</mi></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math></td>
+<td style="text-align: left;">A register transfer of SAP-1; <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>M</mi><mrow><mo stretchy="true" form="prefix">[</mo><mrow><mi mathvariant="normal">M</mi><mi mathvariant="normal">A</mi><mi mathvariant="normal">R</mi></mrow><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math> is the memory location whose address is in the MAR.</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-trace" class="xref">Section 12.4</a></td>
+</tr>
+<tr>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">2</mn><mi mathvariant="normal">D</mi></mrow><mn>16</mn></msub></math></td>
+<td style="text-align: left;">Addresses and bytes, in hexadecimal with a radix subscript; SAP-1 literature writes a suffix H (2DH).</td>
+<td style="text-align: left;"><a href="../chapter-12/#sec:sap-trace" class="xref">Section 12.4</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+<section id="sec:notation-units">
+<h2><span class="num">A.9</span>Units and prefixes</h2>
+<figure class="table" id="tab:notation-units"><figcaption><span class="num">Table A.9</span>Unit prefixes and the symbols for bit and byte.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table style="width:91%;">
+<thead>
+<tr>
+<th style="text-align: left;">Symbol</th>
+<th style="text-align: left;">Meaning</th>
+<th style="text-align: left;">Introduced in</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: left;">k, M, G, T</td>
+<td style="text-align: left;">SI prefixes: always <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>3</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>6</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>9</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mn>12</mn></msup></math>,</span> so 1 kB is 1000 bytes.</td>
+<td style="text-align: left;"><a href="../chapter-01/#tab:prefixes" class="xref">Table 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">m, µ, n, p, f</td>
+<td style="text-align: left;">SI sub-multiples: <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mrow><mi>−</mi><mn>3</mn></mrow></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mrow><mi>−</mi><mn>6</mn></mrow></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mrow><mi>−</mi><mn>9</mn></mrow></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mrow><mi>−</mi><mn>12</mn></mrow></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>10</mn><mrow><mi>−</mi><mn>15</mn></mrow></msup></math>,</span> so 1 ns is 10⁻⁹ s.</td>
+<td style="text-align: left;"><a href="../chapter-03/#sec:hazards" class="xref">Section 3.9</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">Ki, Mi, Gi, Ti</td>
+<td style="text-align: left;">IEC binary prefixes: <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mn>10</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mn>20</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mn>30</mn></msup></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msup><mn>2</mn><mn>40</mn></msup></math>,</span> so 1 KiB is 1024 bytes.</td>
+<td style="text-align: left;"><a href="../chapter-01/#tab:prefixes" class="xref">Table 1.2</a></td>
+</tr>
+<tr>
+<td style="text-align: left;">b, B</td>
+<td style="text-align: left;">Unit symbols for bit and byte.</td>
+<td style="text-align: left;"><a href="../chapter-01/#tab:prefixes" class="xref">Table 1.2</a></td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure></section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../chapter-12/"><span>Previous</span>Chapter 12. A simple stored-program computer: SAP-1</a><a class="next" rel="next" href="../appendix-b/"><span>Next</span>Appendix B. Reference tables</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>

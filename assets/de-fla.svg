@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 64" width="260" height="64" role="img">
+  <title>DE-FLA</title>
+  <desc>The six gold steps and two blue traces from the DE-FLA book spine.</desc>
+  <rect width="260" height="64" rx="10" fill="#061830"/>
+  <g id="de-fla-staircase" transform="translate(7 3) scale(.92)">
+    <g fill="none">
+      <path d="M5 60H23V51H32V42H41V33H50V24H59V15" stroke="#1C567D" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M5 55H19V46H28V37H37V28H46V19H55V10H59" stroke="#73DFEE" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M5 50H14V41H23V32H32V23H41V14H50V5H59" stroke="#FFCE44" stroke-width="4.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+    <g fill="#061830" stroke="#FFCE44" stroke-width="1.2">
+      <circle cx="5" cy="50" r="5.5"/>
+      <circle cx="59" cy="5" r="5.5"/>
+    </g>
+    <g fill="#FFCE44">
+      <circle cx="5" cy="50" r="3.5"/>
+      <circle cx="59" cy="5" r="3.5"/>
+    </g>
+  </g>
+  <g fill="#FFFBF0" fill-rule="evenodd">
+    <path d="M78 14H91C103 14 109 20.6 109 32S103 50 91 50H78ZM86.5 21.4V42.6H90.6C97.6 42.6 100.3 39 100.3 32S97.6 21.4 90.6 21.4Z"/>
+    <path d="M114 14H139V21.2H122.5V28.3H137.5V35.3H122.5V42.8H139V50H114Z"/>
+  </g>
+  <path fill="#FFCE44" d="M144 29H158V36H144Z"/>
+  <g fill="#73DFEE" fill-rule="evenodd">
+    <path d="M164 14H189V21.2H172.5V29.2H187.5V36.4H172.5V50H164Z"/>
+    <path d="M194 14H202.5V42.8H217V50H194Z"/>
+    <path d="M219 50 231.2 14H242L254.2 50H245.1L242.9 42.8H230.2L228 50ZM232.3 36H240.8L236.55 21.8Z"/>
+  </g>
+</svg>

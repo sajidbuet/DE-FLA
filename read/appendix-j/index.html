@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Appendix J. Laboratory safety, records and evidence — Digital Electronics: From Logic to Architecture</title>
+<meta name="description" content="Digital Electronics: From Logic to Architecture by Sajid Muhaimin Choudhury: online reader (Student edition).">
+<link rel="canonical" href="https://sajidlab.org/DE-FLA/read/appendix-j/">
+<link rel="stylesheet" href="../assets/reader.css">
+<link rel="stylesheet" href="../assets/figure-dark.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script>try{var d=document.documentElement,s=localStorage,t=s.getItem("defla-theme")||"sepia",z=+s.getItem("defla-zoom");if(t==="auto")t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light";d.setAttribute("data-theme",t);if(z>=80&&z<=175&&z!==100)d.style.setProperty("--zoom",z/100);if(s.getItem("defla-sidenav")==="collapsed")d.classList.add("sn-collapsed")}catch(e){}</script>
+<script src="../assets/reader.js" defer></script>
+</head>
+<body class="unit has-sidenav" id="top">
+<a class="skip" href="#content">Skip to the text</a>
+<header class="bar">
+<div class="bar-in">
+<a class="brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA" width="130" height="32"></a>
+<nav class="units" aria-label="Book">
+<details>
+<summary>Contents</summary>
+<ol>
+<li><a href="../">Contents and front matter</a></li>
+<li><a href="../preface/">Preface</a></li>
+<li><a href="../chapter-01/">Chapter 1. Representing information with binary numbers and codes</a></li>
+<li><a href="../chapter-02/">Chapter 2. Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</a></li>
+<li><a href="../chapter-03/">Chapter 3. Minimising logic functions: Karnaugh maps and two-level design</a></li>
+<li><a href="../chapter-04/">Chapter 4. Describing hardware in SystemVerilog: structure, behaviour and testbenches</a></li>
+<li><a href="../chapter-05/">Chapter 5. Combinational building blocks: multiplexers, decoders and encoders</a></li>
+<li><a href="../chapter-06/">Chapter 6. Arithmetic circuits and the ALU</a></li>
+<li><a href="../chapter-07/">Chapter 7. Storing a bit: latches, flip-flops and clocked design</a></li>
+<li><a href="../chapter-08/">Chapter 8. Registers, shift registers and counters</a></li>
+<li><a href="../chapter-09/">Chapter 9. Finite-state machines</a></li>
+<li><a href="../chapter-10/">Chapter 10. Memory</a></li>
+<li><a href="../chapter-11/">Chapter 11. Physical implementation of logic</a></li>
+<li><a href="../chapter-12/">Chapter 12. A simple stored-program computer: SAP-1</a></li>
+<li><a href="../appendix-a/">Appendix A. Notation and symbols</a></li>
+<li><a href="../appendix-b/">Appendix B. Reference tables</a></li>
+<li><a href="../appendix-c/">Appendix C. SystemVerilog desk reference</a></li>
+<li><a href="../appendix-d/">Appendix D. SAP-1 quick reference</a></li>
+<li><a href="../appendix-e/">Appendix E. Companion software and materials</a></li>
+<li><a href="../appendix-f/">Appendix F. FPGA boards: generic tops and the Nexys A7</a></li>
+<li><a href="../appendix-g/">Appendix G. Logic-family data: 74-series inverters and the CD4007UB</a></li>
+<li><a href="../appendix-h/">Appendix H. Glossary</a></li>
+<li><a href="../appendix-i/">Appendix I. Further topics: memory and physical implementation</a></li>
+<li><a href="../appendix-j/" aria-current="page">Appendix J. Laboratory safety, records and evidence</a></li>
+<li><a href="../appendix-k/">Appendix K. Code and verification catalogue</a></li>
+<li><a href="../appendix-l/">Appendix L. Laboratory Companion</a></li>
+<li><a href="../references/">References</a></li>
+</ol>
+</details>
+</nav>
+<a class="bar-link" href="../../">Book homepage</a>
+<a class="bar-link play" href="../../play/">Play</a>
+
+</div>
+</header>
+<nav class="sidenav" id="sidenav" aria-label="Book navigation">
+<div class="sn-in">
+<div class="sn-head"><a class="sn-brand" href="../../"><img src="../assets/de-fla.svg" alt="DE-FLA, book homepage" width="114" height="28"></a><button type="button" class="sn-toggle" aria-controls="sn-body" aria-expanded="true" hidden><img class="sn-mark" src="../assets/icon.svg" alt="" width="22" height="22"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5"/></svg><span class="sn-tlabel">Hide</span></button></div>
+<p class="sn-book"><span>Digital Electronics:</span> <span>From Logic to Architecture</span></p>
+<div class="sn-body" id="sn-body"><a class="sn-home" href="../">Book contents</a><p class="sn-group" id="sn-g-front">Front matter</p><ol class="sn-units" aria-labelledby="sn-g-front"><li><a class="sn-unit" href="../preface/"><span class="sn-t">Preface</span></a></li></ol><p class="sn-group" id="sn-g-chapter">Chapters</p><ol class="sn-units" aria-labelledby="sn-g-chapter"><li><a class="sn-unit" href="../chapter-01/"><span class="num">1</span><span class="sn-t">Representing information with binary numbers and codes</span></a></li><li><a class="sn-unit" href="../chapter-02/"><span class="num">2</span><span class="sn-t">Logic functions and Boolean algebra: truth tables, gates and SystemVerilog</span></a></li><li><a class="sn-unit" href="../chapter-03/"><span class="num">3</span><span class="sn-t">Minimising logic functions: Karnaugh maps and two-level design</span></a></li><li><a class="sn-unit" href="../chapter-04/"><span class="num">4</span><span class="sn-t">Describing hardware in SystemVerilog: structure, behaviour and testbenches</span></a></li><li><a class="sn-unit" href="../chapter-05/"><span class="num">5</span><span class="sn-t">Combinational building blocks: multiplexers, decoders and encoders</span></a></li><li><a class="sn-unit" href="../chapter-06/"><span class="num">6</span><span class="sn-t">Arithmetic circuits and the ALU</span></a></li><li><a class="sn-unit" href="../chapter-07/"><span class="num">7</span><span class="sn-t">Storing a bit: latches, flip-flops and clocked design</span></a></li><li><a class="sn-unit" href="../chapter-08/"><span class="num">8</span><span class="sn-t">Registers, shift registers and counters</span></a></li><li><a class="sn-unit" href="../chapter-09/"><span class="num">9</span><span class="sn-t">Finite-state machines</span></a></li><li><a class="sn-unit" href="../chapter-10/"><span class="num">10</span><span class="sn-t">Memory</span></a></li><li><a class="sn-unit" href="../chapter-11/"><span class="num">11</span><span class="sn-t">Physical implementation of logic</span></a></li><li><a class="sn-unit" href="../chapter-12/"><span class="num">12</span><span class="sn-t">A simple stored-program computer: SAP-1</span></a></li></ol><p class="sn-group" id="sn-g-appendix">Appendices</p><ol class="sn-units" aria-labelledby="sn-g-appendix"><li><a class="sn-unit" href="../appendix-a/"><span class="num">A</span><span class="sn-t">Notation and symbols</span></a></li><li><a class="sn-unit" href="../appendix-b/"><span class="num">B</span><span class="sn-t">Reference tables</span></a></li><li><a class="sn-unit" href="../appendix-c/"><span class="num">C</span><span class="sn-t">SystemVerilog desk reference</span></a></li><li><a class="sn-unit" href="../appendix-d/"><span class="num">D</span><span class="sn-t">SAP-1 quick reference</span></a></li><li><a class="sn-unit" href="../appendix-e/"><span class="num">E</span><span class="sn-t">Companion software and materials</span></a></li><li><a class="sn-unit" href="../appendix-f/"><span class="num">F</span><span class="sn-t">FPGA boards: generic tops and the Nexys A7</span></a></li><li><a class="sn-unit" href="../appendix-g/"><span class="num">G</span><span class="sn-t">Logic-family data: 74-series inverters and the CD4007UB</span></a></li><li><a class="sn-unit" href="../appendix-h/"><span class="num">H</span><span class="sn-t">Glossary</span></a></li><li><a class="sn-unit" href="../appendix-i/"><span class="num">I</span><span class="sn-t">Further topics: memory and physical implementation</span></a></li><li class="sn-cur"><a class="sn-unit" href="../appendix-j/" aria-current="page"><span class="num">J</span><span class="sn-t">Laboratory safety, records and evidence</span></a><ol class="sn-secs"><li><a href="#sec:apph-safety"><span class="num">J.1</span><span class="sn-t">Safe practice at the bench</span></a></li><li><a href="#sec:apph-record"><span class="num">J.2</span><span class="sn-t">The laboratory record</span></a></li><li><a href="#sec:apph-evidence"><span class="num">J.3</span><span class="sn-t">What counts as evidence</span></a></li></ol></li><li><a class="sn-unit" href="../appendix-k/"><span class="num">K</span><span class="sn-t">Code and verification catalogue</span></a></li><li><a class="sn-unit" href="../appendix-l/"><span class="num">L</span><span class="sn-t">Laboratory Companion</span></a></li></ol><p class="sn-group" id="sn-g-back">Back matter</p><ol class="sn-units" aria-labelledby="sn-g-back"><li><a class="sn-unit" href="../references/"><span class="sn-t">References</span></a></li></ol></div>
+<div class="sn-foot"><div class="sn-tools" hidden><div class="sn-theme" role="group" aria-label="Colour theme"><button type="button" data-theme-set="auto" aria-pressed="false" title="Auto theme">Auto</button><button type="button" data-theme-set="light" aria-pressed="false" title="Light theme">Light</button><button type="button" data-theme-set="sepia" aria-pressed="true" title="Sepia theme">Sepia</button><button type="button" data-theme-set="dark" aria-pressed="false" title="Dark theme">Dark</button></div><button type="button" class="sn-theme-cycle" aria-label="Colour theme" title="Colour theme"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 2a6 6 0 1 0 0 12A6 6 0 0 0 8 2Zm0 0v12"/></svg></button><div class="sn-zoom" role="group" aria-label="Zoom"><button type="button" data-zoom="-1" aria-label="Zoom out" title="Zoom out"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10"/></svg></button><button type="button" class="sn-zoom-val" data-zoom="0" aria-label="Reset zoom (100%)" title="Reset zoom">100%</button><button type="button" data-zoom="1" aria-label="Zoom in" title="Zoom in"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 8h10M8 3v10"/></svg></button></div></div><a class="sn-top" href="#top" title="Back to top"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg><span class="sn-top-l">Back to top</span></a></div>
+</div>
+</nav>
+<header class="hero">
+<div class="wrap">
+<p class="mark">Digital Electronics</p>
+<p class="kicker">Appendix J</p>
+<h1>Laboratory safety, records and evidence</h1>
+</div>
+<svg class="trace" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 18 H420 L440 6 H760 L780 18 H1200"/><circle cx="440" cy="6" r="3.5"/><circle cx="760" cy="6" r="3.5"/></svg>
+</header>
+<div class="page">
+<nav class="toc" aria-label="In this appendix"><details><summary>In this appendix</summary><ol><li><a href="#sec:apph-safety"><span class="num">J.1</span>Safe practice at the bench</a></li><li><a href="#sec:apph-record"><span class="num">J.2</span>The laboratory record</a></li><li><a href="#sec:apph-evidence"><span class="num">J.3</span>What counts as evidence</a></li></ol></details></nav>
+<main id="content" class="wrap" tabindex="-1">
+<section id="app:lab-practice">
+<p>Read this appendix once, before the first laboratory session. It collects three things that every laboratory of the book assumes and that the laboratory sections and workbooks therefore do not repeat: how to handle chips and boards without damaging them, what to write down about each run, and what a run does and does not show.</p>
+<section id="sec:apph-safety">
+<h2><span class="num">J.1</span>Safe practice at the bench</h2>
+<p>The laboratories of this book involve two kinds of hardware: an FPGA board connected to a computer, and, in the optional bench track of the eleventh chapter’s laboratory (<a href="../appendix-l/#sec:lab-core-phys" class="xref">Section L.11.1</a>), a CD4007UB transistor array wired on a breadboard and supplied at 5 V. This section covers only those. It is not a complete safety policy: mains wiring, high voltages and first aid are outside it. <em>The rules of your own laboratory take precedence</em>; where they differ from this section, follow them.</p>
+<p><strong>Electrostatic discharge.</strong>  Static charge from handling can destroy the thin gate oxide of a MOS input (<a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>). Datasheets state an ESD rating, 2000 V on the human-body model for the SN74HC04, and the same datasheet warns that the damage need not be total: a part may fail outright or only drift outside its specification [<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>]. Handle chips on a grounded surface. The same precaution applies to the FPGA board: all CMOS chips are sensitive to ESD, and modern integrated circuits, such as the board’s FPGA, are built from CMOS transistors [<a href="../references/#ref-harris2022riscv" class="cite">11</a>, p. 543.e16].</p>
+<p><strong>Absolute maximum ratings.</strong>  A datasheet’s absolute maximum ratings are limits that must never be exceeded, even briefly (<a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>); beyond them the part may be permanently damaged [<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>]. Read them before wiring a part. For the CD4007UB, a 5 V supply lies inside the recommended operating range of 3 – 18 V; the absolute maximum ratings allow a supply of −0.5 – 20 V, any input from −0.5 V to <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub><mo>+</mo><mtext mathvariant="normal">0.5 V</mtext></mrow></math>,</span> and a DC current of at most 10 mA into any one input [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>]. In practice, keep every input between the rails, as the laboratory asks.</p>
+<p><strong>Unused inputs.</strong>  An unconnected CMOS input floats: it may settle anywhere, turn on both transistors of the input stage, or pick up noise. Tie every unused input to <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math> or to ground, as the function requires (<a href="../chapter-11/#sec:datasheets" class="xref">Section 11.5.1</a>).</p>
+<p><strong>Clamp current and mixed supplies.</strong>  Where an input may be driven beyond the rails, a series resistor limits the current into its clamp diodes to the datasheet’s clamp-current rating, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>±</mi><mtext mathvariant="normal">20 mA</mtext></mrow></math> for the SN74HC04 [<a href="../references/#ref-ti2021sn74hc04" class="cite">37</a>]. Never connect a signal from the 5 V bench to an FPGA pin unless the pin is 5-V-tolerant: check each connection in its own direction with (<a href="../chapter-11/#eq:compatibility" class="xref">11.2</a>) and with the receiver’s voltage limit (<a href="../chapter-11/#sec:level-conversion" class="xref">Section 11.6</a>). The board’s pin limits are in its reference manual and in the appendix on the Nexys A7 board.</p>
+<p><strong>Latch-up.</strong>  Parasitic structures in every CMOS chip can form a low-resistance path from the supply to ground when current is injected into a pin, for example by driving an input beyond the rails. Once triggered, the path stays after the trigger has gone, until the power is removed, and the current through it can destroy the part [<a href="../references/#ref-johnson2015latchup" class="cite">21</a>]. Only removing the power clears latch-up [<a href="../references/#ref-johnson2015latchup" class="cite">21</a>, p. 2]: switch the supply off, and find the cause, such as an input driven beyond the rails, before switching on again. Staying within the absolute maximum ratings avoids latch-up [<a href="../references/#ref-johnson2015latchup" class="cite">21</a>].</p>
+<p><strong>Inputs of an unpowered chip.</strong>  The input rating above holds whether or not the chip is powered: with the supply off, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>V</mi><mrow><mi mathvariant="normal">D</mi><mi mathvariant="normal">D</mi></mrow></msub></math> is close to 0 V, so an input driven above about 0.5 V is outside the absolute maximum ratings [<a href="../references/#ref-ti2003cd4007ub" class="cite">3</a>]. Remove input signals before the supply, or switch both off together.</p>
+<p><strong>Before connecting power.</strong>  Go through this list each time:</p>
+<ul>
+<li><p>the power is off while you wire;</p></li>
+<li><p>the supply voltage lies within the rating of every device in the circuit;</p></li>
+<li><p>all circuits share a common ground;</p></li>
+<li><p>no unused input is left floating;</p></li>
+<li><p>the polarity of every LED and capacitor is checked before power-on.</p></li>
+</ul>
+</section>
+<section id="sec:apph-record">
+<h2><span class="num">J.2</span>The laboratory record</h2>
+<p>A result is worth only as much as the record that lets someone else repeat it. Keep one entry for every run that you report, including runs that were meant to fail, and write it at the time of the run, not afterwards. In a workbook the entry goes on the task page of the Student work section, and the test evidence of an open-ended problem uses the same fields. <a href="#tab:apph-record" class="xref">Table J.1</a> lists them.</p>
+<figure class="table" id="tab:apph-record"><figcaption><span class="num">Table J.1</span>The fields of a laboratory record entry.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+<table>
+<thead>
+<tr>
+<th style="text-align: left;">Field</th>
+<th style="text-align: left;">What to write</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2" style="text-align: left;"><em>Every run</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Sources</td>
+<td style="text-align: left;">The design and testbench files, and their version: the commit if the files are under version control, otherwise the file dates.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Tool</td>
+<td style="text-align: left;">The simulator and its version, as the tool prints it (for Icarus Verilog, <code>iverilog -V</code>).</td>
+</tr>
+<tr>
+<td style="text-align: left;">Command</td>
+<td style="text-align: left;">The compile and run commands exactly as typed.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Result</td>
+<td style="text-align: left;">The <code>TB RESULT</code> line copied exactly; if the run failed, also the first <code>CHECK FAIL</code> line. For a run meant to fail, say so.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Date and machine</td>
+<td style="text-align: left;">The date of the run and the computer and operating system used.</td>
+</tr>
+<tr>
+<td colspan="2" style="text-align: left;"><em>Hardware runs, in addition</em></td>
+</tr>
+<tr>
+<td style="text-align: left;">Board</td>
+<td style="text-align: left;">The board model, and which board if the laboratory has several.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Build tool</td>
+<td style="text-align: left;">The synthesis and implementation tool that made the bitstream, and its version.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Who and when</td>
+<td style="text-align: left;">The person who ran it and the date.</td>
+</tr>
+<tr>
+<td style="text-align: left;">Observation</td>
+<td style="text-align: left;">What was seen (LEDs, display, a measured value with its unit), and the sources and commit the board was programmed from.</td>
+</tr>
+</tbody>
+</table>
+</div>
+</figure><p>An entry belongs to the files as they were when the run was made. After any change to a design or a testbench, an earlier result says nothing about the new files: run again and make a new entry.</p>
+</section>
+<section id="sec:apph-evidence">
+<h2><span class="num">J.3</span>What counts as evidence</h2>
+<p>Evidence that a design works climbs the ladder of <a href="#fig:apph-ladder" class="xref">Figure J.1</a>. Each rung allows a stronger claim than the one below it, and no rung can be skipped by argument.</p>
+<figure class="figure" id="fig:apph-ladder"><div class="fig-art" data-fig="FIG-0154"><svg role="img" aria-hidden="true" focusable="false" style="max-width:474px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="296.342" height="164.946" viewBox="0 0 296.342 164.946">
+<path transform="matrix(1,0,0,-1,44.915,144.296)" d="M-38.26772-15.59055H38.267705V15.590529H-38.26772Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-38.26772-15.59055H38.267705V15.590529H-38.26772Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.946)" font-size="9.96264" font-family="Libertinus Sans, sans-serif"><tspan y="-18.344" x="18.429 23.470097 28.750296 33.33311 37.607084 40.19737 43.415304 46.00559 50.27956 55.07159 58.45889 61.049177 66.030498">Specification</tspan></text>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" d="M-38.26772 43.93718H38.267705V75.118259H-38.26772Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-38.26772 43.93718H38.267705V75.118259H-38.26772Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.94602)" font-size="9.96264" font-family="Libertinus Sans, sans-serif"><tspan y="-82.908" x="17.388 22.429097 26.942173 29.452759 32.581029 35.898588 40.172559 45.642049 50.224866 54.498838 59.510046 62.10033 67.47019">Self-checking</tspan><tspan y="-70.594" x="23.136 27.081206 29.671492 37.71134 43.06128 45.571866 50.363897 53.751195 56.34148 61.3228">simulation</tspan></text>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" d="M-38.26772 103.46445H38.267705V134.64553H-38.26772Z" fill="#f3f3f3"/>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" stroke-width=".79703" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M-38.26772 103.46445H38.267705V134.64553H-38.26772Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000019073487 164.94602)" font-size="9.96264" font-family="Libertinus Sans, sans-serif"><tspan y="-142.435" x="32.591 38.727987 43.709306 48.501337 51.95837">Board</tspan><tspan y="-130.121" x="20.98 25.961319 30.98249 34.927698 39.440774 43.12695 47.72969 52.52172 55.90902 58.499307 63.480627">observation</tspan></text>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 15.98904V40.41191"/>
+<path transform="matrix(0,-1,-1,-0,44.915,105.73865)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(0,-1,-1,-0,44.915,105.73865)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000019073487 164.946)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-52.546" x="10.789 13.554628 17.165089 19.667704 23.278164 26.043793 29.654253 33.95014 37.36932">reference</tspan><tspan y="-42.798" x="20.664 27.095879 31.136723 35.36088 38.97134">model</tspan></text>
+<path transform="matrix(1,0,0,-1,44.915,144.296)" stroke-width=".59778" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#000000" d="M0 75.51675V99.93918"/>
+<path transform="matrix(0,-1,-1,-0,44.915,46.211374)" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<path transform="matrix(0,-1,-1,-0,44.915,46.211374)" stroke-width=".59778" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#000000" d="M4.17657 0 .92728 1.31004 2.004 0 .92728-1.31004Z"/>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 .0000009536743 164.94602)" font-size="7.97011" font-family="Libertinus Sans, sans-serif"><tspan y="-112.979" x="5.13 8.286163 12.319039 16.61493 19.324767 23.700356 27.310816 30.46698 32.539209 35.69537 39.226129">synthesise,</tspan><tspan y="-103.23" x="12.989 17.157368 19.922997 23.90805 27.885136 30.714526 34.54815">program</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.946)" font-size="9.055599" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-30.12783" x="97.48597 104.37728 108.97752 112.373378 115.19872 120.63209 125.23233">Defines</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.946)" font-size="9.055599" font-family="Libertinus Sans, sans-serif"><tspan y="-30.12783" x="131.98567 138.5238 143.49533 147.85108 153.88211 156.96102 161.93254 168.99591 173.79538 177.89757 181.4836 183.83805 188.35678 196.19893 203.5068 208.36966 211.95568 217.99576 222.79524 230.27518 232.99185 236.07076 239.28549 244.14835 247.22725 255.15998 258.23887 262.5946 267.15864 269.44065 273.46134">whatthedesignmustdo(truthtable,</tspan><tspan y="-18.72751" x="97.48597 100.56487 102.91933 110.227199 112.58165 117.462619 121.98136 126.92571 131.58029 135.68248 140.654 145.00975 149.19344 151.54788 156.07569 160.93854 164.00838 166.72507 173.14548 178.03549 183.00702 190.07039 193.6564 196.73532 201.09105 205.97202 210.77149 215.12723 218.27857 226.03017 228.87363 233.40143 239.57735 242.65625 247.62778 254.69116 257.9059 262.76878 267.64976 272.1685">timing,behaviour).Thestandardfortherungs</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.946)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-7.255" x="98.456 102.76883 107.37755 111.79797 115.86871 119.93048 124.888889 129.72177 134.20496 140.23934 144.2473 148.38977 150.72103 155.4732 159.53498 164.36786 168.21443 175.25304 179.7721 187.30385 189.6351 192.68367 196.23436 200.29613 202.55565 205.3711">above;notevidencebyitself.</tspan></text>
+<text xml:space="preserve" transform="matrix(.9984988 0 -0 1.0015034 0 164.946)" font-size="8.952921" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-99.52338" x="98.60403 103.45651 108.88198 113.886669 121.147487">Shows</tspan></text>
+<text xml:space="preserve" transform="matrix(.9984988 0 -0 1.0015034 0 164.946)" font-size="8.952921" font-family="Libertinus Sans, sans-serif"><tspan y="-99.52338" x="127.889987 132.19635 136.66385 139.77053 143.88887 147.94455 155.16956 159.22524 164.05086 170.08515 176.54914 178.8769 181.9209 189.82634 192.87033 197.78549 204.83145 207.94709 212.00276 214.81397 218.86965 221.97632 226.032 230.85762 234.69841 241.74439 248.96938 253.50852 258.25358 262.30924 264.56538 269.52528 271.85307 279.66896 282.71296 287.6281">agreementwiththereferencemodel,inthe</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.946)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-88.386" x="98.456 101.56734 105.98776 112.46149 118.99798 123.31081 128.00023 132.68965 134.94918 137.28043 141.40496 146.15714 151.11556 153.44681 161.2655 164.8162 167.14745 174.38332 179.19826 181.45778 185.77062 188.81919 191.15044 195.63362 200.4665">rowsapplied,insimulation.</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.946)" font-size="9.055599" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-77.86516" x="97.48597 103.70717 108.36174 112.63598 117.76145 121.51047 126.86232">Record:</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.946)" font-size="9.055599" font-family="Libertinus Sans, sans-serif"><tspan y="-77.86516" x="133.5907 136.66962 141.64113">the</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.946)" font-size="7.91481" font-family="Source Code Pro, monospace"><tspan y="-77.098" x="150.182 154.9309 162.66367 167.41255 172.16144 176.91033 181.65921 186.4081">TBRESULT</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.946)" font-size="9.055599" font-family="Libertinus Sans, sans-serif"><tspan y="-77.86516" x="192.23714 194.51915 196.87361 201.75458 205.85675 210.80112 213.88002 218.85155 225.91492 229.50095 231.8554 239.16327 244.02613 246.30812 250.66387 253.74277 258.27058 260.96009 265.90446 268.2589 271.3378">line;thesimulator,its</tspan><tspan y="-66.464839" x="97.282 101.39324 105.49542 108.71017 112.29619 114.65064 119.178447 127.01153 131.36727 136.24823 144.00888 147.0878 152.05933 159.12268 163.00754 167.53534 174.84322 182.15108 186.50682 191.38779 196.18726 201.14067 204.21958 209.1911 216.24542 219.17038 221.52484 223.80686 227.90904 234.45624 238.81198 243.69295 251.4536 255.33847 259.86625 267.17414 274.482 276.83647 279.91535">versionandthecommand;thefilesandcommit;</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.946)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-54.523" x="98.456 101.50457 106.42712 113.474689 118.22687 122.539699 125.588268 129.56934">thedate.</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.94602)" font-size="9.055599" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-155.08496" x="97.48597 102.394107 107.8818 112.94388 120.287967">Shows</tspan></text>
+<text xml:space="preserve" transform="matrix(1.0099505 0 -0 .99014768 0 164.94602)" font-size="9.055599" font-family="Libertinus Sans, sans-serif"><tspan y="-155.08496" x="127.04087 130.11978 135.09131 142.14563 146.8002 150.90239 155.87392 160.22966 164.41333 166.76779 171.2956 176.15845 182.33437 185.92038 190.08597 194.18816 202.0303 206.5581 214.40026 218.92806 223.80902 230.86334 235.51793 240.04573 244.40148 247.55281 252.35228 257.29664 261.82444 269.6666 274.1944 279.07536">thebehaviourseenononeboard,onone</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.94602)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-142.269" x="98.456 103.20818 107.52101 110.56958 114.54169">date.</tspan></text>
+<text xml:space="preserve" transform="matrix(.9969955 0 -0 1.0030135 0 164.94602)" font-size="8.939441" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-130.5875" x="98.75271 104.89411 109.49792 113.71733 118.77706 122.46905 127.75226">Record:</tspan></text>
+<text xml:space="preserve" transform="matrix(.9969955 0 -0 1.0030135 0 164.94602)" font-size="8.939441" font-family="Libertinus Sans, sans-serif"><tspan y="-130.5875" x="134.50914 137.54854 142.4563 149.50058 154.09545 158.56517 162.86504 165.97597 170.71387 175.66632 178.70572 183.61348 190.6667 195.40459 199.70447 202.74388 206.70404 211.66544 218.11972 223.02748 230.4919 233.6654 237.96529 245.77835 248.10262 251.14203 256.10343 262.5577 267.46546 271.76533 277.80839 284.26268 288.56254">theboard,thedate,whoranit,whatwas</tspan></text>
+<text xml:space="preserve" transform="matrix(1 0 -0 1 0 164.94602)" font-size="8.96638" font-family="Libertinus Sans, sans-serif"><tspan y="-119.694" x="98.456 102.93919 107.45825 111.00894 115.07071 118.388278 122.459018 126.58355 131.33573">observed.</tspan></text>
+</svg>
+</div><figcaption><span class="num">Figure J.1</span>The evidence ladder. The specification defines what is required; a self-checking simulation shows agreement with a model built from it; only an observation on a board shows hardware behaviour. Each rung needs its own record.</figcaption></figure><p><strong>The meaning of a pass.</strong>  A self-checking testbench (<a href="../chapter-04/#def:self-checking" class="xref">Definition 4.6</a>) prints a line <code>CHECK FAIL</code> for each mismatch and ends with one summary line. <code>TB RESULT: PASS (8 checks)</code> means that the files compiled, the simulation ran to its end, and eight comparisons with the reference model found no mismatch. It means no more than <a href="../chapter-04/#pri:pass" class="xref">Principle 4.13</a> allows: agreement in the rows that were applied, in simulation. Compare the number of checks with the number of rows: a design with three inputs has <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><msup><mn>2</mn><mn>3</mn></msup><mo>=</mo><mn>8</mn></mrow></math>,</span> and a pass with fewer checks is not an exhaustive test.</p>
+<p><strong>A testbench that can fail.</strong>  A testbench that has never failed has not shown that it can. Some testbenches are supplied deliberately incomplete and report <code>TB RESULT: FAIL</code> until you complete them, as in the second chapter’s laboratory (<a href="../appendix-l/#sec:lab-core-vent" class="xref">Section L.2.1</a>), where every check fails until your prediction is written in. Many laboratories also have a “break it” step: plant one fault, predict which checks fail, and confirm that the testbench reports them. Do it even where a laboratory does not ask, and record that run too; it is the evidence that the testbench can detect a fault (<a href="../chapter-04/#def:mutant" class="xref">Definition 4.14</a>).</p>
+<p><strong>A testbench that agrees with itself.</strong>  Expected values must come from the specification, never from the design. A testbench that copies the design’s expressions, or computes the next expected count from the counter’s own output, repeats the mistakes it should catch and does not report them (<a href="../chapter-08/#sec:sv-counters" class="xref">Section 8.7</a>). The reference model holds its own copy of any state and is updated only from the inputs.</p>
+<p><strong>What may be claimed.</strong>  Claim exactly what the record supports.</p>
+<ul>
+<li><p>With a passing run and its record: “the design passed <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>n</mi></math> checks against the reference model in simulation”, with the simulator and date.</p></li>
+<li><p>With a recorded “break it” run: “the testbench detected the planted fault”.</p></li>
+<li><p>With a board observation and its record: “on this board, on this date, the design was observed to …”, followed by what was seen.</p></li>
+</ul>
+<p>Do not claim that a design “works” or “works on the FPGA” from a simulation alone; that it was “fully tested” when the test was not exhaustive; or that a value copied from the book, a classmate or an earlier version of your files was observed by you. If no board was available, say so: a statement that no board test was made is a correct record, and an invented one is not. This book follows the same rule: it prints an expected output only where one was observed, and a board result only where the board, the date and the person who ran it were recorded.</p>
+</section>
+</section>
+
+</main>
+</div>
+<nav class="pager wrap" aria-label="Previous and next">
+<a class="prev" rel="prev" href="../appendix-i/"><span>Previous</span>Appendix I. Further topics: memory and physical implementation</a><a class="next" rel="next" href="../appendix-k/"><span>Next</span>Appendix K. Code and verification catalogue</a>
+</nav>
+<footer class="foot wrap">
+<ul class="foot-links"><li><a href="../../">Book homepage</a></li><li><a href="../">Contents</a></li><li><a class="dl dl-pending" href="../../#downloads">Download the complete PDF <span class="dl-note">(the PDF follows with the release)</span></a></li></ul>
+<div class="foot-fine">
+<p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
+<p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
+<p>Online reader, build <code>47f0515</code>.</p>
+</div>
+</footer>
+</body>
+</html>
