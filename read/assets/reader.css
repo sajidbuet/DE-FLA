@@ -269,6 +269,79 @@ main { padding: clamp(26px, 4vw, 46px) 0 2rem; }
   html.sn-collapsed .sn-top { margin: 0; padding: 0; }
 }
 
+/* ---- one section at a time (sections.js) -------------------------------------------------
+   html.sv: the view is on; html.sv-in: a section, not the chapter opening, is shown; html.sv-wait: the address names
+   a place and the script has not found it yet. Without scripting none of the classes exist. */
+.secbar, .secpager { display: none; }
+html.sv-js .secbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.4rem 1rem;
+  margin-top: 1rem; padding-bottom: 0.7rem; border-bottom: 1px solid var(--edge); font: 600 14px/1.3 var(--sans); color: var(--slate); }
+.sb-where { margin: 0; font-variant-numeric: tabular-nums; }
+.sb-view { display: flex; margin-left: auto; }
+.sb-view button { min-height: 44px; padding: 0 0.8rem; font: inherit; color: var(--heading); background: var(--card);
+  border: 1px solid var(--edge); cursor: pointer; }
+.sb-view button:first-child { border-radius: var(--site-rad) 0 0 var(--site-rad); }
+.sb-view button:last-child { border-radius: 0 var(--site-rad) var(--site-rad) 0; margin-left: -1px; }
+.sb-view button:hover { border-color: var(--sea); color: var(--sea-dark); }
+.sb-view button[aria-pressed="true"] { position: relative; background: var(--navy); color: var(--gold); border-color: var(--navy); }
+html.sv-wait :is(#content, .secpager) { visibility: hidden; }
+html.sv-wait #content > section > section[id], html.sv-in #content > :not(section),
+html.sv-in #content > section[id]:not(.footnotes) > :not(section[id]) { display: none; }
+html.sv .secpager { display: grid; }
+html.sv .pager:not(.secpager) { display: none; }
+html.sv-in .hero .wrap { padding: 1.1rem 0 0.9rem; }
+html.sv-in .hero :is(.mark, .kicker) { margin-bottom: 0.3rem; }
+html.sv-in .hero .mark { display: none; }
+html.sv-in .hero h1 { font-size: clamp(22px, 2.6vw, 30px); letter-spacing: -0.02em; }
+html.sv-in #content { padding-top: 0.4rem; }
+html.sv-in #content > section > section[id] > h2:first-child { margin-top: 0.6em; padding-top: 0; border-top: 0; }
+:is(main h2, .hero h1)[tabindex="-1"]:focus { outline: none; }
+
+/* ---- search of the whole book (search.js) ------------------------------------------------ */
+.srch-open { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; min-height: 44px; padding: 0 0.75rem; cursor: pointer;
+  font: 500 15px/1.3 var(--sans); color: var(--site-ivory); background: transparent; border: var(--site-stroke) solid var(--site-on-dark-line); border-radius: var(--site-rad); }
+.srch-open[hidden] { display: none; }
+.srch-open:hover { border-color: var(--site-ivory); }
+.srch-open path { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+@media (min-width: 1200px) {
+  .has-sidenav .bar .srch-open { display: none; }
+  .sn-search { flex: none; justify-content: flex-start; margin: 0.8rem 1.1rem 0; color: var(--slate); background: var(--card); border: 1px solid var(--edge); }
+  .sn-search:hover { color: var(--sea-dark); border-color: var(--sea); }
+  html.sn-collapsed .sn-search { justify-content: center; margin: 8px auto 0; width: 44px; padding: 0; }
+  html.sn-collapsed .sn-search span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+.srch { width: min(46rem, 100vw - 2rem); max-width: none; height: min(44rem, 100dvh - 4rem); max-height: none; margin: 2rem auto auto; padding: 0;
+  color: var(--ink); background: var(--bg); border: 1px solid var(--edge); border-top: 4px solid var(--gold); font: 16px/1.45 var(--sans); overflow: hidden; }
+.srch[open] { display: flex; flex-direction: column; }
+.srch::backdrop { background: rgba(6, 24, 48, .6); }
+.sr-form { display: flex; gap: 0.6rem; padding: 0.9rem 1rem 0.5rem; }
+.sr-form input { flex: 1; min-width: 0; min-height: 48px; padding: 0 0.8rem; font: 500 18px var(--sans); color: var(--ink); background: var(--card);
+  border: var(--site-stroke) solid var(--link); border-radius: var(--site-rad); }
+.srch button { min-height: 44px; padding: 0 0.9rem; font: 600 15px var(--sans); color: var(--heading); background: var(--card); border: 1px solid var(--edge);
+  border-radius: var(--site-rad); cursor: pointer; }
+.srch button:hover { border-color: var(--sea); color: var(--sea-dark); }
+.srch button[hidden] { display: none; }
+.sr-status { margin: 0; padding: 0 1rem 0.6rem; font-size: 14px; color: var(--slate); border-bottom: 1px solid var(--edge); }
+.sr-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+.sr-list { list-style: none; margin: 0; padding: 0; }
+.sr-list li { margin: 0; border-bottom: 1px solid var(--rule-soft); }
+.sr-list a { display: block; padding: 0.7rem 1rem; color: var(--ink); text-decoration: none; }
+.sr-list a:hover, .sr-list a:focus { background: var(--pale); }
+.sr-list a:focus-visible { outline-offset: -3px; }
+.sr-list span { overflow-wrap: anywhere; }
+.sr-head { display: block; font-weight: 700; color: var(--heading); }
+.sr-kind { margin-right: 0.55em; color: var(--sea); }
+.sr-text { display: block; margin: 0.15rem 0; font-size: 15px; }
+.sr-place { display: block; font-size: 13.5px; color: var(--slate); }
+.srch mark { background: var(--hl-row); color: inherit; }
+.sr-more { display: block; margin: 0.9rem auto 1.2rem; }
+::highlight(reader-find) { background: var(--site-gold); color: var(--site-night); }
+@media (max-width: 640px) {
+  .srch { width: 100vw; height: 100dvh; margin: 0; border-width: 4px 0 0; }
+  .bar .srch-open { padding: 0; width: 44px; }
+  .bar .srch-open span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+@media print { .secbar, .secpager, .srch, .srch-open { display: none !important; } }
+
 /* ---- text ------------------------------------------------------------------------- */
 main p, main li, main dd { hyphens: auto; -webkit-hyphens: auto; }
 main p { margin: 0.9em 0; }

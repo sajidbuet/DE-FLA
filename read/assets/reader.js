@@ -127,8 +127,10 @@
     });
     var current = null;
     var update = function () {
-      var line = window.innerHeight * 0.3, found = null;
-      targets.forEach(function (t) { if (t.el.getBoundingClientRect().top <= line) found = t.id; });
+      var line = window.innerHeight * 0.3, found = null, one = window.ReaderSections;
+      /* One section at a time (sections.js): the section shown; otherwise the last one above the line. */
+      if (one && one.active()) found = links[one.current()] ? one.current() : null;
+      else targets.forEach(function (t) { if (t.el.getBoundingClientRect().top <= line) found = t.id; });
       if (found === current) return;
       if (current) links[current].forEach(function (a) { a.removeAttribute("aria-current"); });
       current = found;
@@ -141,6 +143,7 @@
     };
     var obs = new IntersectionObserver(update, { rootMargin: "0px 0px -70% 0px" });
     targets.forEach(function (t) { obs.observe(t.el); });
+    doc.addEventListener("reader:part", update);
     update();
   }
 
