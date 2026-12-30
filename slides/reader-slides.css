@@ -1,0 +1,17 @@
+/* The way from the reader to the slides and back (reader-slides.js), on the reader's own tokens.
+   Copyright (c) 2026 Sajid Muhaimin Choudhury. All rights reserved. */
+.sn-present { flex: none; display: flex; align-items: center; gap: 0.6rem; min-height: 44px; margin: 0.6rem 1.1rem 0; padding: 0.35rem 0.75rem; color: var(--bg); background: var(--link); border-radius: var(--site-rad); text-decoration: none; }
+.sn-present:hover { text-decoration: none; filter: brightness(1.12); }
+.sn-present .pr-t, .sn-present b, .sn-present small { display: block; }
+.sn-present b { font: 700 14px/1.3 var(--sans); } .sn-present small { font: 400 13px/1.3 var(--sans); }
+html.sn-collapsed .sn-present { width: 44px; margin: 6px auto 0; padding: 0; justify-content: center; }
+html.sn-collapsed .sn-present .pr-t { display: none; }
+.bar-in .bar-link.bar-present { display: inline-flex; align-items: center; gap: 0.4rem; } .bar-present small { display: none; } .bar-present b { font-weight: 600; }
+:is(.sn-present, .bar-present, .to-slide) svg { flex: none; }
+:is(.sn-present, .bar-present, .to-slide) svg path { fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+@media (min-width: 1200px) { .has-sidenav .bar-in .bar-link.bar-present { display: none; } }
+.to-slide { position: fixed; right: 14px; bottom: 14px; z-index: 30; display: flex; align-items: center; gap: 0.5rem; min-height: 48px; padding: 0 1rem; font: 700 16px/1.2 var(--sans); color: var(--navy); background: var(--gold); border: 0; border-radius: var(--site-rad); box-shadow: var(--site-raise) var(--navy); cursor: pointer; }
+.slide-here { animation: slide-here 2.6s ease-out; }
+@keyframes slide-here { 0%, 55% { outline: 3px solid var(--gold); outline-offset: 8px; } 100% { outline: 3px solid transparent; outline-offset: 8px; } }
+@media (prefers-reduced-motion: reduce) { .slide-here { animation-timing-function: step-end; } }
+@media print { .sn-present, .bar-in .bar-link.bar-present, .to-slide { display: none; } }
