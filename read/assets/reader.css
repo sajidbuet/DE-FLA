@@ -466,6 +466,10 @@ table math { font-size: 1.05em; }
 math { font-family: "Libertinus Math", math; }
 math[display="block"] { display: block math; overflow-x: auto; overflow-y: hidden; padding: 0.2em 0; }
 main p > math[display="block"] { margin: 0.8em 0; }
+/* complement bars: a line over the whole expression (build_reader.py not_bars) */
+.nbar { border-top: 0.06em solid; padding-top: 0.13em; margin: 0 0.045em; }
+.nbar:has(.nbar) { padding-top: 0.2em; }
+.nbar > mo:last-child { font-size: 0; }   /* read aloud, but not drawn */
 .code-wrap { position: relative; }
 pre { font: 15.5px/1.5 var(--mono); background: var(--pale); color: var(--code-ink); padding: 1rem 1.2rem; margin: 0; overflow-x: auto; tab-size: 4; border-left: 4px solid var(--edge); }
 pre code { font: inherit; background: none; padding: 0; overflow-wrap: normal; }

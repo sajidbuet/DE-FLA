@@ -279,7 +279,7 @@
 </figure></section>
 <section id="sec:appd-signals">
 <h2><span class="num">D.4</span>Control signals</h2>
-<p><a href="#tab:appd-signals" class="xref">Table D.4</a> lists the twelve control signals by role (<a href="../chapter-12/#sec:sap-bus-detail" class="xref">Sections 12.7</a> and <a href="../chapter-12/#sec:sap-control-words" class="xref">12.8</a>). The book writes each in the asserted sense; the model’s signals have the lower-case names of the second column and are active high. Malvino and Brown pack the twelve into a 12-bit word, bit 11 first, in the order <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>C</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>E</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>A</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>A</mi></msub><mspace width="0.167em"></mspace><msub><mi>S</mi><mi>U</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>U</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>B</mi></msub><mspace width="0.167em"></mspace><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>O</mi></msub></mrow></math> in which the seven signals with an overbar are active low [<a href="../references/#ref-malvino1993digital" class="cite">24</a>, p. 141].</p>
+<p><a href="#tab:appd-signals" class="xref">Table D.4</a> lists the twelve control signals by role (<a href="../chapter-12/#sec:sap-bus-detail" class="xref">Sections 12.7</a> and <a href="../chapter-12/#sec:sap-control-words" class="xref">12.8</a>). The book writes each in the asserted sense; the model’s signals have the lower-case names of the second column and are active high. Malvino and Brown pack the twelve into a 12-bit word, bit 11 first, in the order <math xmlns="http://www.w3.org/1998/Math/MathML" display="block"><mrow><msub><mi>C</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>P</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>E</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>A</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>A</mi></msub><mspace width="0.167em"></mspace><msub><mi>S</mi><mi>U</mi></msub><mspace width="0.167em"></mspace><msub><mi>E</mi><mi>U</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>B</mi></msub><mspace width="0.167em"></mspace><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>O</mi></msub></mrow></math> in which the seven signals with an overbar are active low [<a href="../references/#ref-malvino1993digital" class="cite">24</a>, p. 141].</p>
 <figure class="table" id="tab:appd-signals"><figcaption><span class="num">Table D.4</span>The control signals of SAP-1, grouped by role, with their bit and polarity in Malvino and Brown’s packed word (<a href="../chapter-12/#fig:sap-con" class="xref">Figure 12.9</a>). In the packed word only, an overbar marks an active-low signal: it is 0 when the signal is asserted.</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
 <table>
 <thead>
@@ -321,7 +321,7 @@
 <td style="text-align: left;">memory</td>
 <td style="text-align: left;">drives the addressed word</td>
 <td style="text-align: left;">8</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>E</mi><mi>I</mi></msub></math></td>
@@ -329,7 +329,7 @@
 <td style="text-align: left;">IR</td>
 <td style="text-align: left;">drives <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>i</mi><mi>r</mi><mrow><mo stretchy="true" form="prefix">[</mo><mn>3</mn><mo>:</mo><mn>0</mn><mo stretchy="true" form="postfix">]</mo></mrow></mrow></math></td>
 <td style="text-align: left;">6</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>E</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>E</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>E</mi><mi>A</mi></msub></math></td>
@@ -356,7 +356,7 @@
 <td style="text-align: left;">MAR</td>
 <td style="text-align: left;">loads the low four bits of the bus</td>
 <td style="text-align: left;">9</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>L</mi><mi>I</mi></msub></math></td>
@@ -364,7 +364,7 @@
 <td style="text-align: left;">IR</td>
 <td style="text-align: left;">loads from the bus</td>
 <td style="text-align: left;">7</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>I</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>L</mi><mi>A</mi></msub></math></td>
@@ -372,7 +372,7 @@
 <td style="text-align: left;">accumulator</td>
 <td style="text-align: left;">loads from the bus</td>
 <td style="text-align: left;">5</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>A</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>A</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>L</mi><mi>B</mi></msub></math></td>
@@ -380,7 +380,7 @@
 <td style="text-align: left;">B register</td>
 <td style="text-align: left;">loads from the bus</td>
 <td style="text-align: left;">1</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>B</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>B</mi></msub></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>L</mi><mi>O</mi></msub></math></td>
@@ -388,7 +388,7 @@
 <td style="text-align: left;">output register</td>
 <td style="text-align: left;">loads from the bus</td>
 <td style="text-align: left;">0</td>
-<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>O</mi></msub></math></td>
+<td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>O</mi></msub></math></td>
 </tr>
 <tr>
 <td colspan="6" style="text-align: left;"><em>arithmetic</em></td>
@@ -397,7 +397,7 @@
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mi>U</mi></msub></math></td>
 <td style="text-align: left;"><code>su</code></td>
 <td style="text-align: left;">adder–subtractor</td>
-<td style="text-align: left;">selects <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>−</mo><mi>B</mi></mrow></math>,</span> formed as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;">selects <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>−</mo><mi>B</mi></mrow></math>,</span> formed as <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math></td>
 <td style="text-align: left;">3</td>
 <td style="text-align: center;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>S</mi><mi>U</mi></msub></math></td>
 </tr>
@@ -463,7 +463,7 @@
 <h2><span class="num">D.6</span>The book’s notation and the SAP literature</h2>
 <p>The machine is Malvino and Brown’s [<a href="../references/#ref-malvino1993digital" class="cite">24</a>]; some of the notation is the book’s own. When reading the source, or a tool that follows it, keep these differences in mind.</p>
 <ul>
-<li><p><em>Asserted sense.</em> The book names a signal by what it does when asserted and writes a control word as the set of asserted signals. The source packs the twelve signals into a word in which seven are active low (<a href="#tab:appd-signals" class="xref">Table D.4</a>), and writes the memory enable as one active-low name, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>𝐶</mi><mi>𝐸</mi></mrow><mo accent="true">¯</mo></mover></math> [<a href="../references/#ref-malvino1993digital" class="cite">24</a>, p. 141]; the book writes it <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>E</mi></msub></math>,</span> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub></math> only in the packed word. A packed word with nothing asserted is therefore not zero (<a href="../chapter-12/#wex:sap-conword" class="xref">Worked Example 12.6</a>).</p></li>
+<li><p><em>Asserted sense.</em> The book names a signal by what it does when asserted and writes a control word as the set of asserted signals. The source packs the twelve signals into a word in which seven are active low (<a href="#tab:appd-signals" class="xref">Table D.4</a>), and writes the memory enable as one active-low name, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mrow><mi>𝐶</mi><mi>𝐸</mi></mrow><mo accent="true">¯</mo></mover></math> [<a href="../references/#ref-malvino1993digital" class="cite">24</a>, p. 141]; the book writes it <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>C</mi><mi>E</mi></msub></math>,</span> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>C</mi><mo accent="true">¯</mo></mover><mi>E</mi></msub></math> only in the packed word. A packed word with nothing asserted is therefore not zero (<a href="../chapter-12/#wex:sap-conword" class="xref">Worked Example 12.6</a>).</p></li>
 <li><p><em>Hexadecimal.</em> SAP-1 literature writes addresses and bytes with a suffix H (5H, 2DH); this book writes <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mn mathvariant="normal">5</mn><mn>16</mn></msub></math> and <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mrow><mn mathvariant="normal">2</mn><mi mathvariant="normal">D</mi></mrow><mn>16</mn></msub></math>.</span></p></li>
 <li><p><em>The model’s names.</em> In SystemVerilog every control signal is active high and named in lower case (<code>cp</code>, <code>lm</code>, <code>ce</code>, …; <a href="#tab:appd-signals" class="xref">Table D.4</a>). The debug output <code>con</code> lists them in the packing order but without the source’s polarities (<a href="../chapter-12/#sec:sap-rtl" class="xref">Section 12.12</a>).</p></li>
 <li><p><em>Machine cycle.</em> In the source a <em>machine cycle</em> is all six T-states, and in SAP-1 the instruction cycle equals the machine cycle [<a href="../references/#ref-malvino1993digital" class="cite">24</a>, p. 151]. A machine cycle is six clock cycles, not one.</p></li>
@@ -485,7 +485,7 @@
 <div class="foot-fine">
 <p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
 <p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
-<p>Online reader, build <code>a8f78e8</code>.</p>
+<p>Online reader, build <code>5384493</code>.</p>
 </div>
 </footer>
 </body>

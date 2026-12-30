@@ -849,7 +849,7 @@
 </figure></section>
 <section id="sec:appb-gates">
 <h2><span class="num">B.3</span>Gates</h2>
-<p><a href="#fig:appb-gate-card" class="xref">Figure B.1</a> shows the seven basic gates with their truth tables (<a href="../chapter-02/#tab:not-and-or" class="xref">Tables 2.2</a> and <a href="../chapter-02/#tab:more-gates" class="xref">2.4</a>). AND and OR extend to any number of inputs; an XOR of several inputs is <span class="sans-serif">1</span> when an odd number of them are <span class="sans-serif">1</span>. In an expression, complement is applied first, then AND, then XOR, then OR; parentheses override this order and are used whenever XOR is mixed with AND or OR. XNOR is written <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math> in this book.</p>
+<p><a href="#fig:appb-gate-card" class="xref">Figure B.1</a> shows the seven basic gates with their truth tables (<a href="../chapter-02/#tab:not-and-or" class="xref">Tables 2.2</a> and <a href="../chapter-02/#tab:more-gates" class="xref">2.4</a>). AND and OR extend to any number of inputs; an XOR of several inputs is <span class="sans-serif">1</span> when an odd number of them are <span class="sans-serif">1</span>. In an expression, complement is applied first, then AND, then XOR, then OR; parentheses override this order and are used whenever XOR is mixed with AND or OR. XNOR is written <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math> in this book.</p>
 <figure class="figure" id="fig:appb-gate-card"><div class="fig-art" data-fig="FIG-0155"><svg role="img" aria-hidden="true" focusable="false" style="max-width:586px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="366.122" height="241.398" viewBox="0 0 366.122 241.398">
 <path transform="matrix(1,0,0,-1,-1.191,1.6439972)" stroke-width=".29889" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="#a9a9a9" d="M143.14962-1.99254V-111.3933C143.14962-112.49376 144.04169-113.38583 145.14214-113.38583H223.36179C224.46225-113.38583 225.35431-112.49376 225.35431-111.3933V-1.99254C225.35431-.89207 224.46225 0 223.36179 0H145.14214C144.04169 0 143.14962-.89207 143.14962-1.99254ZM225.35431-113.38583"/>
 <text xml:space="preserve" transform="matrix(1 0 -0 1 0 241.39801)" font-size="8.96638" font-family="Libertinus Sans, sans-serif" font-weight="bold"><tspan y="-226.919" x="173.153 179.43843 186.14528">AND</tspan></text>
@@ -1098,8 +1098,8 @@
 </tr>
 <tr>
 <td style="text-align: left;">Complement</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>0</mn></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn><mo>⇔</mo><mi>A</mi><mo>=</mo><mn>1</mn></mrow></math></td>
 </tr>
 <tr>
 <td style="text-align: left;">AND and OR</td>
@@ -1129,8 +1129,8 @@
 </tr>
 <tr>
 <td style="text-align: left;">Complement law</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⋅</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>0</mn></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>=</mo><mn>1</mn></mrow></math></td>
 </tr>
 <tr>
 <td style="text-align: left;">Identity</td>
@@ -1154,39 +1154,39 @@
 </tr>
 <tr>
 <td style="text-align: left;">Consensus</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi><mo>+</mo><mi>B</mi><mi>C</mi><mo>=</mo><mi>A</mi><mi>B</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi><mo>+</mo><mi>B</mi><mi>C</mi><mo>=</mo><mi>A</mi><mi>B</mi><mo>+</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
 </tr>
 <tr>
 <td style="text-align: left;"></td>
 <td style="text-align: left;"></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mspace width="1.0em"></mspace><mrow></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mspace width="1.0em"></mspace><mrow></mrow><mo>=</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math></td>
 </tr>
 <tr>
 <td colspan="3" style="text-align: left;"><em>Merge two terms into one</em></td>
 </tr>
 <tr>
 <td style="text-align: left;">Combining</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mi>A</mi><mover><mi>B</mi><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mi>B</mi><mo>+</mo><mi>A</mi><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mrow><mo stretchy="true" form="prefix">(</mo><mi>A</mi><mo>+</mo><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi></mrow></math></td>
 </tr>
 <tr>
 <td style="text-align: left;">Redundant literal</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mi>B</mi><mo>=</mo><mi>A</mi><mo>+</mo><mi>B</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mrow><mo stretchy="true" form="prefix">(</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mi>B</mi><mo stretchy="true" form="postfix">)</mo></mrow><mo>=</mo><mi>A</mi><mi>B</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mi>B</mi><mo>=</mo><mi>A</mi><mo>+</mo><mi>B</mi></mrow></math></td>
 </tr>
 <tr>
 <td colspan="3" style="text-align: left;"><em>Move a complement</em></td>
 </tr>
 <tr>
 <td style="text-align: left;">Involution</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover class="nbar"><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo accent="true">¯</mo></mover><mo>=</mo><mi>A</mi></mrow></math></td>
 <td style="text-align: left;">(its own dual)</td>
 </tr>
 <tr>
 <td style="text-align: left;">De Morgan</td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover><mi>A</mi><mo accent="true">¯</mo></mover><mspace width="0.167em"></mspace><mover><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover class="nbar"><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mo>+</mo><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mover class="nbar"><mrow><mi>A</mi><mo>+</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover><mo>=</mo><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover><mspace width="0.167em"></mspace><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover></mrow></math></td>
 </tr>
 </tbody>
 </table>
@@ -1323,7 +1323,7 @@
 <p>For an <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>-bit result <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> of the adder–subtractor (<a href="../chapter-06/#def:nzcv" class="xref">Definition 6.4</a>): N (upright, unlike the width <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>N</mi></math>)</span> is the MSB of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math>;</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Z</mi><mo>=</mo><mn>1</mn></mrow></math> when every bit of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>y</mi></math> is 0; C is the carry-out <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>c</mi><mi>N</mi></msub></math>;</span> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> when the result is wrong as a two’s-complement value.</p>
 <ul>
 <li><p>After an addition, <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means that the unsigned result is wrong (it has wrapped). <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> exactly when the two operands have the same MSB and the MSB of the result differs from it (<a href="../chapter-06/#thm:overflow-rule" class="xref">Theorem 6.6</a>).</p></li>
-<li><p>After a subtraction <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>+</mo><mover><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means “no borrow”: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math> as unsigned values. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> exactly when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> have different MSBs and the MSB of the result differs from that of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> (<a href="../chapter-06/#sec:overflow-hw" class="xref">Section 6.5.4</a>).</p></li>
+<li><p>After a subtraction <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>+</mo><mover class="nbar"><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math> means “no borrow”: <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math> as unsigned values. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>V</mi><mo>=</mo><mn>1</mn></mrow></math> exactly when <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> and <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>b</mi></math> have different MSBs and the MSB of the result differs from that of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>a</mi></math> (<a href="../chapter-06/#sec:overflow-hw" class="xref">Section 6.5.4</a>).</p></li>
 </ul>
 <figure class="table" id="tab:appb-carry"><figcaption><span class="num">Table B.11</span>Carry-out and signed overflow are independent: four 4-bit additions (<a href="../chapter-06/#tab:carry-overflow" class="xref">Table 6.2</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
 <table>
@@ -1368,7 +1368,7 @@
 </tbody>
 </table>
 </div>
-</figure><figure class="table" id="tab:appb-compare"><figcaption><span class="num">Table B.12</span>Comparisons from the signals of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>−</mo><mi>b</mi><mo>=</mo><mi>a</mi><mo>+</mo><mover><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math> (<a href="../chapter-06/#thm:compare" class="xref">Theorem 6.8</a>), the ALU outputs that carry them and the conditional branches they decide (<a href="../chapter-06/#tab:branches" class="xref">Table 6.3</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
+</figure><figure class="table" id="tab:appb-compare"><figcaption><span class="num">Table B.12</span>Comparisons from the signals of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>−</mo><mi>b</mi><mo>=</mo><mi>a</mi><mo>+</mo><mover class="nbar"><mi>b</mi><mo accent="true">¯</mo></mover><mo>+</mo><mn>1</mn></mrow></math> (<a href="../chapter-06/#thm:compare" class="xref">Theorem 6.8</a>), the ALU outputs that carry them and the conditional branches they decide (<a href="../chapter-06/#tab:branches" class="xref">Table 6.3</a>).</figcaption><div class="table-wrap" tabindex="0" role="region" aria-label="Table (scrolls horizontally)">
 <table>
 <thead>
 <tr>
@@ -1388,7 +1388,7 @@
 <tr>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≠</mo><mi>b</mi></mrow></math></td>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>Z</mi><mo>=</mo><mn>0</mn></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚣𝚎𝚛𝚘</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚣𝚎𝚛𝚘</mtext><mo accent="true">¯</mo></mover></math></td>
 <td style="text-align: left;">if not equal</td>
 </tr>
 <tr>
@@ -1400,7 +1400,7 @@
 <tr>
 <td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math>,</span> signed</td>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>N</mi><mo>⊕</mo><mi>V</mi><mo>=</mo><mn>0</mn></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚕𝚝</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚕𝚝</mtext><mo accent="true">¯</mo></mover></math></td>
 <td style="text-align: left;">if greater or equal, signed</td>
 </tr>
 <tr>
@@ -1412,7 +1412,7 @@
 <tr>
 <td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>a</mi><mo>≥</mo><mi>b</mi></mrow></math>,</span> unsigned</td>
 <td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>C</mi><mo>=</mo><mn>1</mn></mrow></math></td>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚕𝚝𝚞</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚕𝚝𝚞</mtext><mo accent="true">¯</mo></mover></math></td>
 <td style="text-align: left;">if greater or equal, unsigned</td>
 </tr>
 </tbody>
@@ -1432,7 +1432,7 @@
 <div class="foot-fine">
 <p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
 <p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
-<p>Online reader, build <code>a8f78e8</code>.</p>
+<p>Online reader, build <code>5384493</code>.</p>
 </div>
 </footer>
 </body>

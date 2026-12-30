@@ -218,7 +218,7 @@
 </thead>
 <tbody>
 <tr>
-<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mi>A</mi><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mi>A</mi><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mrow><mi>A</mi><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math></td>
 <td style="text-align: left;">Complement (NOT) of <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>A</mi></math>.</span> A bar over a group complements the whole group.</td>
 <td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Section 2.2</a></td>
 </tr>
@@ -238,12 +238,12 @@
 <td style="text-align: left;"><a href="../chapter-02/#sec:more-gates" class="xref">Section 2.4</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⊙</mo><mi>B</mi></mrow></math></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mrow><mi>A</mi><mo>⊕</mo><mi>B</mi></mrow><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>⊙</mo><mi>B</mi></mrow></math></td>
 <td style="text-align: left;">Exclusive NOR: for two inputs, 1 when the inputs are equal; a reduction XNOR complements the parity of the whole vector. This book writes it as the complement of XOR; the symbol <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>⊙</mi></math> is an alternative found elsewhere.</td>
 <td style="text-align: left;"><a href="../chapter-02/#sec:more-gates" class="xref">Section 2.4</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover><mi>B</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mover class="nbar"><mi>B</mi><mo accent="true">¯</mo></mover><mi>C</mi></mrow></math></td>
 <td style="text-align: left;">Order of operations: complement first, then AND, then XOR, then OR; parentheses override it. <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mi>B</mi><mi>C</mi></mrow></math> means <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>A</mi><mo>+</mo><mrow><mo stretchy="true" form="prefix">(</mo><mi>B</mi><mi>C</mi><mo stretchy="true" form="postfix">)</mo></mrow></mrow></math>.</span></td>
 <td style="text-align: left;"><a href="../chapter-02/#sec:not-and-or" class="xref">Sections 2.2</a> and <a href="../chapter-02/#sec:more-gates" class="xref">2.4</a></td>
 </tr>
@@ -283,8 +283,8 @@
 <td style="text-align: left;"><a href="../chapter-04/#sec:xz" class="xref">Section 4.8</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mi>x</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mover><mi>x</mi><mo accent="true">¯</mo></mover></msub></math></td>
-<td style="text-align: left;">Cofactors of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> on <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>:</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math> set to 1 and to 0, so that <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>f</mi><mo>=</mo><mover><mi>x</mi><mo accent="true">¯</mo></mover><msub><mi>f</mi><mover><mi>x</mi><mo accent="true">¯</mo></mover></msub><mo>+</mo><mi>x</mi><msub><mi>f</mi><mi>x</mi></msub></mrow></math>.</span> For a named function the subscript names the variable, as in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mi>D</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mover><mi>D</mi><mo accent="true">¯</mo></mover></msub></math>.</span></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mi>x</mi></msub></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>f</mi><mover class="nbar"><mi>x</mi><mo accent="true">¯</mo></mover></msub></math></td>
+<td style="text-align: left;">Cofactors of <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> on <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math>:</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>f</mi></math> with <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mi>x</mi></math> set to 1 and to 0, so that <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mrow><mi>f</mi><mo>=</mo><mover class="nbar"><mi>x</mi><mo accent="true">¯</mo></mover><msub><mi>f</mi><mover class="nbar"><mi>x</mi><mo accent="true">¯</mo></mover></msub><mo>+</mo><mi>x</mi><msub><mi>f</mi><mi>x</mi></msub></mrow></math>.</span> For a named function the subscript names the variable, as in <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mi>D</mi></msub></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mi>F</mi><mover class="nbar"><mi>D</mi><mo accent="true">¯</mo></mover></msub></math>.</span></td>
 <td style="text-align: left;"><a href="../chapter-05/#sec:logic-mux" class="xref">Section 5.5</a></td>
 </tr>
 </tbody>
@@ -339,7 +339,7 @@
 <td style="text-align: left;"><a href="../chapter-10/#def:mem-org" class="xref">Definition 10.1</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚌𝚜</mtext><mo accent="true">¯</mo></mover></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚠𝚎</mtext><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚘𝚎</mtext><mo accent="true">¯</mo></mover></math></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚌𝚜</mtext><mo accent="true">¯</mo></mover></math>,</span> <span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚠𝚎</mtext><mo accent="true">¯</mo></mover></math>,</span> <math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚘𝚎</mtext><mo accent="true">¯</mo></mover></math></td>
 <td style="text-align: left;">Chip select, write enable and output enable of a memory, all active low; in SystemVerilog <code>cs_n</code>, <code>we_n</code>, <code>oe_n</code>.</td>
 <td style="text-align: left;"><a href="../chapter-10/#sec:mem-interface" class="xref">Section 10.2</a></td>
 </tr>
@@ -402,7 +402,7 @@
 <td style="text-align: left;"><a href="../chapter-02/#sec:first-hdl" class="xref">Section 2.3</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover><mtext mathvariant="monospace">𝚛𝚜𝚝</mtext><mo accent="true">¯</mo></mover></math>,</span> <code>rst_n</code></td>
+<td style="text-align: left;"><span class="nw"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><mover class="nbar"><mtext mathvariant="monospace">𝚛𝚜𝚝</mtext><mo accent="true">¯</mo></mover></math>,</span> <code>rst_n</code></td>
 <td style="text-align: left;">An active-low signal, which does its job when it is 0: an overbar in the text and in figures, the suffix <code>_n</code> in SystemVerilog.</td>
 <td style="text-align: left;"><a href="../chapter-05/#sec:blocks" class="xref">Section 5.1</a></td>
 </tr>
@@ -550,7 +550,7 @@
 <td style="text-align: left;"><a href="../chapter-12/#sec:sap-control-words" class="xref">Section 12.8</a></td>
 </tr>
 <tr>
-<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub></math></td>
+<td style="text-align: left;"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><msub><mover class="nbar"><mi>L</mi><mo accent="true">¯</mo></mover><mi>M</mi></msub></math></td>
 <td style="text-align: left;">An active-low position in the packed 12-bit control word of the historical machine; used only there.</td>
 <td style="text-align: left;"><a href="../chapter-12/#sec:sap-control-words" class="xref">Section 12.8</a></td>
 </tr>
@@ -622,7 +622,7 @@
 <div class="foot-fine">
 <p>© 2027 Sajid Muhaimin Choudhury. Licensed under <a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a> except where otherwise indicated; designated code Apache 2.0.</p>
 <p class="ai-notice">AI use: this book was prepared with the help of generative AI tools (Anthropic&#x27;s Claude and OpenAI&#x27;s ChatGPT) for research, drafting, editing and testing, under the author&#x27;s review; the author is responsible for all content. <a href="../preface/#sec-use-of-generative-ai">See details here.</a></p>
-<p>Online reader, build <code>a8f78e8</code>.</p>
+<p>Online reader, build <code>5384493</code>.</p>
 </div>
 </footer>
 </body>
